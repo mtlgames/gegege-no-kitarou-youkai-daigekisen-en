@@ -1,0 +1,6 @@
+# Cold boot past the logos (opening animation from about frame 780), then Start to skip it, and Start at the title.
+1000 -
+6 start
+400 -
+6 start
+300 -
