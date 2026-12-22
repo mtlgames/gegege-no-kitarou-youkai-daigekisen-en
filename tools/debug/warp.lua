@@ -136,6 +136,13 @@ for num, at in pairs({ [111] = 0x184, [112] = 0x184, [113] = 0x184, [114] = 0x18
   SCENES[string.format("fight%03d", num)] = { num = num, flags = SEEN, keys = fight }
   SCENES[string.format("win%03d", num)] = { num = num, flags = SEEN, keys = fight .. string.format(" !%X", at) }
 end
+-- Tutorial boards, in the order of MSG 22: { scene, offset where its script opens the board }
+for i, b in ipairs({ { 0, 0x554 }, { 3, 0x7B8 }, { 3, 0x888 }, { 1, 0x7A8 }, { 1, 0x878 }, { 1, 0x6D8 }, { 1, 0x948 }, { 1, 0xA18 },
+                     { 2, 0x544 }, { 51, 0xBDC }, { 52, 0x3E8 }, { 55, 0x888 }, { 56, 0xA60 }, { 56, 0xB30 }, { 56, 0xC00 },
+                     { 29, 0xF40 }, { 29, 0x1010 }, { 29, 0x10E0 }, { 29, 0x11B0 }, { 29, 0x1280 }, { 32, 0x1010 }, { 32, 0x10E0 },
+                     { 33, 0xE7C }, { 34, 0xCB0 }, { 53, 0x5C0 }, { 73, 0x1050 } }) do
+  SCENES[string.format("board%02d", i - 1)] = { num = b[1], keys = string.format("@scene 100 !%X", b[2]) }
+end
 SCENES.pause_fight = { num = 125, flags = SEEN, keys = FIGHT .. " 150 start 60" }
 SCENES.lost = { num = 125, flags = SEEN, keys = FIGHT .. " life=1" }  -- the first hit ends it: the talk after a defeat
 

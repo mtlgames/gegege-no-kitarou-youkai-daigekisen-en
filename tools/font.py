@@ -21,6 +21,16 @@ def parse(data):
     return w, h, out
 
 
+def build(w, h, glyphs):
+    """parse() backwards"""
+    out = bytearray(struct.pack("<4xHH", w, h))
+    for adv, rows in glyphs:
+        px = [p for y in range(0, h, 8) for x in range(0, w, 8) for r in rows[y:y + 8] for p in r[x:x + 8]]
+        out += struct.pack("<H", adv) + bytes(a | b << 4 for a, b in zip(px[::2], px[1::2]))
+    struct.pack_into("<I", out, 0, len(out) - 4)
+    return bytes(out)
+
+
 def sheet(data, first, last, zoom, cols=16):
     from PIL import Image, ImageDraw
     w, h, glyphs = parse(data)

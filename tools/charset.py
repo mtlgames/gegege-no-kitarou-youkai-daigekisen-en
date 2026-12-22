@@ -33,3 +33,7 @@ assert len(BASE) == 0x106, hex(len(BASE))
 assert len(CHARS) == 716 and len(set(CHARS)) == 716, (len(CHARS), [c for c in CHARS if CHARS.count(c) > 1])
 CODE = {c: i for i, c in enumerate(CHARS)}
 CODE[" "] = 0  # cell 0 is the only blank; decoding gives the ideographic space
+CODE.update({"'": CODE["’"], '"': CODE["”"]})  # the English fonts draw these two straight
+# cells the English build redraws; what the game's fonts lack goes behind their last cell
+LATIN = {c: CODE.setdefault(c, 716 + i) for i, c in enumerate("*;<>@[]_—é^\\`{|}")}
+LATIN.update({c: CODE[c] for c in map(chr, range(0x20, 0x7F)) if c in CODE})

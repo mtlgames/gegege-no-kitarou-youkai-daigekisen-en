@@ -5,5 +5,7 @@ per file; a font with no known licence doesn't go into a release.
 
 | File | Source (URL, version) | Licence | Redistributable in a patch | Used for | Changes made |
 |---|---|---|---|---|---|
+| `fonts/helvR12.bdf` | Adobe Helvetica 12, freedesktop.org `font/adobe-75dpi` (copied from the Donjara patch's repo) | Adobe/DEC permissive notice, `fonts/helvR12-COPYING.txt` | yes, with the notice in the release's docs | all English text, `font.pak` 1 and 9 (`tools/engine.py`) | f and a few others get a wider advance |
+| `fonts/helvB12.bdf` | Adobe Helvetica Bold 12, same package | same notice | yes, with the notice | `font.pak` 7 (outlined) | 1 px outline added at build time |
 
-None yet: the font decision is made in phase 5.
+Symbols (♥ ♪ → 『 』 and so on) are the game's own glyphs.

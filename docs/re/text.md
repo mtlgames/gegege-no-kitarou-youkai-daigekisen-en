@@ -81,6 +81,22 @@ No code takes an argument.
 - The blank cell 0 needs a sensible width for English spaces (check in phase 5).
 - Guess: numbers go through `0203587C` (at most 12 digits, two digit tables); not traced for the HUD.
 
+## Engine patches (`tools/engine.py`; verified: marker build)
+
+`build.py` applies them as soon as `script/` holds any English. The three 16 px fonts get Latin letters from Helvetica 12 (`docs/fonts.md`)
+and an ink width per cell; characters the game lacks go into new cells after 715.
+
+| What | Where | Why |
+|---|---|---|
+| proportional text | the 5 `tst` above | English at a fixed 16 px is unreadable |
+| longest string 0x400 codes | copy limit `020355F8` (was 0x101), dialogue buffer `02043E28` (was 0x200 codes) | English has about twice the codes of the Japanese; `extract.pack` refuses longer strings |
+| line search over 512 codes | `0202F244` (was 60) | the encyclopedia text shows one line more per meeting and looks for the line ends in one line's worth of codes |
+| stack room for 320 codes | `02031134`, `020312F4`, `02031300` (was 64) | encyclopedia list: the description is copied to the stack |
+| home drawn without a copy and without 出身 ("from") | `0203121C`-`0203125C`, `0202E8C4`-`0202E8C8` | the copy holds 16 codes; write "From ..." in the string if wanted |
+| list numbers in digits | `0203100C` | they were kanji digits |
+
+- The game breaks a full line in the middle of a word. `tools/layout.py` stores every break; its `BOX` table and `docs/boxes.tsv` hold the measured boxes.
+
 ## Fonts (verified: rendered; `font.pak`)
 
 | Entry | Content |
@@ -108,4 +124,7 @@ Glyph file: `u32 size - 4, u16 w, u16 h`, then per cell `u16 width` and 4bpp 8 x
 | `0206BC10` | computed, w 8, h 2 | 6 | font 2 |
 | `02046AAC`, `020680A0`, `02068128`, `02069778`, `0206987C` | computed | 6 | 16 px |
 
-Which screen each belongs to, and the dialogue window (`02043DD0`, `02044344`), are for the marker build.
+Which text goes into which box, and how wide it really is (frames, buttons): `docs/boxes.tsv`, measured in the marker build.
+`02031050` is the number in the encyclopedia list, `02050B50` a debug menu, the balloons (`020680A0`, `02068128`, `0206987C`) grow with
+the line count: n lines get 3 + n tiles, so 3 lines fit. The dialogue window is 30 x 4 tiles at the bottom of the lower screen; credits
+and tutorial boards are drawn by the script through `0203528C`, which also takes left, centre or right alignment.

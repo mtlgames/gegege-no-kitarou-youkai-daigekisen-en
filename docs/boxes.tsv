@@ -1,0 +1,17 @@
+# group	wrap	line_max	shot	note
+# Every box the game draws font text into, measured in the marker build (tools/tour.py scenes makes the shots). All px:
+# line_max = pixels of ink that show; tools/layout.py (BOX: same widths, plus the lines) breaks and checks the English.
+# Numbers in the notes: x y w h in 8 px tiles and the caller of 020357B0, from work/qa/tour/marker/boxes.txt.
+area	px	184	work/qa/boxes/area.png	1 line. 1 0 26 2 (0204B954); the X button's label covers the right end
+pause	px	208	work/qa/boxes/pause.png	3 lines, centred. 0 8 32 6 (02046AB0); the cursor frame is 208 wide
+book_text	px	240	work/qa/boxes/book_text.png	4 lines. 1 15 30 8 (020312E0); a line more shows per meeting
+book_home	px	120	work/qa/boxes/book_home.png	1 line, centred. 16 11 16 2 (02031270)
+book_name	px	160	work/qa/boxes/book_name.png	1 line. 7 y 22 2 (020310AC); the list's cursor frame ends at 160
+talk	px	240	work/qa/boxes/talk.png	2 lines a page, as many pages as needed
+drink	px	128	work/qa/boxes/drink.png	1 line. 4 12 16 2 (0206459C) and 4 16 16 2
+ask	px	240	work/qa/boxes/ask.png	1 line, centred. 1 1 30 2 (02064480)
+file	px	192	work/qa/boxes/file.png	3 lines, centred. 3 y 26 h (020680A4) and 4 y 24 h (02069880, 0206812C): the narrower one counts
+notice	px	240	work/qa/boxes/notice.png	1 line, centred. 0 1 32 3 (0206977C)
+credits	px	256	work/qa/boxes/credits.png	12 lines, centred, the whole screen (020283B8)
+time	px	64	work/qa/boxes/time.png	digits only. 0 8 32 2 and 0 17 32 2 (0206B6E4, 0206B790), and w 8 (0206BC10)
+board	px	224	work/qa/boxes/board.png	10 lines, the whole lower screen of a tutorial

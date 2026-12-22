@@ -18,6 +18,8 @@ from pathlib import Path
 from ndspy import _common
 
 sys.path.append(str(Path(__file__).resolve().parent))
+import engine
+import layout
 import msg
 import pak
 import script_dis
@@ -66,7 +68,10 @@ def extract(paks, banner):
 
 def pack(doc):
     """MSG.PAK entry bytes: the English where there is some, else the Japanese"""
-    return msg.build([msg.encode((e["en"] or e["jp"]) + doc["end"]) for e in doc["entries"]])
+    strs = [msg.encode((layout.fit(e["id"], e["en"]) if e["en"] else e["jp"]) + doc["end"]) for e in doc["entries"]]
+    long = [e["id"] for e, s in zip(doc["entries"], strs) if len(s) > 2 * engine.MAX_CODES]
+    assert not long, f"over {engine.MAX_CODES} codes: {long}"
+    return msg.build(strs)
 
 
 def load():

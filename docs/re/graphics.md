@@ -53,6 +53,7 @@ The game has not been toured yet: scenes are read from the picture (guess) excep
 | spr005 | ゲゲゲの森, オフィス街, 九鬼島 (くきじま), 倉庫街, 遊園地 with furigana, two colours each. The messages write the island 九喪島 / くもじま and the road signs くも島: one English name for all | todo |
 | spr010 | L ばんごう, R なまえ (2 states each); two sets of kanji digits 一-九〇 | todo |
 | spr018 | でかける, セーブする, ここんとうざいようかいだいずかん, 鬼太郎パワーアップ, ゲームをやめる; small tabs でかける, きろく, ココンをみる, ちゃわんぶろ, ゲームをやめる | todo |
+| spr019 | labels of the travel map (scene `house_map`), 96 x 32, below the wire animations: ゲゲゲの森, 倉庫街, 九喪島, 市街地, 遊園地, 魔の倉庫街, 魔の九喪島, 魔の市街地, 魔の遊園地, 魔眼城 (まがんじょう), ボスラッシュ, ノンストップ, most with furigana, four colours each | todo |
 | spr020 | やめる, まぜる, まぜない (4 states each; OK! is Latin) | todo |
 | spr023 | きろくを読む, きろくを消す, はい セーブします, いいえ セーブしません, はい 消します, いいえ 消しません, さいごのファイルを消す, やっぱり消さない, はい タイトルへ, いいえ ゲームをつづける (4 states each) | todo |
 | spr028 | こんかいのクリアタイム | todo |

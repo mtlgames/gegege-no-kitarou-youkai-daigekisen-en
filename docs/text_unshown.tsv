@@ -1,0 +1,12 @@
+# Strings the game never draws: id (or a whole MSG entry) and why. tools/layout.py leaves them out of the box list.
+# "no script says it" = no talk opcode names it (the cue field of script/), checked over all of SCRIPT_DATA.PAK.
+00:001	label "stage", no code found that draws it
+00:002	label "clear", no code found that draws it
+04	leftover debug menus of script 140, which nothing starts
+15	test lines, no script says them
+17	sort key of the encyclopedia list: compared, not drawn (docs/re/text.md); gets the English of 03
+05:053	no script says it
+05:066	no script says it
+05:067	no script says it
+09:060	no script says it
+13:051	no script says it
