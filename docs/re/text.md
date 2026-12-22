@@ -1,0 +1,99 @@
+# Text: encoding, messages, engine
+
+Tools: `tools/charset.py` (cells), `tools/msg.py` (messages), `tools/font.py` (font files). RAM addresses; ARM9 file offset = address - 0x02000000 + 0x4000.
+
+## Where the text is
+
+| Range | Content | State |
+|---|---|---|
+| `MSG.PAK`, 23 entries, 1454 strings | all text drawn with the font | verified: `test_messages_roundtrip`, `test_known_string` |
+| graphics | everything else in Japanese | `docs/re/graphics.md` |
+| NDS banner (6 language slots) | 「ゲゲゲのきたろう / ようかいだいげきせん / バンダイナムコゲームス」, UTF-16 | verified: read with ndspy |
+| ARM9 | no strings in font cells or Shift-JIS | guess: scans for both found only number tables and code |
+
+| MSG entry | Strings | Content |
+|---|---|---|
+| 0 | 21 | area names, pause menus |
+| 1, 2, 3 | 141 each | yokai encyclopedia: description, home/area, name |
+| 17 | 141 | names in hiragana (sort key: guess) |
+| 4 | 20 | leftover debug menus (script 140) |
+| 5-14, 16 | 46-91 | dialogue, one entry per area (table below; 16: script 138, extra) |
+| 15 | 23 | mostly test strings |
+| 18 | 24 | drinks for the bath minigame |
+| 19 | 35 | file select, save, load, erase |
+| 20 | 26 | credits (script 137) |
+| 21 | 3 | clear time |
+| 22 | 26 | tutorial boards |
+
+## Encoding (verified: round trip of all 1454 strings; known line on the file select screen)
+
+- Entry: `u32` offsets, one per string (first offset / 4 = count), then `u16` codes, strings back to back.
+- A code is a font cell number, no standard order. 716 cells (`0x2CC`). Cell 0 is the blank.
+- Latin letters, digits and `. , ! ? ( ) + - = / : % # &` exist. Missing: `" ' * ; < > @ [ \ ] ^ _` and backquote, braces, bar. There is a `’` and a `”`.
+- An encyclopedia name can repeat for several slots (costumes, variants): translate by id, keep them equal.
+
+| Code | Text form | Meaning |
+|---|---|---|
+| `FFF0`-`FFF7` | `{v0}`-`{v7}` | variable: copied from slot n (0x2A bytes each, 21 codes with the terminator, at `0218657C`) by `020355FC` |
+| `FFFD` | `{n}` | new line |
+| `FFFE` | `{end}` | end; the draw routine returns `0x4000` |
+| `FFFF` | `{END}` | end; the draw routine returns 0 |
+
+No code takes an argument.
+
+## Pointers and loading (verified: read in the disassembly)
+
+- No absolute pointers to strings: only the offset table in each entry. Strings can grow freely; `msg.build` rewrites the table.
+- `02035740(entry, buffer)` loads an entry (buffer 0 = allocate its unpacked size), `020357A4(n, entry)` returns string n.
+- Dialogue: script opcode `0x7A` (message, position) draws from the entry of the current area. Table at `02083BCC`, 13 rows of
+  3 x `s16`: MSG entry, first scene, area name (string of MSG 0). Rows 0-12: entries 5, 6, ... 14, 15, 15, 15. The task field
+  `+0x34`, when not -1, overrides the entry.
+- Position 0, 1, 2 picks a row of 3 x `s16` at `02082568` (box and speaker side).
+
+## Drawing (verified: disassembly, plus the proof build below)
+
+`020357B0(bg, x, y, w, h, base tile, flags, font, text)`, x y w h in 8 px tiles, 17 call sites. It fills a context and runs
+`02034C50(ctx, text, start, max)`, which returns 0 (`FFFF`), `0x4000` (`FFFE`), or position + `0x8000` when the box is full.
+
+| Flag | Meaning |
+|---|---|
+| 2 | fixed advance (context `+0x2C`); clear = the glyph's own width + spacing (`+0x2A`) |
+| 4 | centre each line |
+| 8 | right-align each line |
+
+- A glyph that would cross the box width wraps to the next line, in the middle of a word: our line breaks must fit (width gate, phase 5).
+- **The game has a proportional mode.** Every font file has a width per glyph, but all call sites set flag 2.
+  Changing the 5 `tst r0, #2` at `02034C90`, `02034CEC`, `02034DD0`, `02034E2C`, `020350AC` (bytes `02 00 10 E3`) to `tst r0, #0`
+  turns it on everywhere. Verified with a proof ROM: boot route, English file-select line centred with proportional spacing.
+- Widths of the 16 px font: A 13, M 14, W 14, a 9, e 8, m 11, l 4, i 3, `.` 2. About 25 average letters in a 208 px line.
+- The blank cell 0 needs a sensible width for English spaces (check in phase 5).
+- Guess: numbers go through `0203587C` (at most 12 digits, two digit tables); not traced for the HUD.
+
+## Fonts (verified: rendered; `font.pak`)
+
+| Entry | Content |
+|---|---|
+| 1, 7, 9 | 16 x 16, 716 cells, same layout, different pixels |
+| 3 | 8 x 16 small font, 768 cells; the cells follow `SMALL` in `charset.py` |
+| 5 | 8 x 8 |
+| 0, 2, 4, 6, 8 | palettes (guess: size and BGR555 values) |
+
+Glyph file: `u32 size - 4, u16 w, u16 h`, then per cell `u16 width` and 4bpp 8 x 8 tiles in reading order.
+
+## Box list for the width gate (static: x, y, w, h in tiles from the call sites)
+
+| Call | Box | Flags | Font |
+|---|---|---|---|
+| `02031050` | 1, 7, 6, 2 | 2 | 16 px |
+| `020310A8` | 7, 7, 22, 2 | 2 | 16 px |
+| `0203126C` | 16, 11, 16, ? | 6 | 16 px |
+| `020312DC` | 1, 15, 30, 8 | 2 | 16 px |
+| `0204B950` | 1, 0, 26, 2 (area name) | ? | 16 px |
+| `02050B50` | 2, 0, 30, 24 | 2 | small |
+| `0206447C` | 1, 1, 30, 2 | 6 | 16 px |
+| `02064598`, `020646C0` | 4, 12 / 4, 16, 16, 2 | ? | 16 px |
+| `0206B6E0`, `0206B78C` | 0, 8 / 0, 17, 32, 2 | 6 | 16 px |
+| `0206BC10` | computed, w 8, h 2 | 6 | font 2 |
+| `02046AAC`, `020680A0`, `02068128`, `02069778`, `0206987C` | computed | 6 | 16 px |
+
+Which screen each belongs to, and the dialogue window (`02043DD0`, `02044344`), are for the marker build.

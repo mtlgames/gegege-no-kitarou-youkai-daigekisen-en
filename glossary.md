@@ -13,7 +13,8 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 
 ## Characters
 The first rows carry over the spellings of this owner's other two Kitaro patches (Fukkatsu! Tenma Daiou, Youkai Donjara).
-Not yet checked against this game's script: phase 1 research confirms them or records a better official source.
+Phase 1 research: the game's own spellings are in MSG 3 (目玉おやじ, ネコ娘, 砂かけばばあ, 子泣きじじい). According to Wikipedia,
+Crunchyroll's subtitles use "Daddy Eyeball" and "Ratman"; the rows below keep the owner's spellings (docs/decisions.md D8).
 
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
@@ -29,6 +30,7 @@ Not yet checked against this game's script: phase 1 research confirms them or re
 ## Places
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
+| 九喪島 / くもじま / くも島 / 九鬼島 | Kumo Island | | one place, the game spells it four ways | Kuki Island |
 
 ## Items / skills / terms
 | JP | EN | max | notes | Avoid |
