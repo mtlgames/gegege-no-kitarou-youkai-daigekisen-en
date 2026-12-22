@@ -1,4 +1,4 @@
-# Cold boot past the logos (opening animation from about frame 780), then Start to skip it, and Start at the title.
+# Cold boot past the logos (opening animation from about frame 780), Start twice: ends on the file select screen.
 1000 -
 6 start
 400 -

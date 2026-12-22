@@ -35,7 +35,10 @@ Flag `0x80000000` = stored uncompressed, `0` = compressed.
 
 The compression is unknown: the blocks do not start with the BIOS LZ type bytes (`0x10`, `0x11`), and ndspy's LZ10 rejects them.
 
-## Boot (verified: `work/qa/boot1`)
+## Boot (verified: `work/qa/boot1`; last paragraph `work/qa/smoke`)
 
 Logos (Bandai Namco Games, Bandai / BEC, 40th anniversary logo with the Japanese series name and copyright line) until
 about frame 720, then an opening animation. The anniversary logo screen holds Japanese drawn as graphics.
+
+`tools/routes/boot.txt` ends on the file select screen of an empty save: Medama Oyaji in a speech balloon on the top screen,
+「さて　おぬしのファイルを／つくるとするかのう」, a known string for finding the text encoding. Three file slots below.
