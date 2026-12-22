@@ -59,7 +59,10 @@ Scripts hold no text, only message numbers, so translation never edits them.
 
 ## Which script speaks for which area
 
-The highest message number of a script equals the last string of one MSG entry (guess, from that match):
+The highest message number of a script equals the last string of one MSG entry. Backed by `tools/extract.py`: with this table
+(for `0x77` with -1) every talk line exists and only 5 real lines are left unsaid (`text.md`).
+
+`0x79` picks the talking sprite: arguments actor, animation; actor -1 ends the talk. It comes before the `0x7A` lines it belongs to.
 
 | Script | 0, 3 | 121 | 122 | 123 | 124 | 125 | 126 | 127 | 128 | 134 | 138 |
 |---|---|---|---|---|---|---|---|---|---|---|---|

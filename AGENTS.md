@@ -5,6 +5,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 ## Commands (run from repo root)
 - Hooks:    `git config core.hooksPath tools/hooks` (once per clone)
 - Build:    `python -X utf8 build.py`        -> build/kitaro_daigekisen_en.nds (checks the dump against `rom.sha1` first)
+- Extract:  `python -X utf8 tools/extract.py`  -> script/*.json (keeps every `en`; format: `docs/re/text.md`)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/kitaro_daigekisen_en.nds --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/kitaro_daigekisen_en.nds --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='win125'" --frames 2000 --sheet` (scene names: `tools/debug/scenes.tsv`; options, steps, many scenes at once: top of `warp.lua`); never ask the user to play to a scene

@@ -9,14 +9,14 @@ Tools: `tools/charset.py` (cells), `tools/msg.py` (messages), `tools/font.py` (f
 | `MSG.PAK`, 23 entries, 1454 strings | all text drawn with the font | verified: `test_messages_roundtrip`, `test_known_string` |
 | graphics | everything else in Japanese | `docs/re/graphics.md` |
 | NDS banner (6 language slots) | 「ゲゲゲのきたろう / ようかいだいげきせん / バンダイナムコゲームス」, UTF-16 | verified: read with ndspy |
-| ARM9 | no strings in font cells or Shift-JIS | guess: scans for both found only number tables and code |
+| ARM9 | one string: ten dashes at `0208299C`, the encyclopedia name of a yokai not met yet (same as MSG 0:20). No Japanese | verified: read at the 17 draw call sites (text comes from `020357A4` or a number buffer everywhere else); `test_no_text_outside_the_script` finds no script word of 3+ characters in any other block of the ROM, in 6 encodings |
 
 | MSG entry | Strings | Content |
 |---|---|---|
 | 0 | 21 | area names, pause menus |
 | 1, 2, 3 | 141 each | yokai encyclopedia: description, home/area, name |
-| 17 | 141 | names in hiragana (sort key: guess) |
-| 4 | 20 | leftover debug menus (script 140) |
+| 17 | 141 | names in hiragana: the sort key of the encyclopedia list, never drawn (below) |
+| 4 | 20 | leftover debug menus (script 140); 15-18 look like the house menu and file select in plain text (guess: unused) |
 | 5-14, 16 | 46-91 | dialogue, one entry per area (table below; 16: script 138, extra) |
 | 15 | 23 | mostly test strings |
 | 18 | 24 | drinks for the bath minigame |
@@ -31,6 +31,18 @@ Tools: `tools/charset.py` (cells), `tools/msg.py` (messages), `tools/font.py` (f
 - A code is a font cell number, no standard order. 716 cells (`0x2CC`). Cell 0 is the blank.
 - Latin letters, digits and `. , ! ? ( ) + - = / : % # &` exist. Missing: `" ' * ; < > @ [ \ ] ^ _` and backquote, braces, bar. There is a `’` and a `”`.
 - An encyclopedia name can repeat for several slots (costumes, variants): translate by id, keep them equal.
+- Sort key (verified: read in the compare function `02030F24`-`02030F90`): MSG 17 strings are compared cell by cell through a `u16`
+  order table at `02078048`. That table has A a B b C c ... in order, so an English name in MSG 17 sorts the list alphabetically:
+  give 17:N the same English as 03:N.
+
+## `script/` (made by `tools/extract.py`; verified: `tests/test_extract.py`)
+
+- `msgNN.json` = MSG entry NN, ids `NN:NNN`; `banner.json` = the NDS menu title. `en` empty = the build keeps the Japanese.
+  Running the extractor again keeps every `en`. `build.py` puts the English in.
+- `cue` on dialogue: `script:offset actor/position` for every place a script says the line. In a talk of two people both share the
+  actor, one per position; which side is who changes from picture to picture (70/0 is Kitaro in MSG 9, Neko Musume in MSG 14).
+- No script says these (every other dialogue string has a cue): 05:053, 05:066, 05:067, 09:060, 13:051 and the test lines
+  15:000-004. No script takes a message number from a variable.
 
 | Code | Text form | Meaning |
 |---|---|---|
