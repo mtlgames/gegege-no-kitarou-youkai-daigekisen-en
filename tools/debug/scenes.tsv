@@ -1,0 +1,234 @@
+# Every place tools/debug/warp.lua reaches from a cold boot: scene, the proof that it got there, frames to run.
+# Proofs are explained in warp.lua: 4C=scene script, 50=offset the script reached, A4=story flag, 20XXXXX=task state.
+# Regenerate all states and proof shots (command: AGENTS.md):
+#   scene_states.py regen tools/debug/scenes.tsv --rom build/kitaro_daigekisen_en.nds --warp tools/debug/warp.lua --out work/states --jobs 4
+
+# Title, file screens, opening narration
+title	A4=61C	1000
+file_new	2066774=259	1140
+file_mark	2066774=3E9	1420
+file_made	2066774=3EB	1600
+file_saved	2066774=C9	2500
+opening	205761C=192	560
+closing	205761C=192	560
+
+# Menu of Kitaro's house: new game, then everything unlocked
+house_menu	204F578=191	200
+house_full	204F578=191	200
+house_map	204F578=321	400
+house_nonstop	4C=0	800
+house_rush	4C=73	800
+house_save	204F578=3E9	400
+house_saved	204F578=3E9	600
+house_book	204F578=4B1	400
+house_book_page	204F578=4B1	500
+house_book_name	204F578=4B1	450
+house_bath	204F578=579	450
+house_bath_item	20628C4=192	550
+house_bath_soak	20628C4=324	800
+house_quit	204F578=709	450
+
+# Pause menus: a room, its "really go home?", a boss fight
+pause	2045A80=C8	450
+pause_quit	2045A80=191	500
+pause_fight	2045A80=C8	1100
+
+# Clear times and notices after a stage, the boss rush and the non-stop run
+clear_save	2068D8C=0	600
+notice_stage	206AF38=0	300
+notice_rush	206AF38=0	300
+notice_nonstop	206AF38=0	300
+
+# The house (script 137) by chapter, the endings and the credits
+ch1	50=1E4	500
+ch2	50=5D8	500
+ch3	50=93C	500
+ch4	50=C5C	500
+ch5	50=118C	500
+ch6	50=1534	500
+ch7	50=185C	500
+ch8	50=1B94	500
+ending1	50=2840	500
+ending2	50=1FA4	500
+# The staff roll runs to about frame 7800
+credits1	A4=5F4	1500
+credits2	A4=5F4	1500
+epilogue	50=30E4	900
+
+# The yokai alley (script 139)
+alley1	50=AC	500
+alley2	50=678	500
+alley3	50=B3C	500
+alley4	50=10F8	500
+
+# A lost fight: the talk after it plays in room s017, where the game puts Kitaro back
+lost	4C=11	2000
+
+# Boss fights past their talk
+fight111	4C=6F	500
+fight112	4C=70	500
+fight113	4C=71	500
+fight114	4C=72	500
+fight115	4C=73	900
+fight116	4C=74	500
+fight117	4C=75	500
+fight118	4C=76	500
+fight119	4C=77	500
+fight121	4C=79	900
+fight122	4C=7A	900
+fight123	4C=7B	900
+fight124	4C=7C	900
+fight125	4C=7D	900
+fight126	4C=7E	900
+fight127	4C=7F	900
+fight128	4C=80	900
+fight133	4C=85	900
+fight134	4C=86	2200
+
+# Bosses beaten: the first line of the victory talk (or, without one, the banner)
+win111	50=214	1000
+win112	50=214	1000
+win113	50=214	1000
+win114	50=214	1000
+win115	50=5DC	2000
+win116	50=214	1000
+win117	50=214	1000
+win118	50=214	1000
+win119	50=214	1000
+win121	50=2FC	2000
+win122	50=2FC	2000
+win123	50=38C	2000
+win124	50=304	2000
+win125	50=48C	2000
+win126	50=6D8	2000
+win127	50=4CC	2000
+win128	50=5D0	2000
+win133	50=320	2000
+win134	50=3CC	3500
+
+# Rooms by the debug menu's stage numbers. The 24 rooms left out are empty copies of one blue test room
+# Gegege forest, 1000-1004
+s000	4C=0	400
+s001	4C=1	400
+s002	4C=2	400
+s003	4C=3	400
+s004	4C=4	400
+# Nezumi building, 1100-1109
+s009	4C=9	400
+s010	4C=A	400
+s011	4C=B	400
+s012	4C=C	400
+s013	4C=D	400
+s014	4C=E	400
+s015	4C=F	400
+s016	4C=10	400
+s017	4C=11	400
+s018	4C=12	400
+# Demon Nezumi building, 1150-1159
+s019	4C=13	400
+s020	4C=14	400
+s021	4C=15	400
+s022	4C=16	400
+s023	4C=17	400
+s024	4C=18	400
+s025	4C=19	400
+s026	4C=1A	400
+s027	4C=1B	400
+s028	4C=1C	400
+# Cloud island, 1200-1210
+s029	4C=1D	400
+s030	4C=1E	400
+s031	4C=1F	400
+s032	4C=20	400
+s033	4C=21	400
+s034	4C=22	400
+s035	4C=23	400
+s036	4C=24	400
+s037	4C=25	400
+s038	4C=26	400
+# Demon cloud island, 1250-1260
+s040	4C=28	400
+s041	4C=29	400
+s042	4C=2A	400
+s043	4C=2B	400
+s044	4C=2C	400
+s045	4C=2D	400
+s046	4C=2E	400
+s047	4C=2F	400
+s048	4C=30	400
+s049	4C=31	400
+# Warehouse district, 1300-1310
+s051	4C=33	400
+s052	4C=34	400
+s053	4C=35	400
+s054	4C=36	400
+s055	4C=37	400
+s056	4C=38	400
+s057	4C=39	400
+# Demon warehouse district, 1350-1360
+s062	4C=3E	400
+s063	4C=3F	400
+s064	4C=40	400
+s065	4C=41	400
+s066	4C=42	400
+s067	4C=43	400
+s068	4C=44	400
+# Amusement park, 1400-1413
+s073	4C=49	400
+s074	4C=4A	400
+s075	4C=4B	400
+s076	4C=4C	400
+s077	4C=4D	400
+s078	4C=4E	400
+s079	4C=4F	400
+s080	4C=50	400
+s081	4C=51	400
+s082	4C=52	400
+s083	4C=53	400
+# Demon amusement park, 1450-1463
+s087	4C=57	400
+s088	4C=58	400
+s089	4C=59	400
+s090	4C=5A	400
+s091	4C=5B	400
+s092	4C=5C	400
+s093	4C=5D	400
+s094	4C=5E	400
+s095	4C=5F	400
+s096	4C=60	400
+s097	4C=61	400
+# Demon castle, 1500-1509
+s101	4C=65	400
+s102	4C=66	400
+s103	4C=67	400
+s104	4C=68	400
+s105	4C=69	400
+s106	4C=6A	400
+s107	4C=6B	400
+# Mid-bosses, with their talk before the fight
+s111	4C=6F	400
+s112	4C=70	400
+s113	4C=71	400
+s114	4C=72	400
+s115	4C=73	400
+s116	4C=74	400
+s117	4C=75	400
+s118	4C=76	400
+s119	4C=77	400
+s121	4C=79	400
+s122	4C=7A	400
+s123	4C=7B	400
+s124	4C=7C	400
+# Bosses, 3000-3055
+s125	4C=7D	400
+s126	4C=7E	400
+s127	4C=7F	400
+s128	4C=80	400
+s129	4C=81	400
+s130	4C=82	400
+s131	4C=83	400
+s132	4C=84	400
+s133	4C=85	400
+s134	4C=86	400
+s135	4C=87	400
+s136	4C=88	400

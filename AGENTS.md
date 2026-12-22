@@ -7,7 +7,9 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 - Build:    `python -X utf8 build.py`        -> build/kitaro_daigekisen_en.nds (checks the dump against `rom.sha1` first)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/kitaro_daigekisen_en.nds --out work/qa/smoke --route tools/routes/boot.txt --smoke`
-- Warp:     not built yet (phase 2: `tools/debug/warp.lua` + `tools/debug/scenes.tsv`); never ask the user to play to a scene
+- Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/kitaro_daigekisen_en.nds --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='win125'" --frames 2000 --sheet` (scene names: `tools/debug/scenes.tsv`; options, steps, many scenes at once: top of `warp.lua`); never ask the user to play to a scene
+- Strings:  same with `--var VIEW=5` (MSG.PAK entry; `FROM`, `TO`) instead of `SCENE`: shows every string in the game's own dialogue box
+- States:   `python -X utf8 "$(python tools/skill.py)/scripts/scene_states.py" regen tools/debug/scenes.tsv --rom build/kitaro_daigekisen_en.nds --warp tools/debug/warp.lua --out work/states --jobs 4` (all scenes from cold boots, proof shots in `work/states/*.png`; run in the background; `--resume` goes on where a killed run stopped)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (added in phase 9; patch + verify; never publish without the user)
 
 ## Paths
