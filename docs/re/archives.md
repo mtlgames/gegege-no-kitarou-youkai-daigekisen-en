@@ -12,6 +12,10 @@ Entries are zero-padded to 4 bytes. Flag `0x80000000` = plain, `0` = compressed.
 Okumura LZSS, software-decoded: `u32` length of the rest, flag bytes read from the low bit (1 = literal), 4 KiB ring
 that starts at `0xFEE` filled with zeros. Only `STGDATA`, `HITDATA`, `OYAJIBATH` and `CUTINDATA` use it.
 
+Our packer does not reproduce the original compressed bytes (0 of 32 sampled entries equal, sizes within about 0.1%), so
+`build.py` keeps the stored bytes of every entry it does not edit. That is what makes the unedited build identical
+(`tests/test_identity.py`).
+
 The flag is per entry, so an edited entry can be stored plain. Guess: the loader honours the flag in every archive; try one before relying on it.
 
 ## Free space
