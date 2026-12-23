@@ -40,7 +40,7 @@
   {
    "id": "05:004",
    "jp": "そうですね　父さん{n}平和が　1番ですね~",
-   "en": "That's right, Father. Nothing beats peace and quiet.",
+   "en": "That's right, Father. Peace is the best thing of all.",
    "cue": [
     "137:47C 43/2"
    ],
@@ -58,7 +58,7 @@
   {
    "id": "05:006",
    "jp": "んんん!!!???{n}{n}こ　こ　これはぁ~~!!!!",
-   "en": "Hmmm!!!???{p}Wh-what's this!?!?",
+   "en": "Hm? Hmm!? HMMM!!!???{p}Wh-what's this!?!?",
    "cue": [
     "137:4A0 43/0"
    ],
@@ -103,7 +103,7 @@
   {
    "id": "05:011",
    "jp": "そうなんだ…じゃあ{n}しょうがないね~",
-   "en": "Oh, okay... Oh well, never mind, then.",
+   "en": "I see... Oh well, can't be helped, then.",
    "cue": [
     "137:510 46/0"
    ],
@@ -202,7 +202,7 @@
   {
    "id": "05:022",
    "jp": "ほっほっほっほ{n}そうじゃった　そうじゃった{n}しかし　鬼太郎{n}親というものはな…{n}いくつになっても　子どもの{n}ことが　心配なんじゃよ",
-   "en": "Ho ho ho! So you did, so you did.{p}But you know, Kitaro, a parent...{p}...never stops worrying about his child, however old he gets.",
+   "en": "Ho ho ho! So you did, so you did.{p}But you know, Kitaro, a parent...{p}...never stops worrying about their child, no matter how grown-up.",
    "cue": [
     "0:854 44/0"
    ],
@@ -411,7 +411,7 @@
   {
    "id": "05:045",
    "jp": "なんとか　たおせて{n}よかったですね{n}………　………　………{n}…でも　父さん……{n}さっきの『ひこう岩』といい…{n}『じゃみ』のクサリといい…{n}いったい　だれが　こんな{n}ことを　したんでしょう?{n}………　………　………{n}………　あ!?{n}こんな所に{n}何か　ありますよ!?",
-   "en": "I'm glad I managed to beat it.{p}... ... ...{p}...But, Father... First those Floating Rocks...{p}...and then Jami's chains...{p}Who in the world could have done this?{p}... ... ...{p}... Oh!?{p}There's something lying here!?",
+   "en": "I'm glad I managed to beat it.{p}... ... ...{p}...But, Father... First that Floating Rock...{p}...and then Jami's chains...{p}Who in the world could have done this?{p}... ... ...{p}... Oh!?{p}There's something lying here!?",
    "cue": [
     "115:5E8 44/2"
    ],
@@ -571,7 +571,7 @@
   {
    "id": "05:063",
    "jp": "えっと……{n}えっと…………{n}みかげ石っていう石が{n}妖怪に　ぬすまれちゃったの!{n}そのぬすんだ妖怪が　{n}倉庫街(そうこがい)に…{n}にげこんじゃったって!!{n}でね……{n}倉庫街(そうこがい)でバイト{n}してるネコ娘がこまってるの",
-   "en": "Ummm... Ummmmm...{p}A yokai stole this stone called the Mikage Stone!{p}And that yokai ran away...{p}...to the Warehouse District!!{p}And then...{p}Neko Musume has a job there, and now she's in trouble!",
+   "en": "Ummm... Ummmmm...{p}A yokai stole this stone called the Mikage Stone!{p}And that yokai ran away...{p}...to the Warehouse District!!{p}And then...{p}Neko Musume has a job there, and she doesn't know what to do!",
    "cue": [
     "139:5BC 141/2"
    ],
@@ -765,7 +765,7 @@
   {
    "id": "05:085",
    "jp": "どうやら　この{n}『どうくつ』の中から…{n}妖気(ようき)を{n}感じます!!",
-   "en": "It seems to come from inside this cave...{p}I can sense the aura!!",
+   "en": "The aura seems to be coming from...{p}...inside this cave!!",
    "cue": [
     "1:5F4 44/2"
    ],

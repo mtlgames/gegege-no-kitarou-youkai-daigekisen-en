@@ -74,7 +74,7 @@
   {
    "id": "20:014",
    "jp": "{n}{n}{n}{n}　せいさくプロデューサー{n}{n}　　　　　ゆさ　てつや{n}{n}{n}　{n}{n}",
-   "en": "{n}{n}{n}{n}Production Producer{n}{n}Tetsuya Yusa"
+   "en": "{n}{n}{n}{n}Development Producer{n}{n}Tetsuya Yusa"
   },
   {
    "id": "20:015",
@@ -89,7 +89,7 @@
   {
    "id": "20:017",
    "jp": "{n}{n}　　かぶしきがいしゃ{n}　　バンダイナムコゲームス{n}{n}　　　よしざわ　ひでお{n}　　　おおもり　やすし{n}　　　　おかの　たかひろ{n}　　　　ひがし　まさのり{n}　　　　すずき　ふみひろ{n}{n}",
-   "en": "{n}{n}Bandai Namco Games Inc.{n}{n}{n}Hideo Yoshizawa{n}Yasushi Omori{n}Takahiro Okano{n}Masanori Higashi{n}Fumihiro Suzuki"
+   "en": "{n}{n}Namco Bandai Games Inc.{n}{n}{n}Hideo Yoshizawa{n}Yasushi Omori{n}Takahiro Okano{n}Masanori Higashi{n}Fumihiro Suzuki"
   },
   {
    "id": "20:018",
@@ -129,7 +129,7 @@
   {
    "id": "20:025",
    "jp": "{n}{n}{n}{n}　produced　by　{n}{n}　　かぶしきがいしゃ{n}　　バンダイナムコゲームス{n}{n}{n}{n}",
-   "en": "{n}{n}{n}{n}produced by{n}{n}Bandai Namco Games Inc."
+   "en": "{n}{n}{n}{n}produced by{n}{n}Namco Bandai Games Inc."
   }
  ]
 }

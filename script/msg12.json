@@ -284,7 +284,7 @@
   {
    "id": "12:032",
    "jp": "う~む…魔界(まかい)の{n}妖気(ようき)とは…{n}魔界(まかい)にたちこめる{n}空気みたいなモノなんじゃよ{n}おそらく　だれかが{n}魔界(まかい)と人間界を…{n}つないだせいで　魔界{n}(まかい)の妖気(ようき)が{n}人間界に　流れ出て{n}いるんじゃろう…{n}じゃから　人間界を{n}元にもどすには…{n}そのつないでいる所を{n}こわすひつようがあるんじゃ",
-   "en": "Hmm... The aura of the Demon World, you see...{p}...is like the air that hangs over the Demon World.{p}Most likely, somebody has joined the Demon World and the human world...{p}...and that's why the aura of the Demon World is flowing in here...{p}So to set the human world right again...{p}...we have to destroy whatever is joining the two.",
+   "en": "Hmm... The aura of the Demon World, you see...{p}...is like the air that hangs over the Demon World.{p}Most likely, somebody has joined the Demon World and the human world...{p}...and that's why the aura of the Demon World is flowing into ours...{p}So to set the human world right again...{p}...we have to destroy whatever is joining the two.",
    "cue": [
     "137:19C8 44/0"
    ],
@@ -392,7 +392,7 @@
   {
    "id": "12:044",
    "jp": "オレ様が　鬼太郎に{n}トドメを　さしてやるッ!!",
-   "en": "I'm going to be the one to finish you off, Kitaro!!",
+   "en": "The great Two-Headed Mummy will finish you off, Kitaro!!",
    "cue": [
     "121:464 37/1"
    ],

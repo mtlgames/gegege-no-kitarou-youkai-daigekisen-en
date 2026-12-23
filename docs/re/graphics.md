@@ -3,7 +3,8 @@
 Static sweep of every picture in the ROM (2026-12-23), read by eye on contact sheets: 89 backgrounds, 546 sprites including the
 streamed frames, all `STGDATA`, `OYAJIBATH` and `CUTINDATA` tilesets. Render again: `pak.py`, then `nitro.py bg|spr OUT`, `stage.py OUT`, `contact.py`.
 
-State: `todo` = redraw in English, `keep` = stays, with the reason. Phase 6 redraws, phase 8 checks each row in the game.
+State: `done` = redrawn in English by `tools/gfx.py` (run it alone for before and after pictures in `work/gfx/out`), `keep` = stays,
+with the reason, `todo` = still to redraw (`tests/test_recon.py` fails on one). Phase 8 checks each row in the game.
 The game has not been toured yet: scenes are read from the picture (guess) except the boot screens. Phase 5's marker tour checks for missed rows.
 
 ## Formats (verified: they render)
@@ -17,52 +18,52 @@ The game has not been toured yet: scenes are read from the picture (guess) excep
 
 | Id | Japanese | Scene | State |
 |---|---|---|---|
-| bg001 | ゲゲゲの鬼太郎 (logo) | title | todo: no official English logo found (D5 allows keeping it; decide with the redraw) |
-| bg086 | 妖怪大激戦, © 水木プロ・フジテレビ・東映アニメーション © 2008 NBGI | title | todo |
-| bg036 | the same copyright line | boot | todo |
-| bg037 | ゲゲゲの鬼太郎 under the 40th anniversary logo | boot | todo, as bg001 |
-| bg004 | 鬼太郎の移動 / 下入力で「しゃがむ」 / 髪の毛針（左右のみ） / リモコンげた（5方向に発射可） | controls 1 | todo |
-| bg005 | ジャンプ（2段ジャンプ可能） / 空中でⒶ パラシュート（再入力で閉じる） / 空中で下入力（急降下キック） | controls 2 | todo |
-| bg006 | 古今東西妖怪大図鑑～もくじ～ / ならび | encyclopedia index | todo |
-| bg056 | 古今図鑑 (seal) | encyclopedia cover | todo |
-| bg019 | 妖怪横丁 (gate) | area picture | todo |
-| bg029 | こんにちは、人間のみなさん / ゲゲゲの鬼太郎です | intro | todo |
-| bg030 | 妖怪の世界も人間の世界と / 同じように、妖怪同士 / 仲がいいとは、かぎりません | intro | todo |
-| bg031 | 今回は、ある妖怪の / 企みによって起こった / 大事件の話です / あっ、人間には関係ないなんて / 思わないで下さい | intro | todo |
-| bg032 | 今回は、君にもいっしょに / 戦ってもらいますよ… | intro | todo |
-| bg047 | こんにちは、人間のみなさん / ゲゲゲの鬼太郎です / どうやら、妖怪の世界は / 平和を取り戻したようですね | ending | todo |
-| bg048 | とりあえず、人間の君に / お礼を言わなければいけませんね | ending | todo |
-| bg049 | でも、妖怪の世界は / 人間に見える世界だけじゃ / ないんですよ… | ending | todo |
-| bg050 | そう…君の知らない世界で / よからぬことを企む奴らも / いるんですよ… | ending | todo |
-| bg084 | 鬼太郎 勝利 | boss cleared | todo |
-| bg085 | 鬼太郎 天晴 | cleared, better result | todo |
+| bg001 | ゲゲゲの鬼太郎 (logo) | title | keep: the Japanese logo, no official English one found (D5) |
+| bg086 | 妖怪大激戦, © 水木プロ・フジテレビ・東映アニメーション © 2008 NBGI | title | done |
+| bg036 | the same copyright line | boot | done |
+| bg037 | ゲゲゲの鬼太郎 under the 40th anniversary logo | boot | keep, as bg001 |
+| bg004 | 鬼太郎の移動 / 下入力で「しゃがむ」 / 髪の毛針（左右のみ） / リモコンげた（5方向に発射可） | controls 1 | done |
+| bg005 | ジャンプ（2段ジャンプ可能） / 空中でⒶ パラシュート（再入力で閉じる） / 空中で下入力（急降下キック） | controls 2 | done |
+| bg006 | 古今東西妖怪大図鑑～もくじ～ / ならび | encyclopedia index | done |
+| bg056 | 古今図鑑 (seal) | encyclopedia cover | done |
+| bg019 | 妖怪横丁 (gate) | area picture | done |
+| bg029 | こんにちは、人間のみなさん / ゲゲゲの鬼太郎です | intro | done |
+| bg030 | 妖怪の世界も人間の世界と / 同じように、妖怪同士 / 仲がいいとは、かぎりません | intro | done |
+| bg031 | 今回は、ある妖怪の / 企みによって起こった / 大事件の話です / あっ、人間には関係ないなんて / 思わないで下さい | intro | done |
+| bg032 | 今回は、君にもいっしょに / 戦ってもらいますよ… | intro | done |
+| bg047 | こんにちは、人間のみなさん / ゲゲゲの鬼太郎です / どうやら、妖怪の世界は / 平和を取り戻したようですね | ending | done |
+| bg048 | とりあえず、人間の君に / お礼を言わなければいけませんね | ending | done |
+| bg049 | でも、妖怪の世界は / 人間に見える世界だけじゃ / ないんですよ… | ending | done |
+| bg050 | そう…君の知らない世界で / よからぬことを企む奴らも / いるんですよ… | ending | done |
+| bg084 | 鬼太郎 勝利 | boss cleared | done |
+| bg085 | 鬼太郎 天晴 | cleared, better result | done |
 | bg033, bg034, bg035 | none (BANDAI, BEC, BANDAI NAMCO Games) | boot | keep: Latin |
 
 ## Bath minigame (`OYAJIBATH`, compressed)
 
 | Id | Japanese | State |
 |---|---|---|
-| 4 + map 5 | せいこう | todo |
-| 6 + map 7 | しっぱい | todo |
+| 4 + map 5 | せいこう | done |
+| 6 + map 7 | しっぱい | done |
 
 ## Menu and HUD sprites
 
 | Id | Japanese | State |
 |---|---|---|
-| spr004 | kanji digits 〇一二三四五六七八九 / | todo |
-| spr005 | ゲゲゲの森, オフィス街, 九鬼島 (くきじま), 倉庫街, 遊園地 with furigana, two colours each. The messages write the island 九喪島 / くもじま and the road signs くも島: one English name for all | todo |
-| spr010 | L ばんごう, R なまえ (2 states each); two sets of kanji digits 一-九〇 | todo |
-| spr018 | でかける, セーブする, ここんとうざいようかいだいずかん, 鬼太郎パワーアップ, ゲームをやめる; small tabs でかける, きろく, ココンをみる, ちゃわんぶろ, ゲームをやめる | todo |
-| spr019 | labels of the travel map (scene `house_map`), 96 x 32, below the wire animations: ゲゲゲの森, 倉庫街, 九喪島, 市街地, 遊園地, 魔の倉庫街, 魔の九喪島, 魔の市街地, 魔の遊園地, 魔眼城 (まがんじょう), ボスラッシュ, ノンストップ, most with furigana, four colours each | todo |
-| spr020 | やめる, まぜる, まぜない (4 states each; OK! is Latin) | todo |
-| spr023 | きろくを読む, きろくを消す, はい セーブします, いいえ セーブしません, はい 消します, いいえ 消しません, さいごのファイルを消す, やっぱり消さない, はい タイトルへ, いいえ ゲームをつづける (4 states each) | todo |
-| spr028 | こんかいのクリアタイム | todo |
-| spr029 | ベストクリアタイム | todo |
-| spr045 | X エリアマップ, X リンクマップ (2 states each) | todo |
-| spr289 | 完 (red seal) | todo |
-| spr545 | なにかボタンを押すのじゃ | todo |
-| spr379 | イェス, ダディ! (balloons, streamed) | todo |
-| spr380 | イェス, おとっつぁん! (balloons, streamed) | todo |
+| spr004 | kanji digits 〇一二三四五六七八九 / | done |
+| spr005 | ゲゲゲの森, オフィス街, 九鬼島 (くきじま), 倉庫街, 遊園地 with furigana, two colours each. The messages write the island 九喪島 / くもじま and the road signs くも島: one English name for all | done |
+| spr010 | L ばんごう, R なまえ (2 states each); two sets of kanji digits 一-九〇 | done |
+| spr018 | でかける, セーブする, ここんとうざいようかいだいずかん, 鬼太郎パワーアップ, ゲームをやめる; small tabs でかける, きろく, ココンをみる, ちゃわんぶろ, ゲームをやめる | done |
+| spr019 | labels of the travel map (scene `house_map`), 96 x 32, below the wire animations: ゲゲゲの森, 倉庫街, 九喪島, 市街地, 遊園地, 魔の倉庫街, 魔の九喪島, 魔の市街地, 魔の遊園地, 魔眼城 (まがんじょう), ボスラッシュ, ノンストップ, most with furigana, four colours each | done |
+| spr020 | やめる, まぜる, まぜない (4 states each; OK! is Latin) | done |
+| spr023 | きろくを読む, きろくを消す, はい セーブします, いいえ セーブしません, はい 消します, いいえ 消しません, さいごのファイルを消す, やっぱり消さない, はい タイトルへ, いいえ ゲームをつづける (4 states each) | done |
+| spr028 | こんかいのクリアタイム | done |
+| spr029 | ベストクリアタイム | done |
+| spr045 | X エリアマップ, X リンクマップ (2 states each) | done |
+| spr289 | 完 (red seal) | done |
+| spr545 | なにかボタンを押すのじゃ | done |
+| spr379 | イェス, ダディ! (balloons, streamed) | done |
+| spr380 | イェス, おとっつぁん! (balloons, streamed) | done |
 | spr395, 401, 404, 424, 427, 428 | 仮 (placeholder drink icons) | keep: placeholders, not expected in play (guess); check in phase 8 |
 | spr190 | wooden sign, scribble | keep: not readable |
 | spr161, 180, 314 and others | 金 on Konaki Jiji's bib | keep: character design |
@@ -71,14 +72,14 @@ The game has not been toured yet: scenes are read from the picture (guess) excep
 
 | Id | Japanese | State |
 |---|---|---|
-| spr057 | 鬼太郎, 目玉おやじ | todo |
-| spr058 | ネコ娘 | todo |
-| spr059 | ねずみ男 | todo |
-| spr060 | 子泣きじじい, 一反もめん | todo |
-| spr061 | ぬりかべ | todo |
-| spr062 | 砂かけばばあ | todo |
+| spr057 | 鬼太郎, 目玉おやじ | done |
+| spr058 | ネコ娘 | done |
+| spr059 | ねずみ男 | done |
+| spr060 | 子泣きじじい, 一反もめん | done |
+| spr061 | ぬりかべ | done |
+| spr062 | 砂かけばばあ | done |
 
-## Name plates (encyclopedia; brush lettering 144 x 64, small furigana above) - all todo
+## Name plates (encyclopedia; brush lettering 144 x 64, small furigana above) - all done
 
 The names in kana are in MSG 3: spell the plate as the text does. Look-alike kanji were read by eye: check against MSG 3 when drawing.
 
@@ -99,12 +100,12 @@ The names in kana are in MSG 3: spell the plate as the text does. Look-alike kan
 
 | Id | Japanese | State |
 |---|---|---|
-| STG016 | もめんや (shop board, yokai village) | todo |
-| STG018 | もめんや (board, cloth, small banner), すましや (gourd sign), 酒 (curtain), 油 (jar), みそ (crates), 世界百名砂 (banner), すな (jars) | todo |
-| STG164, 194, 224, 254 | ← くも島海岸 (road sign; 224 and 254 are the dark version) | todo |
-| STG200, 260 | みやげ くものや (shop board, seen far) | todo |
-| STG202, 262 | みやげ くものや, ひもの, さざえ (flags) | todo |
-| STG392, 458 | 世界魔境展 (hall sign) | todo |
+| STG016 | もめんや (shop board, yokai village) | done |
+| STG018 | もめんや (board, cloth, small banner), すましや (gourd sign), 酒 (curtain), 油 (jar), みそ (crates), 世界百名砂 (banner), すな (jars) | done |
+| STG164, 194, 224, 254 | ← くも島海岸 (road sign; 224 and 254 are the dark version) | done |
+| STG200, 260 | みやげ くものや (shop board, seen far) | done |
+| STG202, 262 | みやげ くものや, ひもの, さざえ (flags) | done |
+| STG392, 458 | 世界魔境展 (hall sign) | done |
 | STG084, 088, 132, 136, 286, 298, 368, 434, 602 and other city maps | shop boards and posters | keep: scribble, not readable at pixel level |
 
 The dark-world pairs (260, 262, 458) were found by searching all tilesets for the same tile shapes, so a redraw must go into each.

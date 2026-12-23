@@ -293,7 +293,7 @@
   {
    "id": "07:033",
    "jp": "すまんの~{n}鬼太郎{n}あとは　たのんじゃぞ!!",
-   "en": "I'm sorry about this, Kitaro. The rest is up to you!!",
+   "en": "Sorry to dump this on you, Kitaro. I'm counting on you!!",
    "cue": [
     "126:3C0 4D/0"
    ],
@@ -482,7 +482,7 @@
   {
    "id": "07:054",
    "jp": "ねずみ男が　たいへんなのよ!{n}とにかく　いっしょに来て!",
-   "en": "Something awful's happened to Nezumi Otoko!{p}Just come with me!",
+   "en": "It's Nezumi Otoko! This is serious!{p}Just come with me!",
    "cue": [
     "137:BCC 46/2"
    ],
@@ -536,7 +536,7 @@
   {
    "id": "07:060",
    "jp": "ちょ　ちょっと!{n}何を　おこってるんだよ!{n}オレが　何か{n}ワリーことしたのかよ?{n}オレは　ただ　ヒマな{n}あいつらに話をした　だけだぜ{n}………　………　………{n}………　………{n}ケッ!　もういいさ!{n}いっつも　オレが悪者かよ!{n}あ~~こんなビンボー横丁{n}(よこちょう)うんざりだぜ!{n}オレは　リッチな市街地{n}(しがいち)に帰るぜ!!{n}あばよ!　鬼太郎!!",
-   "en": "H-hey, hold on! What're ya gettin' mad about!?{p}What'd I ever do wrong!?{p}Those guys had time on their hands, and I told 'em somethin'. That's all!{p}... ... ...{p}... ...{p}Hmph! Forget it!{p}It's always me who's the bad guy, huh!?{p}Ahh, I'm sick of this dirt-poor Alley!{p}I'm goin' back to my ritzy life Downtown!!{p}So long, Kitaro!!",
+   "en": "H-hey, hold on! What're ya gettin' mad about!?{p}What'd I ever do wrong!?{p}Those guys had time on their hands, so I let 'em in on a little somethin'. That's all!{p}... ... ...{p}... ...{p}Hmph! Forget it!{p}It's always me who's the bad guy, huh!?{p}Ahh, I'm sick of this dirt-poor Alley!{p}I'm goin' back to my ritzy life Downtown!!{p}So long, Kitaro!!",
    "cue": [
     "139:978 4C/2"
    ],
@@ -572,7 +572,7 @@
   {
    "id": "07:064",
    "jp": "かわうそ{n}どうしたんだい?",
-   "en": "Kawauso, what's wrong?",
+   "en": "Kawauso? What is it?",
    "cue": [
     "139:A7C 43/0"
    ],

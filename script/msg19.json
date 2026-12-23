@@ -16,7 +16,7 @@
   {
    "id": "19:002",
    "jp": "どのファイルに{n}するんじゃ?",
-   "en": "Which file will it be?",
+   "en": "Well now, which file will it be?",
    "speaker": "Medama Oyaji"
   },
   {
@@ -34,13 +34,13 @@
   {
    "id": "19:005",
    "jp": "このファイルに{n}おぬしのきろくを{n}セーブしていいんじゃな?",
-   "en": "So I may save your record in this file?",
+   "en": "Save your record in this file, then?",
    "speaker": "Medama Oyaji"
   },
   {
    "id": "19:006",
    "jp": "きろくをセーブ中じゃから{n}でんげんを{n}切っちゃいかんぞ!",
-   "en": "I'm saving your record now, so don't turn off the power!",
+   "en": "I'm saving your record now, so don't you dare turn off the power!",
    "speaker": "Medama Oyaji"
   },
   {
@@ -51,13 +51,13 @@
   {
    "id": "19:008",
    "jp": "このファイルは{n}こわれているようじゃ",
-   "en": "This file seems to be corrupted.",
+   "en": "Hmm... This file seems to be damaged, I'm afraid.",
    "speaker": "Medama Oyaji"
   },
   {
    "id": "19:009",
    "jp": "これらのファイルは{n}こわれているようじゃ",
-   "en": "These files seem to be corrupted.",
+   "en": "Hmm... These files seem to be damaged, I'm afraid.",
    "speaker": "Medama Oyaji"
   },
   {
@@ -69,31 +69,31 @@
   {
    "id": "19:011",
    "jp": "このファイルのきろくを{n}消していいんじゃな?",
-   "en": "So I may erase this file's record?",
+   "en": "Erase this file's record, then?",
    "speaker": "Medama Oyaji"
   },
   {
    "id": "19:012",
    "jp": "このファイルのきろくを{n}ロードするんじゃな?",
-   "en": "You want to load this file's record?",
+   "en": "So, it's this file's record you want to load?",
    "speaker": "Medama Oyaji"
   },
   {
    "id": "19:013",
    "jp": "きろくをロード中じゃから{n}でんげんを{n}切っちゃいかんぞ!",
-   "en": "I'm loading your record now, so don't turn off the power!",
+   "en": "I'm loading your record now, so don't you dare turn off the power!",
    "speaker": "Medama Oyaji"
   },
   {
    "id": "19:014",
    "jp": "消したきろくは二度と{n}もどらんぞ!!{n}それでも消すんじゃな?",
-   "en": "Once it's erased, a record is gone for good!!{n}Erase it even so?",
+   "en": "Once erased, a record is gone for good!!{n}Do you still want to erase it?",
    "speaker": "Medama Oyaji"
   },
   {
    "id": "19:015",
    "jp": "きろくを消しているから{n}でんげんを{n}切っちゃいかんぞ!",
-   "en": "I'm erasing the record now, so don't turn off the power!",
+   "en": "I'm erasing the record now, so don't you dare turn off the power!",
    "speaker": "Medama Oyaji"
   },
   {
@@ -131,7 +131,7 @@
   {
    "id": "19:022",
    "jp": "さくじょがおわりました",
-   "en": "Erasing complete."
+   "en": "Erase complete."
   },
   {
    "id": "19:023",
@@ -142,12 +142,12 @@
   {
    "id": "19:024",
    "jp": "セーブがおわりました",
-   "en": "Saving complete."
+   "en": "Save complete."
   },
   {
    "id": "19:025",
    "jp": "セーブがおわったぞ{n}もう　だいじょうぶじゃ",
-   "en": "I'm done saving. It's all safe now.",
+   "en": "There, all saved! You can rest easy now.",
    "speaker": "Medama Oyaji"
   },
   {
@@ -158,29 +158,29 @@
   {
    "id": "19:027",
    "jp": "クリアデータをセーブしますか?",
-   "en": "Save the clear data?"
+   "en": "Save your completed game data?"
   },
   {
    "id": "19:028",
    "jp": "クリアデータをセーブしますか?",
-   "en": "Save the clear data?"
+   "en": "Save your completed game data?"
   },
   {
    "id": "19:029",
    "jp": "このファイルを{n}ロードするんじゃな?",
-   "en": "You want to load this file?",
+   "en": "So, it's this file you want to load?",
    "speaker": "Medama Oyaji"
   },
   {
    "id": "19:030",
    "jp": "このファイルに{n}あたらしいきろくを{n}つくるんじゃな?",
-   "en": "You want to make a new record in this file?",
+   "en": "So, you want to start a new record in this file?",
    "speaker": "Medama Oyaji"
   },
   {
    "id": "19:031",
    "jp": "このファイルのきろくを{n}消すんじゃな?",
-   "en": "You want to erase this file's record?",
+   "en": "So, it's this file's record you want to erase?",
    "speaker": "Medama Oyaji"
   },
   {

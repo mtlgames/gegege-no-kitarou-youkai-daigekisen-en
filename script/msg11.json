@@ -22,7 +22,7 @@
   {
    "id": "11:002",
    "jp": "そうなの…{n}{n}みんな　この妖気(ようき)に{n}やられちゃったみたいで……",
-   "en": "That's right...{p}It looks like this aura got to everyone...",
+   "en": "That's right...{p}It looks like this yokai aura got to everyone...",
    "cue": [
     "46:450 48/0"
    ],
@@ -148,7 +148,7 @@
   {
    "id": "11:016",
    "jp": "よし!{n}じゃあ　行ってくるよ{n}この先の地下どうくつが{n}あやしいんだったね?",
-   "en": "All right! I'm off, then.{p}The underground cave up ahead is the suspicious one, right?",
+   "en": "All right! I'm off, then.{p}You said something's odd about the underground cave up ahead, right?",
    "cue": [
     "46:680 48/2"
    ],
@@ -356,7 +356,7 @@
   {
    "id": "11:040",
    "jp": "なんと!?　魔界(まかい)の{n}妖気(ようき)じゃと!?{n}うぬ~~{n}聞いたことがないの~…{n}………　………　………{n}………　………{n}…そう言えばな{n}市街地(しがいち)の方に…{n}妖気(ようき)が　集まって{n}いるよう　じゃったがな……",
-   "en": "What!? The aura of the Demon World!?{p}Hmmm... Never heard of it...{p}... ... ...{p}... ...{p}...Now that you mention it...{p}...the aura did seem to be gathering over Downtown...",
+   "en": "What!? The aura of the Demon World!?{p}Hmmm... Never heard of it...{p}... ... ...{p}... ...{p}...Come to think of it...{p}...the aura did seem to be gathering over Downtown...",
    "cue": [
     "139:15AC 141/2"
    ],
@@ -392,7 +392,7 @@
   {
    "id": "11:044",
    "jp": "鬼太郎ど~~ん{n}助けに来たばい{n}おいどんに{n}まかせときんしゃい!!",
-   "en": "Kitaro-dooon! I've come to help y'all!{p}Just you leave it to me!!",
+   "en": "Kitaro-dooon! I've come to help y'all!{p}Just leave it to me!!",
    "cue": [
     "47:CEC 4F/1"
    ],

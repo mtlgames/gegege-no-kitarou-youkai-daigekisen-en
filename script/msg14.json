@@ -13,7 +13,7 @@
   {
    "id": "14:001",
    "jp": "…もう　ネコ娘を{n}どこで見かけても…{n}おどろかないと{n}思っていたんだけどなあ",
-   "en": "...And here I thought nothing could surprise me anymore...{p}...no matter where I ran into you, Neko Musume.",
+   "en": "...And here I thought I'd stopped being surprised...{p}...no matter where I ran into you, Neko Musume.",
    "cue": [
     "104:340 53/0"
    ],
@@ -220,7 +220,7 @@
   {
    "id": "14:024",
    "jp": "それなら　父さん{n}ヤツをたおせば…{n}魔界(まかい)と人間界の{n}つながりを　こわせますね!!",
-   "en": "In that case, Father, if I beat him...{p}...I can break the tie between the Demon World and the human world!!",
+   "en": "In that case, Father, if I beat him...{p}...I can break the link between the Demon World and the human world!!",
    "cue": [
     "133:41C 141/2"
    ],
@@ -247,7 +247,7 @@
   {
    "id": "14:027",
    "jp": "フフフフフ…{n}その通りだよ　ミスター鬼太郎{n}よくわかったね{n}ほめてあげよう{n}しかし　もう　君には{n}どうすることもできないよ{n}わたしの　この力に{n}ていこうできるかね?",
-   "en": "Heh heh heh heh heh...{p}Quite right, Mister Kitaro. You figured it out.{p}You have my compliments.{p}But there is nothing you can do about it now.{p}Can you resist this power of mine?",
+   "en": "Heh heh heh heh heh...{p}Quite right, Mister Kitaro. How clever of you to notice.{p}You have my compliments.{p}But there is nothing you can do about it now.{p}Can you resist this power of mine?",
    "cue": [
     "134:1B4 42/1"
    ],
@@ -274,7 +274,7 @@
   {
    "id": "14:030",
    "jp": "こいつをたおせば…{n}{n}魔界(まかい)の妖気{n}(ようき)は　消えるんだ!{n}負けるもんかーッ!!!",
-   "en": "If I beat him...{p}...the aura of the Demon World will disappear!{p}I won't lose!!!",
+   "en": "If I beat him...{p}...the aura of the Demon World will disappear!{p}There's no way I'm losing to him!!!",
    "cue": [
     "134:220 141/1"
    ],
@@ -364,7 +364,7 @@
   {
    "id": "14:040",
    "jp": "ええ~~っ?{n}{n}うーーーーーん{n}{n}うーーーーーーーーーーん{n}{n}…とりあえず　ひるねでも{n}しながら　考えてみるよ~",
-   "en": "Whaaat?{p}Hmmmmm...{p}Hmmmmmmmmmm...{p}...For now, I'll have a nap and think it over.",
+   "en": "Whaaat?{p}Hmmmmm...{p}Hmmmmmmmmmm...{p}...For now, I'll think it over while I nap.",
    "cue": [
     "134:578 46/2"
    ],
@@ -427,7 +427,7 @@
   {
    "id": "14:047",
    "jp": "はい　わかりました!{n}父さん!",
-   "en": "Yes, Father! I will!",
+   "en": "Yes, Father! Understood!",
    "cue": [
     "133:844 44/2"
    ],
@@ -445,7 +445,7 @@
   {
    "id": "14:049",
    "jp": "まさか　ここまで{n}やりとげるとはのう{n}わが息子ながら　大したもんじゃ{n}わしも　鼻が高いわい!",
-   "en": "I never thought you'd really go through with it all.{p}You may be my own son, but you're quite something.{p}I'm as proud as can be, my boy!",
+   "en": "I never thought you'd see it all the way through.{p}If I may say so of my own son, you're quite something.{p}I'm as proud as can be, my boy!",
    "cue": [
     "134:800 44/0"
    ],

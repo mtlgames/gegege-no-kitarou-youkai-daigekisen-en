@@ -1,4 +1,5 @@
-"""Build build/kitaro_daigekisen_en.nds from the checked dump: unpack, put in the English of script/, repack.
+"""Build build/kitaro_daigekisen_en.nds from the checked dump: unpack, put in the English of script/ and the
+redrawn pictures of tools/gfx.py, repack.
 
     python -X utf8 build.py [--marker]     --marker: build/marker.nds instead, every string shows its id (tools/marker.py)
 
@@ -14,6 +15,7 @@ sys.path.append(str(ROOT / "tools"))
 import check_rom  # noqa: E402
 import engine  # noqa: E402
 import extract  # noqa: E402
+import gfx  # noqa: E402
 import marker  # noqa: E402
 import ndsrom  # noqa: E402
 import pak  # noqa: E402
@@ -58,7 +60,7 @@ if __name__ == "__main__":
     if "--marker" in sys.argv[1:]:
         docs, out = marker.fill(docs), OUT.with_name("marker.nds")
     edits = extract.edits(docs)
-    data = build(edits, docs)
+    data = build(edits if out != OUT else {**gfx.edits(), **edits}, docs)
     if not out.is_file() or out.read_bytes() != data:  # an unchanged ROM keeps its date, so scene states stay valid
         out.write_bytes(data)
     out.with_suffix(".keys.lua").write_text(keys(edits["MSG.PAK"]), encoding="utf-8")

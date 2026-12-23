@@ -31,7 +31,7 @@
   {
    "id": "10:003",
    "jp": "鬼太郎どんは　いつも{n}親こうこうですたい!{n}気をつけて　行ってきんしゃい",
-   "en": "You always are so good to your pa, Kitaro-don!{p}You take care out there, now.",
+   "en": "You're always so good to your pa, Kitaro-don!{p}You take care out there, now.",
    "cue": [
     "139:D94 4F/2"
    ],
@@ -76,7 +76,7 @@
   {
    "id": "10:008",
    "jp": "やれやれ……{n}少しはネコ娘を　見習って…{n}バイトでもしたら{n}どうなんじゃ?",
-   "en": "Good grief...{p}Take a page out of Neko Musume's book...{p}...and get yourself a job, why don't you?",
+   "en": "Good grief...{p}Take a page out of Neko Musume's book...{p}...and get yourself a part-time job, why don't you?",
    "cue": [
     "139:E68 4D/2"
    ],
@@ -265,7 +265,7 @@
   {
    "id": "10:029",
    "jp": "それほど　すごい妖気{n}(ようき)を持つ妖怪とは…{n}いったい　どんなヤツ{n}なんじゃろうか?",
-   "en": "A yokai with such a mighty aura...{p}What kind of creature could it be?",
+   "en": "A yokai with an aura as mighty as that...{p}Just what sort of brute are we dealing with?",
    "cue": [
     "137:1414 4D/2"
    ],
@@ -328,7 +328,7 @@
   {
    "id": "10:036",
    "jp": "わしらも　他の場所を{n}手分けして　さがすぞ!{n}あ　そういえば　ネコ娘が{n}倉庫街(そうこがい)で…{n}バイトしているはずじゃ!",
-   "en": "We'll split up and search the other places!{p}Oh, that reminds me... Neko Musume should be working at the Warehouse District!",
+   "en": "We'll split up and search the other places!{p}Oh, that reminds me... Neko Musume should be working in the Warehouse District!",
    "cue": [
     "137:14B0 4D/2"
    ],
@@ -337,11 +337,11 @@
   {
    "id": "10:037",
    "jp": "またバイトをしてるのか?{n}ネコ娘も　がんばるのう~{n}鬼太郎　何かしってるかもしれん{n}よってみるといい",
-   "en": "Working again, is she? She never lets up, that Neko Musume.{p}She might know something, Kitaro. Go and see her.",
+   "en": "Another part-time job? Ho ho, Neko Musume does work hard, indeed.{p}She might know something, Kitaro, my boy. Go and see her.",
    "cue": [
     "137:14BC 4D/0"
    ],
-   "speaker": "Sunakake Babaa"
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "10:038",
@@ -517,7 +517,7 @@
   {
    "id": "10:057",
    "jp": "ハハハ{n}やだなぁ　ネコ娘{n}……それで　おかしな音が{n}するのは　この上からなんだね?",
-   "en": "Ha ha ha! Oh, come on, Neko Musume.{p}...So the strange sound is coming from right above here, isn't it?",
+   "en": "Ha ha ha! Oh, come on, Neko Musume.{p}...So the strange noise is coming from right above here, isn't it?",
    "cue": [
     "67:980 49/0"
    ],
@@ -600,7 +600,7 @@
   {
    "id": "10:068",
    "jp": "なんだって!?{n}{n}…じゃあ　ぬらりひょんが{n}言っていた…{n}日本をねらってるヤツらって{n}西洋妖怪のことだったのか!?",
-   "en": "What did you say!?{p}...Then that's who Nurarihyon was talking about...{p}So the ones who are after Japan are the Western yokai!?",
+   "en": "What did you say!?{p}...Then the ones Nurarihyon was talking about...{p}...the ones after Japan... were the Western yokai!?",
    "cue": [
     "123:210 141/1"
    ],

@@ -25,7 +25,7 @@ def test_index_lists_every_note():
 def test_survey_rows_have_a_state():
     rows = [r for r in (RE / "graphics.md").read_text(encoding="utf-8").splitlines() if re.match(r"\| (bg|spr|STG|\d)", r)]
     assert len(rows) > 50
-    assert all(re.search(r"\| (todo|keep)", r) or re.match(r"\| spr\d+-\d+ \|", r) for r in rows)  # name plates: one state above the table
+    assert all(re.search(r"\| (done|keep)", r) or re.match(r"\| spr\d+-\d+ \|", r) for r in rows)  # name plates: one state above the table
 
 
 @dump

@@ -480,7 +480,7 @@
   {
    "id": "16:022",
    "jp": "ん?　これはココンの{n}父さんのページだね{n}家に帰って　ココンを{n}調べてみよう!!",
-   "en": "Hm? This is Father's page of the Encyclopedia.{p}I'll go home and look it up in the Encyclopedia!!",
+   "en": "Hm? This is Father's page of the Encyclopedia.{p}I'll go home and look it up!!",
    "cue": [
     "1:B00 43/1"
    ],
@@ -489,7 +489,7 @@
   {
    "id": "16:023",
    "jp": "おや?　これはココンの{n}『ネコ娘』のページだね{n}家に帰って　ココンを{n}調べてみよう!!",
-   "en": "Hm? This is Neko Musume's page of the Encyclopedia.{p}I'll go home and look it up in the Encyclopedia!!",
+   "en": "Hm? This is Neko Musume's page of the Encyclopedia.{p}I'll go home and look it up!!",
    "cue": [
     "105:E10 43/1"
    ],
@@ -534,7 +534,7 @@
   {
    "id": "16:028",
    "jp": "おや?　これはココンの{n}『ねずみ男』のページだね{n}家に帰って　ココンを{n}調べてみよう!!",
-   "en": "Hm? This is Nezumi Otoko's page of the Encyclopedia.{p}I'll go home and look it up in the Encyclopedia!!",
+   "en": "Hm? This is Nezumi Otoko's page of the Encyclopedia.{p}I'll go home and look it up!!",
    "cue": [
     "24:B90 43/1"
    ],
@@ -552,7 +552,7 @@
   {
    "id": "16:030",
    "jp": "おや?　これはココンの{n}『砂かけ』のページだね{n}家に帰って　ココンを{n}調べてみよう!!",
-   "en": "Hm? This is Sunakake's page of the Encyclopedia.{p}I'll go home and look it up in the Encyclopedia!!",
+   "en": "Hm? This is Sunakake's page of the Encyclopedia.{p}I'll go home and look it up!!",
    "cue": [
     "73:FA8 43/1"
    ],
@@ -561,7 +561,7 @@
   {
    "id": "16:031",
    "jp": "おや?　これはココンの{n}『子泣き』のページだね{n}家に帰って　ココンを{n}調べてみよう!!",
-   "en": "Hm? This is Konaki's page of the Encyclopedia.{p}I'll go home and look it up in the Encyclopedia!!",
+   "en": "Hm? This is Konaki's page of the Encyclopedia.{p}I'll go home and look it up!!",
    "cue": [
     "89:C3C 43/1"
    ],
@@ -570,7 +570,7 @@
   {
    "id": "16:032",
    "jp": "おや?　これはココンの{n}『一反もめん』のページだね{n}家に帰って　ココンを{n}調べてみよう!!",
-   "en": "Hm? This is Ittan Momen's page of the Encyclopedia.{p}I'll go home and look it up in the Encyclopedia!!",
+   "en": "Hm? This is Ittan Momen's page of the Encyclopedia.{p}I'll go home and look it up!!",
    "cue": [
     "41:AEC 43/1"
    ],
@@ -579,7 +579,7 @@
   {
    "id": "16:033",
    "jp": "おや?　これはココンの{n}『ぬりかべ』のページだね{n}家に帰って　ココンを{n}調べてみよう!!",
-   "en": "Hm? This is Nurikabe's page of the Encyclopedia.{p}I'll go home and look it up in the Encyclopedia!!",
+   "en": "Hm? This is Nurikabe's page of the Encyclopedia.{p}I'll go home and look it up!!",
    "cue": [
     "65:C94 43/1"
    ],
@@ -588,7 +588,7 @@
   {
    "id": "16:034",
    "jp": "おっと!　これはココンの{n}『油すまし』のページだね{n}家に帰って　ココンを{n}調べてみよう!!",
-   "en": "Whoa! This is Aburasumashi's page of the Encyclopedia.{p}I'll go home and look it up in the Encyclopedia!!",
+   "en": "Whoa! This is Aburasumashi's page of the Encyclopedia.{p}I'll go home and look it up!!",
    "cue": [
     "51:CC4 43/1"
    ],
@@ -597,7 +597,7 @@
   {
    "id": "16:035",
    "jp": "おっと!　これはココンの{n}『大化けガラス』のページだね{n}家に帰って　ココンを{n}調べてみよう!!",
-   "en": "Whoa! This is Obakegarasu's page of the Encyclopedia.{p}I'll go home and look it up in the Encyclopedia!!",
+   "en": "Whoa! This is Obakegarasu's page of the Encyclopedia.{p}I'll go home and look it up!!",
    "cue": [
     "38:C38 43/1"
    ],
@@ -606,7 +606,7 @@
   {
    "id": "16:036",
    "jp": "おっと!　これはココンの{n}『かさばけ』のページだね{n}家に帰って　ココンを{n}調べてみよう!!",
-   "en": "Whoa! This is Kasabake's page of the Encyclopedia.{p}I'll go home and look it up in the Encyclopedia!!",
+   "en": "Whoa! This is Kasabake's page of the Encyclopedia.{p}I'll go home and look it up!!",
    "cue": [
     "88:EA4 43/1"
    ],
@@ -615,7 +615,7 @@
   {
    "id": "16:037",
    "jp": "おっと!　これはココンの{n}『かわうそ』のページだね{n}家に帰って　ココンを{n}調べてみよう!!",
-   "en": "Whoa! This is Kawauso's page of the Encyclopedia.{p}I'll go home and look it up in the Encyclopedia!!",
+   "en": "Whoa! This is Kawauso's page of the Encyclopedia.{p}I'll go home and look it up!!",
    "cue": [
     "45:ACC 43/1"
    ],
@@ -624,7 +624,7 @@
   {
    "id": "16:038",
    "jp": "おっと!　これはココンの{n}『ざしきわらし』のページだね{n}家に帰って　ココンを{n}調べてみよう!!",
-   "en": "Whoa! This is Zashiki-Warashi's page of the Encyclopedia.{p}I'll go home and look it up in the Encyclopedia!!",
+   "en": "Whoa! This is Zashiki-Warashi's page of the Encyclopedia.{p}I'll go home and look it up!!",
    "cue": [
     "68:B50 43/1"
    ],
@@ -633,7 +633,7 @@
   {
    "id": "16:039",
    "jp": "おっと!　これはココンの{n}『よぶ子』のページだね{n}家に帰って　ココンを{n}調べてみよう!!",
-   "en": "Whoa! This is Yobuko's page of the Encyclopedia.{p}I'll go home and look it up in the Encyclopedia!!",
+   "en": "Whoa! This is Yobuko's page of the Encyclopedia.{p}I'll go home and look it up!!",
    "cue": [
     "21:9D4 43/1"
    ],
@@ -642,7 +642,7 @@
   {
    "id": "16:040",
    "jp": "おっと!　これはココンの{n}『ろくろ首』のページだね{n}家に帰って　ココンを{n}調べてみよう!!",
-   "en": "Whoa! This is Rokurokubi's page of the Encyclopedia.{p}I'll go home and look it up in the Encyclopedia!!",
+   "en": "Whoa! This is Rokurokubi's page of the Encyclopedia.{p}I'll go home and look it up!!",
    "cue": [
     "101:F00 43/1"
    ],
@@ -660,7 +660,7 @@
   {
    "id": "16:042",
    "jp": "ただいま　父さん{n}{n}あれ?　ネコ娘?{n}バイトは　終わったのかい?",
-   "en": "I'm home, Father.{p}Huh? Neko Musume? Are you done with your job for today?",
+   "en": "I'm home, Father.{p}Huh? Neko Musume? Are you done with your job?",
    "cue": [
     "137:32B8 44/2"
    ],
@@ -669,7 +669,7 @@
   {
    "id": "16:043",
    "jp": "鬼太郎を{n}待ってたのよ~{n}ね~　親父さん!",
-   "en": "I've been waiting for you, Kitaro!{p}Right, Oyaji-san?",
+   "en": "We've been waiting for you, Kitaro!{p}Right, Oyaji-san?",
    "cue": [
     "137:32DC 53/0"
    ],
@@ -678,7 +678,7 @@
   {
    "id": "16:044",
    "jp": "うむ　そうじゃぞ{n}鬼太郎{n}わしらは　待っとったんじゃよ",
-   "en": "Indeed we have, Kitaro, my boy! We've been waiting for you!",
+   "en": "Indeed, Kitaro, my boy! We've been waiting and waiting!",
    "cue": [
     "137:3300 44/0"
    ],
@@ -750,7 +750,7 @@
   {
    "id": "16:052",
    "jp": "なんじゃ　鬼太郎…{n}気づいて　おらんのか?{n}ま~　そういうもんかも{n}しれんの~{n}自分のえらさは　自分では{n}わからんもんじゃ",
-   "en": "What's this, Kitaro...? Haven't you noticed?{p}Well, maybe that's just how it goes...{p}One never sees one's own greatness, indeed.",
+   "en": "What's this, Kitaro...? Haven't you noticed?{p}Well, maybe that's just how it goes...{p}One never does see one's own greatness.",
    "cue": [
     "137:3448 44/0"
    ],
@@ -759,7 +759,7 @@
   {
    "id": "16:053",
    "jp": "も~　鬼太郎ってば{n}ほんとに　しょうがないわね~{n}鬼太郎は　ココンずかんを{n}かんせいさせたの{n}さらに　ちゃわんぶろの{n}ソザイも　ぜんぶ集めたのよ!{n}しかも　それだけじゃ{n}ないのよ!!!!{n}今　起きている全てのじけんも{n}かいけつしちゃったのよ!{n}ゲームでいうところの{n}フルコンプリートってヤツよ!{n}これを　いわわなくて{n}何を　いわうのよ!!!!",
-   "en": "Oh, Kitaro! You're really hopeless, you know that?{p}You completed the Encyclopedia, Kitaro!{p}On top of that, you collected every last ingredient for the Teacup Bath!{p}And that's not all!!!!{p}You even solved every single case that's going on!{p}In game terms, that's what they call 100% completion!{p}If we don't celebrate THIS, what DO we celebrate!?!?",
+   "en": "Jeez, Kitaro! You're really hopeless, you know that?{p}You completed the Encyclopedia, Kitaro!{p}On top of that, you collected every last ingredient for the Teacup Bath!{p}And that's not all!!!!{p}You even solved every single case around!{p}In game terms, that's what they call 100% completion!{p}If we don't celebrate THIS, what DO we celebrate!?!?",
    "cue": [
     "137:346C 53/0"
    ],

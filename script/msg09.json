@@ -49,7 +49,7 @@
   {
    "id": "09:005",
    "jp": "あ　ちょっと　待って!{n}鬼太郎が勝てるように…{n}元気が出る　おまじないを{n}してあげるね!",
-   "en": "Oh, wait a second! So that you'll win, Kitaro...{p}...I'll cast a pep-you-up charm on you!",
+   "en": "Oh, wait a second! So that you'll win, Kitaro...{p}...I'll cast a little pep charm on you!",
    "cue": [
     "77:500 4A/2"
    ],
@@ -112,7 +112,7 @@
   {
    "id": "09:012",
    "jp": "それじゃあ{n}鬼太郎が勝てるように…{n}元気が出る　おまじないを{n}してあげるね!",
-   "en": "Okay! So that you'll win, Kitaro...{p}...I'll cast a pep-you-up charm on you!",
+   "en": "Okay! So that you'll win, Kitaro...{p}...I'll cast a little pep charm on you!",
    "cue": [
     "77:6D0 4A/2"
    ],
@@ -175,7 +175,7 @@
   {
    "id": "09:019",
    "jp": "そのとおりだ　鬼太郎!{n}{n}今　この国は　あるモノたちに{n}ねらわれているのだ!{n}それを　ふせぐには{n}この国の人間も妖怪も…{n}1つにまとめる　強い力が{n}ひつようなのだ!!{n}そう　わしの力が!!!{n}{n}わしの力による　しはいが{n}ひつようなのだ!!!",
-   "en": "Precisely, Kitaro!{p}At this very moment, certain forces have their sights set on this land!{p}To hold them off, a great power is needed...{p}...one that binds every human and yokai of this land together!!{p}Yes, MY power!!!{p}What this land needs is my rule, by my power!!!",
+   "en": "Precisely, Kitaro!{p}At this very moment, certain forces have their sights set on this land!{p}To hold them off, a great power is needed...{p}...one that binds every human and yokai of this land into one!!{p}Yes, MY power!!!{p}What this land needs is my rule, by my power!!!",
    "cue": [
     "128:1C0 3E/1"
    ],
@@ -193,7 +193,7 @@
   {
    "id": "09:021",
    "jp": "わたしと　お前のように…{n}{n}水とあぶらは　1つに{n}することはできん…{n}もし　できるとすれば{n}どちらかが　消えた時のみ!{n}力による　はいじょ!{n}力による　しはい!!{n}その力を持つ　わしが{n}ジャマとなる　お前を…{n}消そうとするのは　とうぜんの{n}ことじゃないかね?",
-   "en": "You and I are oil and water...{p}...and oil and water can never become one...{p}If ever they could, it would only be when one of them is gone!{p}Elimination by force! Rule by force!!{p}I hold that force, and you stand in my way...{p}Is it not natural that I should seek to erase you?",
+   "en": "You and I are oil and water...{p}...and oil and water can never become one...{p}If ever they could, it would only be when one of them is gone!{p}Elimination by force! Rule by force!!{p}I hold that power, and you stand in my way...{p}Is it not natural that I should seek to erase you?",
    "cue": [
     "128:208 3E/1"
    ],
@@ -355,7 +355,7 @@
   {
    "id": "09:039",
    "jp": "ゆくぞ　鬼太郎!!",
-   "en": "Have at you, Kitaro!!",
+   "en": "Here I come, Kitaro!!",
    "cue": [
     "128:34C 3E/1"
    ],
@@ -436,7 +436,7 @@
   {
    "id": "09:048",
    "jp": "そうだね{n}たのむよ　ネコ娘{n}ぼくも　早く家に帰って{n}父さんに　おふろを入れなくちゃ",
-   "en": "Good idea. Would you do that, Neko Musume?{p}I have to hurry home, too, and make Father his bath.",
+   "en": "Good idea. Would you do that, Neko Musume?{p}I have to hurry home, too, and get Father's bath ready.",
    "cue": [
     "128:B20 46/0"
    ],
@@ -521,7 +521,7 @@
   {
    "id": "09:057",
    "jp": "鬼太郎~　ここは{n}わしの上に　のるんじゃ~!",
-   "en": "Kitarooo! Leave this spot to me! Up you get, lad, climb aboard!",
+   "en": "Kitarooo! Climb up on top of me, lad!",
    "cue": [
     "80:E60 4E/1"
    ],

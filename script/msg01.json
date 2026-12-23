@@ -64,7 +64,7 @@
   {
    "id": "01:012",
    "jp": "まきおこしたつむじ風に乗って、{n}人の手足を切りつけていく妖怪。{n}いつの間にか、ハモノで切ったよ{n}うなキズができているという。",
-   "en": "A yokai that rides the whirlwinds it stirs up and slashes people's arms and legs. They find cuts as if from a blade before they know it."
+   "en": "A yokai that rides the whirlwinds it stirs up and slashes people's arms and legs. Before they know it, they have cuts as if from a blade."
   },
   {
    "id": "01:013",
@@ -99,7 +99,7 @@
   {
    "id": "01:019",
    "jp": "三百年もの月日を生きたサザエが{n}へんかして鬼となったスガタ。{n}鬼太郎を食べることで、妖力(よ{n}うりょく)を上げようとした。",
-   "en": "A turban shell that lived for three hundred years and changed into an ogre. It tried to raise its yokai power by eating Kitaro."
+   "en": "A turban shell that lived for three hundred years and changed into an oni. It tried to raise its yokai power by eating Kitaro."
   },
   {
    "id": "01:020",
@@ -219,7 +219,7 @@
   {
    "id": "01:043",
    "jp": "かつて中国からやって来た妖怪。{n}人間に取りついてギターをひき、{n}聞いた人間の体の自由をうばう。{n}カミの毛のスガタが本体である。",
-   "en": "A yokai who came from China long ago. It possesses humans, plays the guitar and robs all who hear it of their free will. The hair is its true form."
+   "en": "A yokai who came from China long ago. It possesses humans, plays the guitar and takes control of the bodies of all who hear it. The hair is its true form."
   },
   {
    "id": "01:044",
@@ -299,7 +299,7 @@
   {
    "id": "01:059",
    "jp": "長年、人間に使われていたカマが{n}ツクモ神となった妖怪である。{n}全てをすいこんでしまうカマで、{n}鬼太郎の力をうばって苦しめた。",
-   "en": "A yokai born from a cauldron that people had used for many years. It can suck in anything, and it made Kitaro suffer by draining his power."
+   "en": "A cauldron yokai, used so long that it became a Tsukumogami. It can suck in anything, and it made Kitaro suffer by draining his power."
   },
   {
    "id": "01:060",
@@ -329,7 +329,7 @@
   {
    "id": "01:065",
    "jp": "ふだんは、地面の中に住む妖怪。{n}ねむり花のカフンを使って、ねむ{n}った相手にタネをうえつけて、き{n}ゅう血木にかえてしまうという。",
-   "en": "A yokai that usually lives underground. It puts people to sleep with pollen, plants seeds in them and turns them into vampire trees."
+   "en": "A yokai that usually lives underground. It puts people to sleep with flower pollen, plants seeds in them and turns them into vampire trees."
   },
   {
    "id": "01:066",
@@ -384,7 +384,7 @@
   {
    "id": "01:076",
    "jp": "日本の妖怪を手下にして、世界を{n}シハイしようとした中国妖怪で、{n}昔、日本のブショウがたいじした{n}『きゅうびのキツネ』の弟。",
-   "en": "A Chinese yokai who tried to rule the world with Japan's yokai as his minions. His sister, the Nine-Tailed Fox, was slain by a warrior."
+   "en": "A Chinese yokai who tried to rule the world with Japan's yokai as his minions. Long ago, a Japanese warrior slew his sister, the Nine-Tailed Fox."
   },
   {
    "id": "01:077",

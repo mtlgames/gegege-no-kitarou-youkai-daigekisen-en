@@ -235,7 +235,7 @@
   {
    "id": "08:027",
    "jp": "おい!　ねずみ男!!{n}しっかりしろ!!",
-   "en": "Hey! Nezumi Otoko!!{n}Pull yourself together!!",
+   "en": "Hey! Nezumi Otoko!!{n}Hang in there!!",
    "cue": [
     "125:48C 141/0"
    ],
@@ -271,7 +271,7 @@
   {
    "id": "08:031",
    "jp": "ねずみ男　なんで{n}こんなことになったんだ?{n}正直に　本当のことを{n}話せよ!!!",
-   "en": "Nezumi Otoko, how did it come to this?{p}Be honest and tell me the truth!!!",
+   "en": "Nezumi Otoko, how did you end up in this mess?{p}No more lies! Tell me what really happened!!!",
    "cue": [
     "125:540 4B/0"
    ],
@@ -388,7 +388,7 @@
   {
    "id": "08:044",
    "jp": "うむ　きっと{n}『ぬらりひょん』がいるの~",
-   "en": "Yes, it must be Nurarihyon...",
+   "en": "Hmm... Nurarihyon, indeed. It must be him...",
    "cue": [
     "137:E68 44/0"
    ],
@@ -496,7 +496,7 @@
   {
    "id": "08:056",
    "jp": "そうじゃの~{n}相手は『ぬらりひょん』{n}ねんには　ねんを{n}入れた方が　いいの~{n}ここは　フロを入れて{n}もらうとするかの…",
-   "en": "That's true. With Nurarihyon, you can't be too careful.{p}Perhaps I'll have you make me a bath now...",
+   "en": "Indeed, indeed! With Nurarihyon, one can't be too careful.{p}Perhaps I'll have you make me a bath, then...",
    "cue": [
     "137:110C 43/0"
    ],

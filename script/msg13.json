@@ -13,7 +13,7 @@
   {
    "id": "13:001",
    "jp": "ネ　ネコ娘!?{n}ここに　いたんだ…{n}ネコ娘って　どんな所にも{n}もぐりこめるんだね…{n}まるで　ネズミみたいだね~",
-   "en": "N-Neko Musume!?{p}So this is where you were...{p}You can squeeze in anywhere, can't you, Neko Musume...?{p}You're just like a mouse.",
+   "en": "N-Neko Musume!?{p}So this is where you were...{p}You can squeeze in anywhere, can't you, Neko Musume...?{p}Why, you're just like a little mouse!",
    "cue": [
     "91:520 4A/0"
    ],
@@ -139,7 +139,7 @@
   {
    "id": "13:015",
    "jp": "元気が　わたしの{n}とりえの1つだからね!",
-   "en": "Being full of energy is one of my best points!",
+   "en": "Well, sure! Energy's one of my best points!",
    "cue": [
     "91:744 4A/2"
    ],
@@ -284,7 +284,7 @@
   {
    "id": "13:032",
    "jp": "魔眼城(まがんじょう)とは{n}鬼界島(きかいじま)にある…{n}活火山(かっかざん)のこと{n}じゃな~!{n}じごくや　魔界(まかい)に…{n}もっとも近い場所とされておる{n}それが『バックベアード』の{n}目に止まったんじゃろう",
-   "en": "Evil Eye Castle, you see, is an active volcano on Kikai Island!{p}No place, they say, lies closer to Hell and the Demon World.{p}That must be what caught Backbeard's eye, indeed.",
+   "en": "Evil Eye Castle, you see, is an active volcano on Kikai Island!{p}No place, they say, lies closer to Hell and the Demon World.{p}That must be what caught Backbeard's eye, I'd wager.",
    "cue": [
     "137:1DC8 4D/0"
    ],
@@ -311,7 +311,7 @@
   {
    "id": "13:035",
    "jp": "ええ!?{n}鬼太郎　どうして!{n}わたしたちじゃ…足手{n}(あしで)まといだから?",
-   "en": "Whaaat!? Kitaro, why!?{p}Would we just... be a burden to you?",
+   "en": "Whaaat!? Kitaro, why!?{p}Is it because we'd just... get in your way?",
    "cue": [
     "137:1E1C 43/2"
    ],
@@ -320,7 +320,7 @@
   {
    "id": "13:036",
    "jp": "いや　ちがうよ　ネコ娘{n}そうじゃないんだ…{n}『バックベアード』も　ぼくが{n}一人で来るとは　思ってない{n}きっと　ゆだんしていると{n}思うんだよ…{n}だから　そのスキをつければ{n}きっと　うまくいくと思うんだ",
-   "en": "No, that's not it, Neko Musume. That's not it at all...{p}Backbeard wouldn't expect me to come alone, either.{p}I bet he'll have his guard down...{p}So if I strike then, I'm sure it'll work.",
+   "en": "No, that's not it, Neko Musume. That's not it at all...{p}Even Backbeard won't expect me to come alone.{p}I bet he'll have his guard down...{p}So if I strike then, I'm sure it'll work.",
    "cue": [
     "137:1E28 43/0"
    ],
@@ -329,7 +329,7 @@
   {
    "id": "13:037",
    "jp": "鬼太郎の言う通りかも{n}しれんのう~{n}じゃが　相手はあの{n}『バックベアード』じゃ{n}とても　ひとすじなわでは{n}いかん相手じゃ……{n}よし!　わしも{n}いっしょに行こう!",
-   "en": "Kitaro may be right about that...{p}But this is Backbeard we're talking about.{p}He's no ordinary foe...{p}All right! I'm coming with you!",
+   "en": "Hmm... Kitaro may well be right...{p}But this is Backbeard we're up against!{p}He's no ordinary foe, indeed...{p}Very well! Then I'm coming with you, my boy!",
    "cue": [
     "137:1E64 44/0"
    ],
@@ -347,7 +347,7 @@
   {
    "id": "13:039",
    "jp": "いや　鬼太郎{n}お主一人では　いかん!{n}おやじどのなら{n}きっと　そのちえで…{n}お主を　みちびいて{n}くれるはずじゃ!",
-   "en": "No, Kitaro! You mustn't go all by yourself!{p}With Oyaji-dono there...{p}...his wisdom is sure to show you the way!",
+   "en": "Listen here, Kitaro! You're not going alone, and that's that!{p}Take Oyaji-dono with you...{p}...and that wisdom of his is sure to show you the way!",
    "cue": [
     "137:1E94 4D/0"
    ],
@@ -356,7 +356,7 @@
   {
    "id": "13:040",
    "jp": "鬼太郎どん　本当なら{n}おいどんだって　行きたかよ{n}けど　おやじどのと{n}鬼太郎どんの二人なら…{n}まかせられるですたい{n}きっと二人でなら　勝てるばい!",
-   "en": "Kitaro-don, truth be told, I wanna come along my own self.{p}But if it's you and Oyaji-dono together...{p}...I can leave it in y'all's hands.{p}With the two of ya together, I just know you'll win!",
+   "en": "Kitaro-don, truth be told, I'm itchin' to come along too.{p}But if it's you and Oyaji-dono together...{p}...I can leave it in y'all's hands.{p}With the two of ya together, I just know you'll win!",
    "cue": [
     "137:1EB8 4F/0"
    ],
@@ -429,7 +429,7 @@
   {
    "id": "13:048",
    "jp": "鬼太郎~　ここは{n}わしの上に　のるんじゃ~!",
-   "en": "Kitarooo! Leave this spot to me! Up you get, lad, climb aboard!",
+   "en": "Kitarooo! Climb up on top of me, lad!",
    "cue": [
     "94:BF0 4E/1"
    ],
@@ -489,7 +489,7 @@
   {
    "id": "13:055",
    "jp": "おとなしくするんだ!{n}『フランケン』!",
-   "en": "That's enough, Frankenstein!",
+   "en": "Settle down, Frankenstein!",
    "cue": [
     "124:490 141/1"
    ],

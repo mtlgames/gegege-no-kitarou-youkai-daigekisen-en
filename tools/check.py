@@ -1,15 +1,21 @@
-"""One-command check: every test under tests/, plus batches.py check once the script exists. Exit 1 on any failure."""
+"""One-command check: every test file under tests/ and batches.py lint, side by side. Exit 1 on any failure."""
 import subprocess
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+PY = [sys.executable, "-X", "utf8"]
 
-steps = [[sys.executable, "-X", "utf8", "-m", "pytest", "-q", "tests"]]
-if (ROOT / "tools" / "batches.py").is_file() and (ROOT / "script").is_dir():
-    steps.append([sys.executable, "-X", "utf8", "tools/batches.py", "check"])
-
-for cmd in steps:
-    if subprocess.run(cmd, cwd=ROOT).returncode:
-        sys.exit(f"FAILED: {' '.join(cmd[3:])}")
+tests = sorted((ROOT / "tests").glob("test_*.py"))
+assert tests, "no tests found"
+steps = [[*PY, "tools/batches.py", "lint"]] + [[*PY, "-m", "pytest", "-q", str(t.relative_to(ROOT))] for t in tests]
+runs = [(cmd, subprocess.Popen(cmd, cwd=ROOT, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)) for cmd in steps]
+failed = []
+for cmd, run in runs:
+    out = run.communicate()[0].decode("utf-8", "replace").strip()
+    print(f"{' '.join(cmd[3:])}: {out if run.returncode else out.splitlines()[-1] if out else ''}")
+    if run.returncode:
+        failed.append(" ".join(cmd[3:]))
+if failed:
+    sys.exit(f"FAILED: {', '.join(failed)}")
 print("check ok")

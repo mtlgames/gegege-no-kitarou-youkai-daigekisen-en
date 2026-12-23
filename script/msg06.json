@@ -148,7 +148,7 @@
   {
    "id": "06:016",
    "jp": "…それより　みかげ石を{n}ぬすんだ妖怪…{n}顔の大きい妖怪は　どっちに{n}行ったんだっけ?　ネコ娘?",
-   "en": "...Anyway, that yokai who stole the Mikage Stone...{p}Which way did the one with the big face go, Neko Musume?",
+   "en": "...More importantly, that yokai who stole the Mikage Stone...{p}Which way did the one with the big face go, Neko Musume?",
    "cue": [
     "56:8F4 49/0"
    ],
@@ -175,7 +175,7 @@
   {
    "id": "06:019",
    "jp": "もう　鬼太郎ってば~{n}{n}あ　そうだ!{n}その前に　アレしなきゃね!{n}鬼太郎が　がんばれるように{n}それッ!!",
-   "en": "Honestly, Kitaro!{p}Oh, that's right! Before you go, we have to do you-know-what!{p}So you can do your best, Kitaro... Here goes!!",
+   "en": "Honestly, Kitaro!{p}Oh, wait! Before you go, we have to do you-know-what!{p}So you can do your best, Kitaro... Here goes!!",
    "cue": [
     "56:918 49/2"
    ],
@@ -240,7 +240,7 @@
   {
    "id": "06:028",
    "jp": "き　鬼太郎……{n}ぐっ……すまない……{n}ねずみ男に…たのまれて…{n}みかげ…石を…　{n}ぬすん…だ妖怪を…{n}追って…いたんだ…が……{n}みか…げ石か…ら…{n}さっきの…妖怪が出…てきて……",
-   "en": "K-Kitaro...{p}Ngh... Sorry...{p}Nezumi Otoko... asked me...{p}...to chase... the yokai...{p}...that stole... the Mikage Stone... and then...{p}...that yokai... came out... of the stone...",
+   "en": "K-Kitaro...{p}Ngh... Sorry...{p}Nezumi Otoko... asked me...{p}...to chase... the yokai...{p}...that stole... the Mikage Stone... and then...{p}...the one... from just now... came out... of the stone...",
    "cue": [
     "127:4F0 51/1"
    ],

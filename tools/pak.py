@@ -75,6 +75,8 @@ def lz(data):
                     m += 1
                 if m > best:
                     best, pos = m, j
+                    if m == 18 or i + m == n:
+                        break  # no later match can be longer
                 j = prev[j]
             if best:
                 src = (pos + 0xFEE) & 4095
