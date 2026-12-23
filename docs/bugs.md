@@ -3,6 +3,9 @@
 Ten playtesters, one per chapter, and one for a real new game and a finished save. Ticked = fixed and seen in the emulator, or ruled out
 with the reason. Sessions with their shots: `work/pt/` (p = first build, q = after the first fixes).
 
+Not reached by anyone: Demon Downtown's mid-boss room, a win over Tantanbo there, five of its six item notices, and side rooms of
+most areas. Their texts were checked in the scene and dialogue tours only.
+
 ## Fixed
 
 - [x] p01 0014, p12 0031 - encyclopedia list, yokai not met yet: Japanese garbage behind the dashes. The string in ARM9 has no end code and the
@@ -12,8 +15,13 @@ with the reason. Sessions with their shots: `work/pt/` (p = first build, q = aft
 - [x] p11 0023 - encyclopedia, Gashadokuro: "above all the eyes" read as a position; now "especially his eyes".
 - [x] p11 0027 - bath: "OK!" in wide Japanese letters beside "Quit"; redrawn like the other buttons (`spr020`).
 - [x] p01 0094 - "Save your completed game data?" came after every chapter and read as the end of the game; now "Save your progress?".
+- [x] q07 0026 - shop sign "Kumo's Gift Shop" made the island a person; the sign says みやげ くものや, now "Kumonoya Gifts".
+- [x] visual QA - hint boards 04 and 18: a line touched the frame; one reworded, one box moved.
 
 ## Not a bug of the patch
+
+- [x] q04, q06, q07 - no clear-time screen after a boss: the game shows those notices only once record times are unlocked (flag 1FB, `warp.lua`).
+- [x] q05 0080-0084 - after the staff roll the game starts over with the opening: the Japanese ROM does the same (`work/qa/cr_jp`).
 
 - [x] p01 0094 - scraps of colour above the save question: the Japanese ROM shows them too (`work/qa/al_jp`).
 - [x] p01 0033, p03 0058, q05 0012 - Kitaro dies again right after he is put back: the warped starts had no "most hearts" value, which a new
