@@ -96,6 +96,7 @@ and an ink width per cell; characters the game lacks go into new cells after 715
 | list numbers in digits | `0203100C` | they were kanji digits |
 
 - The game breaks a full line in the middle of a word. `tools/layout.py` stores every break; its `BOX` table and `docs/boxes.tsv` hold the measured boxes.
+  Its breaks: the fewest lines, then no name of `glossary.md` cut in two, then lines of even length. `batches.py lint` checks the lines as drawn.
 
 ## Fonts (verified: rendered; `font.pak`)
 

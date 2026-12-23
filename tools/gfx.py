@@ -518,7 +518,7 @@ def load_erase():
 def place(p, label):
     """black on a coloured plate"""
     h, w = p.img.shape[:2]
-    clear(p, (2, 2, w - 4, 24))
+    clear(p, (2, 1, w - 4, 26))
     text(p, (3, 3, w - 6, 22), label, NARROW, 15, BLACK, least=.8)
 
 

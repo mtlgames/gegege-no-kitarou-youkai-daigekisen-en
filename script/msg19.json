@@ -192,13 +192,13 @@
   {
    "id": "19:033",
    "jp": "プレイ時間は{v0}時間{v1}分{n}古今ずかんは{v2}%じゃ{n}そざいは{v3}%じゃ",
-   "en": "{v0} hours {v1} minutes played.{n}The Encyclopedia is at {v2}%,{n}and the ingredients at {v3}%!",
+   "en": "Hours played: {v0}, minutes: {v1}.{n}The Encyclopedia is at {v2}%,{n}and the ingredients at {v3}%!",
    "speaker": "Medama Oyaji"
   },
   {
    "id": "19:034",
    "jp": "プレイ時間:{v0}時間{v1}分",
-   "en": "Play time: {v0} hours {v1} minutes"
+   "en": "Hours played: {v0}, minutes: {v1}"
   }
  ]
 }

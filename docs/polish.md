@@ -105,3 +105,6 @@ Phase 7 worked through every row above (2026-12-23). Applied as suggested or in 
 
 After those edits all 13 chapters had a new story review: 13 x `ok`. About 45 of its Minor suggestions went in as well, without
 another review round. Not taken: `05:050`, `05:075` "Settle down, Jami!!" (おとなしくするんだ! stays "That's enough" in every fight).
+
+Phase 7 review (2026-12-23): `19:033`, `19:034` say "Hours played: N, minutes: N", which reads right for 1 too. Chapter 13 was reviewed again
+after that: `ok`. Its Minor suggestions were not taken: `19:033` ", I see", `19:003` and `22:013` are taste; `21:000-002` and `20:019`: see above.

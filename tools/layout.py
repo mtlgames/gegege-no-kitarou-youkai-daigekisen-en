@@ -6,6 +6,7 @@ breaks the box needs; the game itself breaks lines in the middle of a word. Size
 """
 import re
 import sys
+from functools import cache
 from pathlib import Path
 
 sys.path.append(str(Path(__file__).resolve().parent))
@@ -56,32 +57,54 @@ def unshown():
     return {r.split("\t")[0] for r in rows if r[:1] != "#"}
 
 
+@cache
+def names():
+    """the names of two or more words in glossary.md, as one pattern"""
+    import batches  # it imports this module
+    found = {e for _, ens, _ in batches.glossary() for e in ens if " " in e and not e.islower()}
+    return re.compile(rf"\b(?:{'|'.join(map(re.escape, sorted(found, key=len, reverse=True)))})\b")
+
+
 def wrap(par, px):
-    lines, cur = [], ""
-    for word in par.split(" "):
-        new = f"{cur} {word}" if cur else word
-        if cur and width(new) > px:
-            lines.append(cur)
-            cur = word
-        else:
-            cur = new
-    return [*lines, cur]
+    """the fewest lines, then the fewest names cut in two, then lines of even length"""
+    inside = {i for m in names().finditer(par) for i in range(*m.span())}
+    words, cut, at = par.split(" "), [], 0
+    for word in words:
+        cut.append(at - 1 in inside and at in inside)
+        at += len(word) + 1
+    best = [(0, 0, 0, [])]  # of the first j words: lines, names cut, sum of squared widths, the lines
+    for j in range(1, len(words) + 1):
+        options = []
+        for i in range(j - 1, -1, -1):
+            line = " ".join(words[i:j])
+            w = width(line)
+            if w > px and options:
+                break
+            n, cuts, squares, lines = best[i]
+            options.append((n + 1, cuts + cut[i], squares + w * w, [*lines, line]))
+        best.append(min(options))
+    return best[-1][3]
 
 
-def fit(sid, en):
-    """en with the line breaks of its box; an error when it cannot fit"""
+def drawn(sid, en):
+    """[(line, goes on from the line before)] as the box shows en; an error when it cannot fit"""
     g = group(sid)
     px, rows, wraps = BOX[g]
     assert g == "talk" or "{p}" not in en, f"{sid}: {{p}} works in talks only"
     out = []
     for page in en.split("{p}"):
-        out += [""] * (-len(out) % rows)
+        out += [("", False)] * (-len(out) % rows)
         for par in page.split("{n}"):
-            out += wrap(par, px) if wraps else [par]
-    for line in out:
+            out += [(line, i > 0) for i, line in enumerate(wrap(par, px) if wraps else [par])]
+    for line, _ in out:
         assert width(line) <= px, f"{sid} ({g}): {width(line)} px in {px}: {line}"
     assert g == "talk" or len(out) <= rows, f"{sid} ({g}): {len(out)} lines in {rows}"
-    return "{n}".join(out)
+    return out
+
+
+def fit(sid, en):
+    """en with the line breaks of its box"""
+    return "{n}".join(line for line, _ in drawn(sid, en))
 
 
 if __name__ == "__main__":

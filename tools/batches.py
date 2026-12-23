@@ -159,6 +159,32 @@ def width_problems(entry, en):
     return []
 
 
+def wrap_problems(entry, en):
+    """Bad breaks among those layout.py adds: a stub at the end of a paragraph, a name cut in two, a page of a talk that
+    holds only the last word of the page before. stub() on `en` itself sees no line but the author's."""
+    if entry["id"] == "banner" or width_problems(entry, en):
+        return []
+    rows = layout.drawn(entry["id"], en)
+    out, pars = [], []
+    for line, goes_on in rows:
+        if goes_on:
+            pars[-1].append(line)
+        else:
+            pars.append([line])
+    for par in pars:
+        out += stub(NEWLINE.join(par))
+        for m in layout.names().finditer(" ".join(par)):
+            if "\n" in "\n".join(par)[m.start():m.end()]:
+                out.append(f"name cut in two: {m[0]}")
+    if layout.group(entry["id"]) == "talk":
+        size = layout.BOX["talk"][1]
+        for i in range(0, len(rows), size):
+            page = " ".join(line for line, _ in rows[i:i + size]).strip()
+            if rows[i][1] and " " not in layout.names().sub("name", page):
+                out.append(f"page with one word: {page!r}")
+    return out
+
+
 def story(synopsis):
     """[(chapter, [entries in story order])]: each `## heading` of the synopsis with a `scripts: GLOB ..` line (globs
     under script/, in story order). Replace when chapters split inside one script file or follow a route table."""
@@ -270,7 +296,7 @@ def problems(entry, en, terms):
     if entry.get("box") in LISTS and len(lines(en)) != len(lines(jp)):  # a reflow joined records: blank rows in game
         out.append(f"list has {len(lines(en))} lines, JP {len(lines(jp))}")
         return out + width_problems(entry, en)
-    return out + width_problems(entry, en) + stub(en, jp)
+    return out + width_problems(entry, en) + stub(en, jp) + wrap_problems(entry, en)
 
 
 def free(token):
@@ -514,7 +540,7 @@ def fit(text, box=None, key=None):
         sys.exit(f"no entry {key!r}" if key else f"no entry has box {box!r}")
     for line in lines(text):
         print(f"{width(line, entry):5}  {line}")
-    bad = problems(entry, text, glossary()) if key else width_problems(entry, text) + stub(text)
+    bad = problems(entry, text, glossary()) if key else width_problems(entry, text) + stub(text)  # wrapped lines: --id only
     print(f"limit {entry.get('max') or 'none'}: " + ("; ".join(bad) or "OK"))
     return 1 if bad else 0
 

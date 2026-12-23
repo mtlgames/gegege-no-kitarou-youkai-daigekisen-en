@@ -7,6 +7,7 @@ from pathlib import Path
 import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
+import batches
 import engine
 import extract
 import font
@@ -58,6 +59,33 @@ def test_line_breaks():
     for bad in ("W" * 40, "a{n}b{n}c{n}d{n}e", "a{p}b"):
         with pytest.raises(AssertionError):
             layout.fit("01:003", bad)
+
+
+def test_wrap_is_even_and_keeps_names_whole(monkeypatch):
+    script = batches.index()
+    # greedy breaks left "District!" alone on a second page, "foe." on a last line, and cut "Hair / Needles"
+    ids = "10:036", "01:028", "01:041"
+    assert [batches.wrap_problems(script[i], script[i]["en"]) for i in ids] == [[], [], []]
+
+    def greedy(par, px):
+        lines = [""]
+        for word in par.split(" "):
+            new = f"{lines[-1]} {word}".strip()
+            lines[-1:] = [new] if layout.width(new) <= px else [lines[-1], word]
+        return lines
+
+    for e in script.values():
+        if e["en"] and e["id"] != "banner" and layout.BOX[layout.group(e["id"])][2]:
+            px = layout.BOX[layout.group(e["id"])][0]
+            for par in e["en"].replace("{p}", "{n}").split("{n}"):
+                assert len(layout.wrap(par, px)) == len(greedy(par, px)), e["id"]
+    monkeypatch.setattr(layout, "wrap", greedy)  # the lint must see the lines as drawn
+    full = "m" * (240 // layout.width("m"))  # one word as wide as the box
+    part = "m" * ((240 - layout.width(" Warehouse")) // layout.width("m"))
+    assert batches.wrap_problems({"id": "10:036"}, f"{full} {part} Warehouse District!") == [
+        "name cut in two: Warehouse District", "page with one word: 'District!'"]
+    assert batches.wrap_problems({"id": "01:028"}, f"{full} foe.") == ["stub last line 'foe.'"]
+    assert batches.wrap_problems({"id": "10:036"}, f"{full}{{p}}District!") == []  # the author's own page
 
 
 def test_pages():
