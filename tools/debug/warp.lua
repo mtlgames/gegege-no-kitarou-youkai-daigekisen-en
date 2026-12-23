@@ -23,6 +23,7 @@ local rd, wr = memory.readdword, memory.writedword
 local ENGINE = 0x02185EB4   -- +4 current script task, +0x10 loaded messages, +0x18 text window task id, +0x28 game state
 local SAVE = 0x02082CA4     -- pointer to the save data
 local TASKS_HEAD = 0x0208CE00
+local HERO = 0x02186A28     -- Kitaro's position: x, y, pixels x 0x1000 (0208E548 and 02177DC0 are copies)
 local BASE, PC, WAIT, CHILD, VARS = 0x4C, 0x50, 0x58, 0x2C, 0x8C  -- script task fields
 local MENU = 0x4B0          -- the debug menu inside script 140
 local NONE = 0xFFFFFFFF
@@ -76,7 +77,7 @@ end
 --   "@20XXXXX=N" wait for that task state, hex ("@20XXXXX": any)    "@scene" wait until the scene script runs
 --   "@flag=5E5" wait until that story flag is set
 --   "90" wait frames  "a", "t128,96" press    "!4D0" jump the scene script to that offset    "life=1" set the life left
---   "mash=36EC" press A until the scene script is at that offset (to +FF)
+--   "mash=36EC" press A until the scene script is at that offset (to +FF)    "*218BCDC=80000" write that word to RAM
 local ALL = { 0x1FF }  -- game cleared: the bath in the house menu
 for f = 0x17C, 0x1AD do ALL[#ALL + 1] = f end  -- every area, boss rush and non-stop included
 for f = 0x226, 0x24B do ALL[#ALL + 1] = f end  -- the bath's ingredients (table 0206D22C)
@@ -114,6 +115,11 @@ for name, keys in pairs({ full = "", map = "a 200", nonstop = "a 200 a 300", rus
 end
 SCENES.file_saved, SCENES.house_file = SCENES.house_file, nil
 for i = 0, 139 do SCENES[string.format("s%03d", i)] = { num = i } end
+-- The rooms in their area (row of the table at 02083BCC): the lower screen then shows its name and map
+for i, r in ipairs({ { 0, 4 }, { 51, 61 }, { 29, 39 }, { 9, 18 }, { 73, 86 }, { 62, 72 }, { 40, 50 }, { 19, 28 }, { 87, 100 },
+                     { 101, 110 } }) do
+  for n = r[1], r[2] do SCENES[string.format("s%03d", n)].area = i - 1 end
+end
 -- Script 137, the house: which part plays depends on one flag each. ending1 and ending2: guess, by their length and flags.
 for name, f in pairs({ ch1 = {}, ch2 = { 0x190 }, ch3 = { 0x1A2 }, ch4 = { 0x1AC }, ch5 = { 0x1B6 }, ch6 = { 0x1C4 },
                        ch7 = { 0x1CA }, ch8 = { 0x1DC }, ending1 = { 0x200 }, ending2 = { 0x200, 0x1BB }, epilogue = { 0x61F } }) do
@@ -146,6 +152,53 @@ end
 SCENES.pause_fight = { num = 125, flags = SEEN, keys = FIGHT .. " 150 start 60" }
 SCENES.lost = { num = 125, flags = SEEN, keys = FIGHT .. " life=1" }  -- the first hit ends it: the talk after a defeat
 
+-- Phase 8: every screen with text that the scenes above leave out
+local function rep(s, n) return string.rep(" " .. s, n) end
+local function menu(name, keys) SCENES[name] = { at = HOUSE, flags = ALL, init = all_yokai, keys = READY .. keys } end
+menu("book_pages", "down down a 150 a 100" .. rep("r 28", 85))  -- 86 pages, one every 50 frames
+menu("book_list", "down down a 150" .. rep("right 28", 11))
+menu("bath_all", "down down down a 150" .. rep("right 28", 9) .. " down 28" .. rep("left 28", 9))
+local FILE = "down a 150 up a 250 a 150 down down down a 150 up a 900 start 200 start 200 "  -- the file screen, with one file
+menu("file_load", FILE .. "a 100 a 100 a 100")
+menu("file_erase", FILE .. "down 60 a 100 a 100 up 40 a 200 up 40 a 200 up 40 a")  -- asks three times: it is the last file
+menu("file_empty", FILE .. "a 100 right 60 a 150")
+SCENES.file_record = { at = 0x74, keys = SCENES.file_made.keys .. " a 300 a 300 a 300" }  -- a new file, saved
+-- The three files in RAM are 0xA4 bytes each from 0218BCDC: s16 number (-1 = none), s16 state (8 = damaged)
+local DAMAGE = rep("*218BCDC=80000 *218BD80=80000 2", 90)  -- the game keeps reading the real files back
+SCENES.file_damaged = { at = 0x74, keys = "700 start 200 start" .. DAMAGE .. " a" .. DAMAGE }
+SCENES.file_damaged1 = { at = 0x74, keys = SCENES.file_damaged.keys:gsub(" %*218BD80=80000", "") }
+-- The card fails: the test of each result becomes "movs ip, #1" (not equal)
+SCENES.file_unread = { at = 0x74, keys = "700 start 200 *2066BF8=E3B0C001 start 200" }
+SCENES.file_unsaved = { at = 0x74, keys = SCENES.file_made.keys .. " a 200 *2067270=E3B0C001 a 200" }
+menu("bath_mix","down down down a 150 a 100 a 100 a 200 left 60")
+menu("bath_unknown", "down down down a 150" .. rep("right 28", 9))
+SCENES.bath_unknown.flags = { 0x1FF, 0x17C }  -- no ingredients found
+menu("map_right","a 200 right 30" .. rep("right 30", 2) .. rep("up 30", 5))
+menu("map_left", "a 200 left 60" .. rep("up 30", 5))
+for i, n in ipairs({ 0, 51, 29, 9, 73, 62, 40, 19, 87, 101 }) do  -- the pause screen of each area: its map, then the links
+  SCENES["area" .. i - 1] = { num = n, area = i - 1, keys = "@scene 200 start 80 x 60" }
+end
+for name, s in pairs({ kumo1 = { 29, "136,890" }, kumo2 = { 34, "268,960" }, kumo3 = { 40, "714,890" }, kumo4 = { 45, "368,700" },
+                       shop1 = { 35, "600,640" }, shop2 = { 46, "600,640" }, expo1 = { 77, "190,650" }, expo2 = { 91, "190,650" } }) do
+  SCENES["sign_" .. name] = { num = s[1], keys = "@scene 150 at=" .. s[2] .. " 60" }  -- Kitaro beside the sign
+end
+SCENES.boot = {}  -- no warp: the logos, the opening and the title
+SCENES.credits_all,SCENES.opening_all, SCENES.closing_all = SCENES.credits1, SCENES.opening, SCENES.closing
+SCENES.bravo = { num = 137, flags = { 0x61F }, keys = "@scene mash=356C" }  -- the banner bg085, after the epilogue
+-- Pictures shown in the place of another, { table, row, picture }: bg004, bg005 and spr005 (nothing loads them), the balloon
+-- the game picks by chance after a win
+local BG, SPR = { 0x0207BC6C, 12 }, { 0x0207E368, 8 }
+for name, s in pairs({ bg004 = { BG, 56, 4, "s000" }, bg005 = { BG, 56, 5, "s000" }, spr379 = { SPR, 380, 379, "win127" },
+                       spr005 = { SPR, 19, 5, "map_right" } }) do
+  local sc = {}
+  for k, v in pairs(SCENES[s[4]]) do sc[k] = v end
+  sc.init = function()
+    if SCENES[s[4]].init then SCENES[s[4]].init() end
+    for i = 0, s[1][2] - 4, 4 do wr(s[1][1] + s[2] * s[1][2] + i, rd(s[1][1] + s[3] * s[1][2] + i)) end
+  end
+  SCENES["pic_" .. name] = sc
+end
+
 local steps, wait
 local function step()
   if wait > 0 then wait = wait - 1; return end
@@ -164,6 +217,12 @@ local function step()
     if not t then return end
     if rd(t + PC) < to or rd(t + PC) >= to + 0x100 then L.press("a", 6); L.press("-", 14); wait = 20; return end
   elseif w:match("^life=%d+$") then set_life(tonumber(w:sub(6)))
+  elseif w:match("^at=") then
+    local x, y = w:match("^at=(%d+),(%d+)$")
+    wr(HERO, x * 0x1000); wr(HERO + 4, y * 0x1000)
+  elseif w:sub(1, 1) == "*" then
+    local p, x = w:match("^%*(%x+)=(%x+)$")
+    wr(tonumber(p, 16), tonumber(x, 16))
   elseif w:match("^%d+$") then wait = tonumber(w)
   else L.press(w, 6); L.press("-", 14); wait = 20 end
   table.remove(steps, 1)
@@ -171,6 +230,7 @@ end
 
 local function start(name, keys)
   local sc = SCENES[name] or error("warp.lua: no scene " .. tostring(name))
+  if not (sc.num or sc.at) then steps, wait = {}, 0; return end
   local s, c = rd(boot + BASE), {}
   local function op(...) for _, w in ipairs({ ... }) do c[#c + 1] = w end end
   local function flags() for _, f in ipairs(sc.flags or {}) do op(0x15, f) end end
@@ -249,6 +309,7 @@ local function batch(n)  -- one frame to load the state, then the warp
   if job == #jobs then L.stop(); return end
   if job == 0 then L.save_state("boot.dst") end
   job, jobStart = job + 1, n + 1
+  JOB = job  -- textlog.lua starts a new log for each
   steps, wait = {}, 0
   L.load_state("boot.dst")
 end

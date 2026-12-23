@@ -4,7 +4,7 @@ redrawn pictures of tools/gfx.py, repack.
     python -X utf8 build.py [--marker]     --marker: build/marker.nds instead, every string shows its id (tools/marker.py)
 
 With no edits, or no English in script/, the result is the dump, byte for byte (tests/test_identity.py, test_extract.py).
-Beside the ROM goes <name>.keys.lua, the message tables' sizes, for tools/debug/textlog.lua.
+Beside the ROM goes <name>.keys.lua, the message tables' sizes and a hash per string, for tools/debug/textlog.lua.
 """
 import struct
 import sys
@@ -16,6 +16,7 @@ import check_rom  # noqa: E402
 import engine  # noqa: E402
 import extract  # noqa: E402
 import gfx  # noqa: E402
+import layout  # noqa: E402
 import marker  # noqa: E402
 import ndsrom  # noqa: E402
 import pak  # noqa: E402
@@ -50,6 +51,13 @@ def keys(messages):
         n = struct.unpack_from("<I", b)[0] // 4
         k = out.setdefault(f"{n}:{struct.unpack_from('<I', b, 4 * n - 4)[0]}", i)
         assert messages[k] == b, f"message tables {k} and {i} look the same"  # 17 = 3 once the names are in English
+        at = struct.unpack_from(f"<{n}I", b)
+        for j, p in enumerate(at):  # and "h" + hash of a string's codes = its ids, the way textlog.lua hashes them
+            h = 0
+            while (c := struct.unpack_from("<H", b, p)[0]) < 0xFFFE:
+                h, p = (h * 65599 + c) % 0xFFFFFFFB, p + 2
+            if h:
+                out[f"h{h}"] = f"{out[f'h{h}'][:-1]} {i:02X}{j:02X}'" if f"h{h}" in out else f"'{i:02X}{j:02X}'"
     return "return {" + ",".join(f'["{k}"]={i}' for k, i in out.items()) + "}\n"
 
 
@@ -64,4 +72,9 @@ if __name__ == "__main__":
     if not out.is_file() or out.read_bytes() != data:  # an unchanged ROM keeps its date, so scene states stay valid
         out.write_bytes(data)
     out.with_suffix(".keys.lua").write_text(keys(edits["MSG.PAK"]), encoding="utf-8")
+    if out == OUT:  # for textcover.py: the logs of textlog.lua name a string by its id in hex
+        never = layout.unshown()  # here only its whole entries; single ids are textcover's --waive
+        (OUT.parent / "strings.tsv").write_text("".join(
+            f"{e['id']}\t{int(e['id'][:2]):02X}{int(e['id'][3:]):02X}\n" for n, d in docs.items() if n.startswith("msg")
+            for e in d["entries"] if e["en"] and e["id"][:2] not in never), encoding="utf-8")
     print(f"built {out.relative_to(ROOT)}")

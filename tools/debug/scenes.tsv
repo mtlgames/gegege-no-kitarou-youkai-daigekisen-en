@@ -260,3 +260,53 @@ board22	50=E7C	500
 board23	50=CB0	500
 board24	50=5C0	500
 board25	50=1050	500
+
+# Phase 8: every page, list row and file question; the narrations and the staff roll to their end
+book_pages	204F578=4B1	4700
+book_list	204F578=4B1	950
+bath_all	204F578=579	1400
+map_right	204F578=321	750
+map_left	204F578=321	750
+# loading the file starts the opening narration
+file_load	205761C=192	3500
+file_erase	2066774=4B7	4300
+opening_all	4C=89	2900
+closing_all	4C=89	2600
+credits_all	A4=5F4	7800
+bravo	4C=89	2300
+# The pause screen of each area: its name, its map, then the links
+area0	2045A80=C8	420
+area1	2045A80=C8	420
+area2	2045A80=C8	420
+area3	2045A80=C8	420
+area4	2045A80=C8	420
+area5	2045A80=C8	420
+area6	2045A80=C8	420
+area7	2045A80=C8	420
+area8	2045A80=C8	420
+area9	2045A80=C8	420
+# Kitaro put beside each sign with text
+sign_kumo1	4C=1D	300
+sign_kumo2	4C=22	300
+sign_kumo3	4C=28	300
+sign_kumo4	4C=2D	300
+sign_shop1	4C=23	300
+sign_shop2	4C=2E	300
+sign_expo1	4C=4D	300
+sign_expo2	4C=5B	300
+# Pictures put in the place of another (warp.lua says why)
+pic_bg004	4C=0	400
+pic_bg005	4C=0	400
+pic_spr379	50=374	1300
+# No warp: logos, title, the characters by name. Nothing to prove but sprites on screen
+boot	20241A4=C8	4250
+# The file screen's other answers (damaged files and card failures are made in RAM), the bath's other lines
+file_record	205761C=192	3200
+file_empty	2066774=3E9	3200
+file_damaged	2066774=259	2000
+file_damaged1	2066774=259	2000
+file_unread	2066774=270F	1200
+file_unsaved	2066774=270F	2100
+bath_mix	20628C4=25A	900
+bath_unknown	20628C4=C8	800
+pic_spr005	204F578=321	750

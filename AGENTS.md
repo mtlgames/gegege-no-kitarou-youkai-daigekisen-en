@@ -8,6 +8,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 - Extract:  `python -X utf8 tools/extract.py`  -> script/*.json (keeps every `en`; format: `docs/re/text.md`)
 - Marker:   `python -X utf8 build.py --marker` -> build/marker.nds, every string shows its id
 - Tour:     `python -X utf8 tools/tour.py talk` (every dialogue page against its expected pixels), `tools/tour.py scenes` (which string shows in which box); `--rom build/kitaro_daigekisen_en.nds` for the English build; run in the background
+- Visual QA: `tools/tour.py talk` and `scenes --every 50` on the English build, `scenes --every 50 --rom jp`, then `tools/tour.py sheets` -> `work/qa/sheets`, logs in `work/qa/cover`; `tools/gfxcover.py` (which scene loads each picture), `tools/skill.py textcover.py work/qa/cover build/strings.tsv --waive docs/text_unshown.tsv`; then `qa_gate.py` and `vqa.py` with `docs/visual-qa-brief.md` (skill, §Visual QA). `tour.py scenes NAME ..` runs single scenes
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Graphics: `python -X utf8 tools/gfx.py [bg086 ..]` -> work/gfx/out, before and after pictures; `build.py` puts them into the ROM
 - Fixes:    `python -X utf8 tools/fixes.py FILE --since none` (lines `NN:NNN English`) checks box fit and glossary, then writes `script/`

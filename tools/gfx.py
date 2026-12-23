@@ -456,7 +456,8 @@ def plate(n):
         s.ncgr, s.px, s.cells = full.ncgr, np.zeros_like(full.px), full.cells
         p = s.cell(0)
         lines = two(PLATES[n])
-        text(p, (0, 0, 144, 64), lines, BRUSH, 44, BLACK, (180, 180, 180), 1, least=.62,
+        rect = (0, 0, 118, 64) if len(lines) > 1 else (0, 0, 144, 48)  # clear of the encyclopedia's seal, low on the right
+        text(p, rect, lines, BRUSH, 44, BLACK, (180, 180, 180), 1, least=.62,
              lead=31 if len(lines) > 1 else None, smallest=20)
         s.ncer = entry("SPR_NCER.PAK", full.c)
         return s, [p]

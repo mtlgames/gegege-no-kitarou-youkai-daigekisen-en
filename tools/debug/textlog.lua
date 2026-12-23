@@ -1,8 +1,9 @@
 -- Logs every string the game draws, with the box it goes to. Add it to any run, after warp.lua:
 --   emu.py build/marker.nds .. --script tools/debug/warp.lua --script tools/debug/textlog.lua --var "MSGKEYS='build/marker.keys.lua'"
 -- MSGKEYS (default build/kitaro_daigekisen_en.keys.lua) is written by build.py with the ROM: use the one of the ROM that runs.
---   TEXT <entry><string>             hex id, once per run (textcover.py reads these)
+--   TEXT <entry><string>             hex id, once per run or BATCH scene (textcover.py reads these)
 --   BOX NN:NNN <caller> x y w h flags font   tiles; once per string and box. caller = address after the draw call, "talk" = dialogue window
+--   PAK <archive> <entry>            every archive entry loaded, again after 600 frames: which scene shows which picture
 -- At full speed the emulator misses the first call of a hooked function after a boot or state load, so a string drawn once,
 -- like the area name of a room, is not logged. With emu.py --debugger nothing is missed, 10 times slower.
 local keys = dofile(ROOT .. (MSGKEYS or "build/kitaro_daigekisen_en.keys.lua"))
@@ -39,6 +40,20 @@ local function draw(sp)  -- 020357B0: r1-r3 = x y w; stack: h, first tile, flags
 end
 L.on_exec(0x020357B0, function() draw(reg(13)) end)
 L.on_exec(0x020357B8, function() draw(reg(13) + 0x58) end)
+-- The draw loop, r8 = text, r0 = 2 x position: a missed letter does not matter. Finds the id by the string's hash (build.py)
+local drawn, pos = 0, 0
+L.on_exec(0x02034D40, function()
+  local p, h, i = reg(8), 0, reg(0)
+  local known = p == drawn and i > pos
+  drawn, pos = p, i
+  if known then return end
+  for _ = 1, 1100 do
+    local c = memory.readword(p)
+    if c >= 0xFFFE then break end
+    h, p = (h * 65599 + c) % 0xFFFFFFFB, p + 2
+  end
+  for id in (keys["h" .. string.format("%.0f", h)] or ""):gmatch("%x+") do once("TEXT " .. id) end
+end)
 -- dialogue without a hook: the window task (id at 02185ECC) keeps the text at +94, the talk's messages are at 02185EC4
 local shown
 local function same(a, b)
@@ -68,6 +83,24 @@ L.on_frame(function(n)
     end
   end
 end)
+local frame, loaded, lastJob = 0, {}, nil
+L.on_frame(function(n)
+  frame = n
+  if JOB ~= lastJob then lastJob, loaded, seen, shown = JOB, {}, {}, nil end
+end)
+local function pak()  -- r0 = "/NAME.PAK", r1 = entry
+  local p, name = reg(0), ""
+  if not ram(p) then return end
+  for i = 1, 12 do
+    local c = memory.readbyte(p + i)
+    if c == 46 or c == 0 then break end
+    name = name .. string.char(c)
+  end
+  local key = name .. " " .. reg(1)
+  if frame - (loaded[key] or -600) >= 600 then loaded[key] = frame; L.log("PAK " .. key) end
+end
+L.on_exec(0x0201620C, pak)
+L.on_exec(0x02016258, pak)
 local function layer(c, text)  -- draw into a text layer: the script opcodes, the home in the encyclopedia
   box(text, string.format("%08X - - %d %d %d %d", reg(14), rd(c + 0x14), rd(c + 0x18), rd(c + 4) % 16, rd(c + 0xC)))
 end

@@ -4,8 +4,9 @@ Static sweep of every picture in the ROM (2026-12-23), read by eye on contact sh
 streamed frames, all `STGDATA`, `OYAJIBATH` and `CUTINDATA` tilesets. Render again: `pak.py`, then `nitro.py bg|spr OUT`, `stage.py OUT`, `contact.py`.
 
 State: `done` = redrawn in English by `tools/gfx.py` (run it alone for before and after pictures in `work/gfx/out`), `keep` = stays,
-with the reason, `todo` = still to redraw (`tests/test_recon.py` fails on one). Phase 8 checks each row in the game.
-The game has not been toured yet: scenes are read from the picture (guess) except the boot screens. Phase 5's marker tour checks for missed rows.
+with the reason, `todo` = still to redraw (`tests/test_recon.py` fails on one). `tools/gfxcover.py`
+names the tour scenes that load each row (`tools/debug/scenes.tsv`) and fails on a row no scene loads, unless it says "never loaded".
+The game never loads bg004, bg005 and spr005: the scenes `pic_*` put them in the place of another picture.
 
 ## Formats (verified: they render)
 
@@ -41,6 +42,9 @@ The game has not been toured yet: scenes are read from the picture (guess) excep
 
 ## Bath minigame (`OYAJIBATH`, compressed)
 
+Never shown: ARM9 has no path to `OYAJIBATH.PAK` or `CUTINDATA.PAK` (every other archive's is there), and the bath played to
+its end goes back to the house without a result. The redraws were only checked as pictures.
+
 | Id | Japanese | State |
 |---|---|---|
 | 4 + map 5 | せいこう | done |
@@ -64,9 +68,9 @@ The game has not been toured yet: scenes are read from the picture (guess) excep
 | spr545 | なにかボタンを押すのじゃ | done |
 | spr379 | イェス, ダディ! (balloons, streamed) | done |
 | spr380 | イェス, おとっつぁん! (balloons, streamed) | done |
-| spr395, 401, 404, 424, 427, 428 | 仮 (placeholder drink icons) | keep: placeholders, not expected in play (guess); check in phase 8 |
+| spr395, 401, 404, 424, 427, 428 | 仮 (placeholder drink icons) | keep: placeholders, never loaded (no row of the ingredient table `0206D22C` has them) |
 | spr190 | wooden sign, scribble | keep: not readable |
-| spr161, 180, 314 and others | 金 on Konaki Jiji's bib | keep: character design |
+| spr161, 180 and others | 金 on Konaki Jiji's bib | keep: character design |
 
 ## Cut-in names (streamed, some sliding in as cut pieces of the same word)
 
