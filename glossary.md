@@ -13,7 +13,7 @@ Voices and examples: `docs/style-reference.md`. Plot: `docs/synopsis.md`.
 - Punctuation map: 「」 -> "...", ・・・ -> ..., ！？ -> !?
 - 『』 round the name of a yokai, place or item is only emphasis: drop it. Round quoted words it becomes "...".
 - The game writes the reading of a kanji behind it in brackets, 妖気(ようき): never carry that into English.
-- Yokai names stay Japanese (Hepburn, no macrons, hyphen before Nyudo, Onna and the like). Western monsters and names that are
+- Yokai names stay Japanese (Hepburn, no macrons, hyphen before Nyudo, Onna and the like; only exception: Wanyudo). Western monsters and names that are
   plain descriptions get English (Witch, Wind God, Two-Headed Mummy).
 
 ## Characters
@@ -61,6 +61,7 @@ Crunchyroll's subtitles use "Daddy Eyeball" and "Ratman"; the rows below keep th
 | ぬまごぜん | Numagozen | | | |
 | いつまでん | Itsumaden | | | |
 | ゆきにゅうどう | Yuki-Nyudo | | | |
+| わにゅうどう / 輪入道 | Wanyudo | | exception to the hyphen rule: the common English spelling (D11) | Wa-Nyudo |
 | カルラ様 | Karura-sama | | | |
 
 ## Places

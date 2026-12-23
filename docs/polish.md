@@ -80,3 +80,15 @@
 - [ ] `13:040` - まかせられるですたい - "in y'all's hands" is a stumble in a sincere send-off, and the drawl is already clear from the rest. - "...I can leave it to y'all."
 - [ ] `13:043` - 妖気を 消しましょう!! - "put an end to the aura" is a little abstract for the chapter's closing vow. - "...and wipe out the aura of the Demon World!!"
 - [ ] `13:053` - もうゴールは目の前じゃ! - "The goal" sounds like a game term rather than Medama Oyaji. - "We're almost there! Keep at it, Kitaro, my boy!"
+- [ ] This file (phase 6 review) - rows that cover the same string twice: `09:005`/`09:012`, `09:020`, `09:061`, `19:006` and its two siblings, `19:010`, `19:018`/`19:032`, `18:020-022`, `21:000-002`. `09:020` and `19:010` have two different suggestions: pick one. For `13:055` the open row wins over the ticked one: おとなしくするんだ! is "That's enough" in `05:050`, `05:075` and `08:064` too.
+- [ ] `spr005` (`tools/gfx.py`) - オフィス街 - drawn "Office District", but the travel map, `00:006` and the dialogue call the area Downtown. - draw "Downtown", or add a glossary row that says why it differs.
+- [ ] `glossary.md` - the 20 drinks are prose, so lint does not check them, and ジュカイ (`08:052`) has no row. - one table row per drink, and ジュカイ = Sea of Trees (天火: see `05:088` above).
+- [ ] `01:035` - 化けイカ - is it a named yokai? If so, it follows the glossary's rule for names.
+- [ ] `01:098` - "souvenir" is not in the Japanese. - drop it.
+- [ ] `02:000` - "None" as a place of origin: check how it reads on screen.
+- [ ] `02:005`, `02:010` - "Great Britain" or "Britain": pick one.
+- [ ] `03:013` - かりーか - Karika or Kalika, not verified: check its encyclopedia text for an Indian origin. If it changes, change `17:013` with it (it has no name plate).
+- [ ] `16:022-040` - "X's page of the Encyclopedia" is stiff and repeats "Encyclopedia". Decide together with the `16:034-040` row above.
+- [ ] `07:070` - Ittan Momen's entrance line differs from the same line in `11:044` ("Just leave it to me!!"). - use the `11:044` wording.
+- [ ] `stg224`, `stg254` (`tools/gfx.py`) - a flat light box shows round "Kumo Island Coast" on the dark night signs. - patch them row by row from the paper colour beside the text; check at 1:1 in phase 8.
+- [ ] `spr289` (`tools/gfx.py`) - "DONE" in the red seal is thin and hard to read. - a tick, a heavy "OK", or white letters on a filled seal; judge it on the encyclopedia page in phase 8.
