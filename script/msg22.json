@@ -4,12 +4,12 @@
   {
    "id": "22:000",
    "jp": "{n}『かみの毛バリ』{n}Yボタンを　おす。{n}ボタンを　たくさん　おすと{n}たくさん　ハリがとばせるぞ!{n}{n}{n}{n}{n}{n}{n}",
-   "en": "Hair Needles{n}{n}Press the Y Button.{n}Press it many times{n}to shoot many needles!"
+   "en": "Hair Needles{n}{n}Press the Y Button.{n}The more you press it,{n}the more needles you shoot!"
   },
   {
    "id": "22:001",
    "jp": "『リモコンげた　その1』{n}Xボタンを　おす。{n}一度　とばすと　もどるまで{n}つかえないから注意!{n}テキをつきぬけて　とぶぞ!{n}{n}{n}{n}{n}{n}{n}",
-   "en": "Remote-Control Geta, Part 1{n}{n}Press the X Button.{n}Once fired, you can't use them again{n}until they come back, so watch out!{n}They fly right through enemies!"
+   "en": "Remote-Control Geta, Part 1{n}{n}Press the X Button.{n}Once you fire them, you can't use them{n}again until they come back, so watch out!{n}They fly right through enemies!"
   },
   {
    "id": "22:002",
@@ -129,7 +129,7 @@
   {
    "id": "22:025",
    "jp": "　　　　『注意!!』{n}←かぼちゃ出口あり{n}　　かぼちゃにすいこまれると{n}　　　ここに　もどされるぞ!{n}{n}{n}{n}{n}{n}{n}{n}",
-   "en": "Watch Out!!{n}{n}← Pumpkin exit this way!{n}If a pumpkin sucks you in,{n}you'll be brought back here!"
+   "en": "Watch Out!!{n}{n}← Pumpkin exit!{n}If a pumpkin sucks you in,{n}you'll be brought back here!"
   }
  ]
 }

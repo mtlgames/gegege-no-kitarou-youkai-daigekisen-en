@@ -40,7 +40,7 @@
   {
    "id": "19:006",
    "jp": "きろくをセーブ中じゃから{n}でんげんを{n}切っちゃいかんぞ!",
-   "en": "I'm saving your record now, so don't you dare turn off the power!",
+   "en": "I'm saving your record now, so you mustn't turn off the power!",
    "speaker": "Medama Oyaji"
   },
   {
@@ -63,13 +63,13 @@
   {
    "id": "19:010",
    "jp": "どのファイルの{n}きろくを消すんじゃな?",
-   "en": "Which file's record do you want to erase?",
+   "en": "Now then, which file's record shall we erase?",
    "speaker": "Medama Oyaji"
   },
   {
    "id": "19:011",
    "jp": "このファイルのきろくを{n}消していいんじゃな?",
-   "en": "Erase this file's record, then?",
+   "en": "Shall I erase this file's record, then?",
    "speaker": "Medama Oyaji"
   },
   {
@@ -81,7 +81,7 @@
   {
    "id": "19:013",
    "jp": "きろくをロード中じゃから{n}でんげんを{n}切っちゃいかんぞ!",
-   "en": "I'm loading your record now, so don't you dare turn off the power!",
+   "en": "I'm loading your record now, so you mustn't turn off the power!",
    "speaker": "Medama Oyaji"
   },
   {
@@ -93,7 +93,7 @@
   {
    "id": "19:015",
    "jp": "きろくを消しているから{n}でんげんを{n}切っちゃいかんぞ!",
-   "en": "I'm erasing the record now, so don't you dare turn off the power!",
+   "en": "I'm erasing the record now, so you mustn't turn off the power!",
    "speaker": "Medama Oyaji"
   },
   {
@@ -110,7 +110,7 @@
   {
    "id": "19:018",
    "jp": "このファイルは{n}からっぽじゃ!!",
-   "en": "This file is empty!!",
+   "en": "Why, this file is empty!!",
    "speaker": "Medama Oyaji"
   },
   {
@@ -186,19 +186,19 @@
   {
    "id": "19:032",
    "jp": "このファイルは{n}からっぽじゃ!!",
-   "en": "This file is empty!!",
+   "en": "Why, this file is empty!!",
    "speaker": "Medama Oyaji"
   },
   {
    "id": "19:033",
    "jp": "プレイ時間は{v0}時間{v1}分{n}古今ずかんは{v2}%じゃ{n}そざいは{v3}%じゃ",
-   "en": "Play time: {v0} hr {v1} min{n}Encyclopedia: {v2}%{n}Ingredients: {v3}%",
+   "en": "{v0} hours {v1} minutes played.{n}The Encyclopedia is at {v2}%,{n}and the ingredients at {v3}%!",
    "speaker": "Medama Oyaji"
   },
   {
    "id": "19:034",
    "jp": "プレイ時間:{v0}時間{v1}分",
-   "en": "Play time: {v0} hr {v1} min"
+   "en": "Play time: {v0} hours {v1} minutes"
   }
  ]
 }

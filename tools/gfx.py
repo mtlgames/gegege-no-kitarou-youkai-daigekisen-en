@@ -583,7 +583,7 @@ def bar(p, label):
 def seal(p, label):
     """red stamp: the ring stays"""
     clear(p, (6, 6, 20, 20), ())
-    text(p, (5, 6, 23, 20), label, TINY, 8, (222, 0, 0), sharp=True, least=1)
+    text(p, (6, 6, 20, 20), label, FAT, 16, (222, 0, 0), sharp=True, least=.7)
 
 
 def press(p, label):
@@ -741,8 +741,8 @@ def stage(n, *signs, name="STGDATA.PAK"):
     return picture(Stage, n, [r for a, b, _ in signs for r in (a, b)], name, paint=paint)
 
 
-def road(x, y):
-    return sign((x, y, 88, 19), "Kumo Island Coast", NARROW, 13, (49, 49, 49), dark(150), box=(x, y - 1, 87, 20), least=.75)
+def road(x, y, night=False):
+    return sign((x, y, 88, 19), "Kumo Island Coast", NARROW, 13, (49, 49, 49), dark(140 if night else 150),box=(x, y - 1, 87, 20), least=.75)
 
 
 def shop(night):
@@ -764,7 +764,7 @@ def expo(green):
 
 PICTURES = {f"spr{192 + n}": plate(n) for n in range(len(PLATES))}
 PICTURES |= {
-    "spr005": cells(5, {(0, 1): "GeGeGe Forest", (2, 3): "Office District", (4, 5): "Kumo Island", (6, 7): "Warehouse District",
+    "spr005": cells(5, {(0, 1): "GeGeGe Forest", (2, 3): "Downtown", (4, 5): "Kumo Island", (6, 7): "Warehouse District",
                         (8, 9): "Amusement Park"}, place),
     "spr018": cells(18, {0: "Go Out", 1: "Go Out", 2: "Save", 3: "Save", 4: ["Yokai", "Encyclopedia"], 5: "View Encyclopedia",
                          6: "Power Up", 7: "Teacup Bath", 8: "Quit Game", 9: "Quit Game"}, house),
@@ -783,7 +783,7 @@ PICTURES |= {
     "spr028": cells(28, {0: "This Time"}, bar),
     "spr029": cells(29, {0: "Best Time"}, bar),
     "spr045": cells(45, {(1, 2): "AREA", (3, 4): "LINKS"}, area_map),  # "map" does not fit in 29 px; both open a map
-    "spr289": cells(289, {0: "DONE"}, seal),  # on entries whose finds are complete
+    "spr289": cells(289, {0: "OK"}, seal),  # on entries whose finds are complete
     "spr545": cells(545, {1: "Press any button!"}, press),
     "spr379": balloons(379, "Yes,", "Daddy!"),
     "spr380": balloons(380, "Yes,", "Pops!"),
@@ -829,8 +829,8 @@ PICTURES |= {
         sign((920, 165, 16, 32), "SAND", TINY, 8, (205, 213, 238), light(125), box=(916, 174, 23, 12), sharp=True, least=1)),
     "stg164": stage(164, road(186, 874)),
     "stg194": stage(194, road(170, 946)),
-    "stg224": stage(224, road(610, 874)),
-    "stg254": stage(254, road(266, 690)),
+    "stg224": stage(224, road(610, 874, True)),
+    "stg254": stage(254, road(266, 690, True)),
     "stg200": stage(200, shop(False)),
     "stg260": stage(260, shop(True)),
     "stg202": stage(202, shop(False), *flags(False)),

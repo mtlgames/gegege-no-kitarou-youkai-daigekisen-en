@@ -22,7 +22,7 @@
   {
    "id": "12:002",
    "jp": "鬼太郎ったら{n}何を　おどろいてるの?",
-   "en": "Oh, Kitaro, what are you so surprised about?",
+   "en": "Honestly, Kitaro, what are you so surprised about?",
    "cue": [
     "23:58C 47/2"
    ],
@@ -76,7 +76,7 @@
   {
    "id": "12:008",
    "jp": "うん!{n}じゃあ　行く前にいつもの…{n}元気が出る　おうえんを{n}やってあげるね!",
-   "en": "Okay! Then, before you go...{p}...here's my usual cheer to pep you up!",
+   "en": "Okay! Then, before you go...{p}...let me give you my usual cheer to pep you up!",
    "cue": [
     "23:5D4 47/2"
    ],
@@ -185,7 +185,7 @@
   {
    "id": "12:021",
    "jp": "『そう頭』のミイラだって!?{n}{n}たしか　左の顔の口から{n}氷を…{n}右の顔の口から{n}火を　はく…{n}2つの頭を　持つ{n}エジプトの　ミイラ男?",
-   "en": "The Two-Headed Mummy, you say!?{p}If I remember right, his left mouth breathes ice...{p}...and his right mouth breathes fire...{p}The mummy from Egypt with two heads?",
+   "en": "The Two-Headed Mummy!?{p}If I remember right, his left mouth breathes ice...{p}...and his right mouth breathes fire...{p}The mummy from Egypt with two heads?",
    "cue": [
     "121:180 141/1"
    ],
@@ -284,7 +284,7 @@
   {
    "id": "12:032",
    "jp": "う~む…魔界(まかい)の{n}妖気(ようき)とは…{n}魔界(まかい)にたちこめる{n}空気みたいなモノなんじゃよ{n}おそらく　だれかが{n}魔界(まかい)と人間界を…{n}つないだせいで　魔界{n}(まかい)の妖気(ようき)が{n}人間界に　流れ出て{n}いるんじゃろう…{n}じゃから　人間界を{n}元にもどすには…{n}そのつないでいる所を{n}こわすひつようがあるんじゃ",
-   "en": "Hmm... The aura of the Demon World, you see...{p}...is like the air that hangs over the Demon World.{p}Most likely, somebody has joined the Demon World and the human world...{p}...and that's why the aura of the Demon World is flowing into ours...{p}So to set the human world right again...{p}...we have to destroy whatever is joining the two.",
+   "en": "Hmm... The aura of the Demon World, you see...{p}...is like the air that hangs over the Demon World.{p}Most likely, somebody has linked the Demon World to the human world...{p}...and that's why the aura of the Demon World is flowing into ours...{p}So to set the human world right again, my boy...{p}...we must destroy the spot where the two are linked.",
    "cue": [
     "137:19C8 44/0"
    ],

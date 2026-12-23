@@ -49,7 +49,7 @@
   {
    "id": "11:005",
    "jp": "今　いろいろと調べてるから{n}きっと　みんな　助かるよ",
-   "en": "I'm looking into all sorts of things right now.{p}I'm sure they'll all be fine.",
+   "en": "I'm looking into it every way I can.{p}I'm sure they'll all be fine.",
    "cue": [
     "46:474 48/2"
    ],
@@ -130,7 +130,7 @@
   {
    "id": "11:014",
    "jp": "いや　でも考えていても{n}始まらないね{n}今は　とにかく前へ{n}進まないとね",
-   "en": "No, it's all right. Thinking won't get us anywhere, though.{p}For now, I just have to keep moving forward.",
+   "en": "No, it's all right. Just thinking won't get me anywhere.{p}For now, I have to keep moving forward.",
    "cue": [
     "46:668 48/2"
    ],
@@ -194,7 +194,7 @@
   {
    "id": "11:022",
    "jp": "フム…よかろう…{n}{n}ここで死ぬ　お前のために{n}答えてやろう{n}この国は　わしの姉{n}『きゅうびのきつね』の…{n}かたき　だからじゃ!!!{n}{n}だから　わしは西洋妖怪の{n}みかたをして…{n}この国に住む　すべてのモノを{n}ほろぼすのじゃ!!",
-   "en": "Hmm... Very well...{p}Since you are about to die here, I shall answer you.{p}Because this land was the ruin of my elder sister, the Nine-Tailed Fox!!!{p}That is why I side with the Western yokai...{p}...and will destroy every last thing that lives in this land!!",
+   "en": "Hmm... Very well...{p}Since you are about to die here, I shall answer you.{p}Because this land destroyed my elder sister, the Nine-Tailed Fox!!!{p}That is why I side with the Western yokai...{p}...and will destroy every last thing that lives in this land!!",
    "cue": [
     "122:1A4 38/1"
    ],
@@ -302,7 +302,7 @@
   {
    "id": "11:034",
    "jp": "やれやれ……{n}さわがしいのう……{n}わしだって　じじいなんぞに{n}心配されたくないわい",
-   "en": "Good grief... What a racket...{p}As if I'd want some old geezer worrying about me.",
+   "en": "Good grief... What a racket...{p}As if I'd want that old geezer worrying about me.",
    "cue": [
     "139:146C 4D/1"
    ],
@@ -347,7 +347,7 @@
   {
    "id": "11:039",
    "jp": "………　………　………{n}………　………{n}砂かけばばあ{n}どうやら　この妖気(ようき){n}魔界(まかい)の妖気{n}(ようき)って言うらしいんだ",
-   "en": "... ... ...{p}... ...{p}Sunakake Babaa, this aura...{p}...is apparently called the aura of the Demon World.",
+   "en": "... ... ...{p}... ...{p}Sunakake Babaa, this aura...{p}...it seems it's called the aura of the Demon World.",
    "cue": [
     "139:15A0 141/0"
    ],
@@ -356,7 +356,7 @@
   {
    "id": "11:040",
    "jp": "なんと!?　魔界(まかい)の{n}妖気(ようき)じゃと!?{n}うぬ~~{n}聞いたことがないの~…{n}………　………　………{n}………　………{n}…そう言えばな{n}市街地(しがいち)の方に…{n}妖気(ようき)が　集まって{n}いるよう　じゃったがな……",
-   "en": "What!? The aura of the Demon World!?{p}Hmmm... Never heard of it...{p}... ... ...{p}... ...{p}...Come to think of it...{p}...the aura did seem to be gathering over Downtown...",
+   "en": "What!? The aura of the Demon World!?{p}Hmmm... Never heard of it...{p}... ... ...{p}... ...{p}...Come to think of it...{p}...the aura did seem to be gathering downtown...",
    "cue": [
     "139:15AC 141/2"
    ],
@@ -428,7 +428,7 @@
   {
    "id": "11:048",
    "jp": "よくやったぞ!　鬼太郎!{n}あと　もう少しじゃ",
-   "en": "Well done, Kitaro! Just a little further now.",
+   "en": "Well done, Kitaro, my boy! Just a little further now!",
    "cue": [
     "122:64C 44/0"
    ],
@@ -437,7 +437,7 @@
   {
    "id": "11:049",
    "jp": "お前をたおして　反物{n}(たんもの)に　してやろう!",
-   "en": "I shall defeat you and make you into a bolt of cloth!",
+   "en": "I shall strike you down and turn you into a bolt of cloth!",
    "cue": [
     "122:45C 38/1"
    ],
@@ -446,7 +446,7 @@
   {
    "id": "11:050",
    "jp": "そうは　いかないぞ!{n}『中国妖怪チー』!!",
-   "en": "I won't let you, Chi!!",
+   "en": "Not a chance, Chi!!",
    "cue": [
     "122:480 141/1"
    ],

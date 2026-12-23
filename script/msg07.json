@@ -410,7 +410,7 @@
   {
    "id": "07:046",
    "jp": "今の妖怪は　たしか…{n}『すいこ』!{n}ほこらを　いたずらされて{n}おこってたのか……{n}そうとは　しらずに{n}ごめんよ……{n}これでゆっくり　ねむれるかな?",
-   "en": "That yokai just now... If I remember right, that was Suiko!{p}So it was angry because somebody messed with its shrine...{p}I didn't know that. I'm sorry...{p}I wonder if it can rest in peace now.",
+   "en": "That yokai just now... If I remember right, that was Suiko!{p}So it was angry because somebody messed with its shrine...{p}I didn't know that. I'm sorry...{p}Can you rest in peace now?",
    "cue": [
     "112:214 43/1"
    ],
@@ -419,7 +419,7 @@
   {
    "id": "07:047",
    "jp": "ま~　二人とも　ぶじで{n}よかったわい~{n}しかし　『ぎゅうき』の{n}ふういんを　とくとはの~…{n}だれが　そんなマネを{n}したんじゃろうかの~",
-   "en": "Well, well, both safe and sound. What a relief!{p}But to break the seal on Gyuki...{p}Who would go and do a thing like that?",
+   "en": "Well, well, Sunakake and Konaki are both safe and sound. What a relief!{p}But to break the seal on Gyuki...{p}Who would go and do a thing like that?",
    "cue": [
     "137:A84 43/0"
    ],
@@ -428,7 +428,7 @@
   {
    "id": "07:048",
    "jp": "そうですね~{n}父さん…{n}どうなることかと{n}思いましたよ{n}でも　何事もなくて{n}よかったです",
-   "en": "I wonder, Father...{p}I was really worried for a while there.{p}I'm glad nobody came to harm.",
+   "en": "I wonder, Father...{p}I was really worried for a while there.{p}I'm glad it all turned out fine.",
    "cue": [
     "137:A90 43/2"
    ],
@@ -437,7 +437,7 @@
   {
    "id": "07:049",
    "jp": "これで　ぬりかべが妖怪病院{n}からもどってきて…{n}一反もめんが　帰ってくれば{n}全員集合じゃの~",
-   "en": "Now Nurikabe just has to get back from the Yokai Hospital...{p}...and once Ittan Momen comes home, everyone will be together again.",
+   "en": "Now, once Nurikabe is back from the Yokai Hospital...{p}...and Ittan Momen comes home, we'll all be together again.",
    "cue": [
     "137:A9C 43/0"
    ],
@@ -473,7 +473,7 @@
   {
    "id": "07:053",
    "jp": "どうしたんだい　ネコ娘?{n}そんなに　あわてて……",
-   "en": "What's wrong, Neko Musume? Why the hurry...?",
+   "en": "What's wrong, Neko Musume? Why so flustered...?",
    "cue": [
     "137:BC0 46/0"
    ],
@@ -590,7 +590,7 @@
   {
    "id": "07:066",
    "jp": "え!?{n}…ますます心配だな…{n}父さん　ちょっと　様子を{n}見に行ってきます…",
-   "en": "What!?{p}...Now I'm even more worried...{p}Father, I'll go and see what he's up to...",
+   "en": "What!?{p}...Now I'm even more worried...{p}Father, I'll go and check on him...",
    "cue": [
     "139:A94 43/0"
    ],
@@ -626,7 +626,7 @@
   {
    "id": "07:070",
    "jp": "鬼太郎ど~~ん{n}助けに来たばい{n}おいどんに{n}まかせときんしゃい!!",
-   "en": "Kitaro-dooon! I've come to help y'all!{p}Just you leave it to me!!",
+   "en": "Kitaro-dooon! I've come to help y'all!{p}Just leave it to me!!",
    "cue": [
     "36:FCC 4F/1"
    ],

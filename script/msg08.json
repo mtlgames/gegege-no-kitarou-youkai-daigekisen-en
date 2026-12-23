@@ -22,7 +22,7 @@
   {
    "id": "08:002",
    "jp": "うん　そうなんだけど{n}お客さん　ぜんぜんなのよ~{n}で　鬼太郎は　何しに{n}ここに来たの?",
-   "en": "Yeah, it is, but there are hardly any customers...{p}So, Kitaro, what are you doing here?",
+   "en": "Yeah, it is, but we haven't had a single customer...{p}So, Kitaro, what are you doing here?",
    "cue": [
     "13:3AC 47/2"
    ],
@@ -175,7 +175,7 @@
   {
    "id": "08:019",
    "jp": "そんなの{n}いつものことじゃない!{n}あ　そうだ!{n}鬼太郎~!!{n}また　おうえんしてあげる!",
-   "en": "Oh, isn't he always up to something!?{p}Oh, I know!{p}Kitarooo!! I'll cheer you on again!",
+   "en": "Jeez, he's ALWAYS up to something!{p}Oh, I know!{p}Kitarooo!! I'll cheer you on again!",
    "cue": [
     "13:5F4 47/2"
    ],
@@ -316,7 +316,7 @@
   {
    "id": "08:036",
    "jp": "そ　そうなんだよ……{n}{n}オレもマズイな~って{n}思ったんだけどよ~…{n}スゲー大金を{n}つまれちまってさ~{n}それに目が{n}くらんじまったんだよ…{n}………　………{n}ちくしょう…{n}『しゅのぼん』のヤツ…{n}オレまで　だましやがって…{n}こうなったら　あいつら{n}ただじゃあ　すまさね~ぞ!{n}オレ　これから{n}『しゅのぼん』の所に行って…{n}『ぬらりひょん』の{n}たくらみを　さぐってくるぜ!{n}あいつらの　たくらみ{n}ぶっつぶして　やろーぜ{n}それで　今までのこと{n}チャラにしてくれよ~{n}な!　鬼太郎~…{n}たのむよ~…",
-   "en": "Y-yeah, I have...{p}I kinda figured it was a bad idea, too, but...{p}...he piled up this HUGE stack of cash...{p}...and I couldn't see past it...{p}... ...{p}Damn it all...{p}That Shunobon! He played me for a sucker, too...{p}I ain't lettin' those guys get away with it now!{p}I'm goin' straight to Shunobon...{p}...and I'm gonna sniff out what Nurarihyon's plottin'!{p}Let's smash up their little scheme!{p}And then we call it even for everything up to now, okay?{p}C'mon, Kitarooo... Pleeease...",
+   "en": "Y-yeah, I have...{p}I kinda figured it was a bad idea, too, but...{p}...he piled up this HUGE stack of cash...{p}...and I couldn't see past it...{p}... ...{p}Damn it all...{p}That Shunobon! He played me for a sucker, too...{p}I ain't lettin' those guys get away with it now!{p}I'm goin' straight to Shunobon...{p}...and I'm gonna sniff out what Nurarihyon's plottin'!{p}Let's smash up their little scheme!{p}And then we're square for all that other stuff, yeah?{p}C'mon, Kitarooo... Pleeease...",
    "cue": [
     "125:57C 4B/2"
    ],
@@ -451,7 +451,7 @@
   {
    "id": "08:051",
    "jp": "なんじゃと!?{n}一反もめんが……",
-   "en": "What!? Ittan Momen did...?",
+   "en": "What's that!? Ittan Momen, captured...!?",
    "cue": [
     "137:1070 44/0"
    ],
@@ -523,7 +523,7 @@
   {
    "id": "08:059",
    "jp": "鬼太郎~　ビックリしただろう?{n}じゃあ　オレは帰るぜ!{n}あばよ~~!!!",
-   "en": "Kitarooo! Gave ya a scare, didn't I?{p}Welp, I'm outta here! See yaaa!!!",
+   "en": "Kitarooo! Surprised ya, didn't I?{p}Welp, I'm outta here! See yaaa!!!",
    "cue": [
     "16:1088 4B/1"
    ],

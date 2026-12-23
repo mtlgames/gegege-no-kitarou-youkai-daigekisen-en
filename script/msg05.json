@@ -67,7 +67,7 @@
   {
    "id": "05:007",
    "jp": "ど　どうしたんですか!?{n}父さんっ!!!!{n}いったい　何が書いて{n}あったんですか!?",
-   "en": "Wh-what is it, Father!?{p}What on earth does it say!?",
+   "en": "Wh-what is it!? Father!!!!{p}What on earth does it say!?",
    "cue": [
     "137:4B0 43/2"
    ],
@@ -202,7 +202,7 @@
   {
    "id": "05:022",
    "jp": "ほっほっほっほ{n}そうじゃった　そうじゃった{n}しかし　鬼太郎{n}親というものはな…{n}いくつになっても　子どもの{n}ことが　心配なんじゃよ",
-   "en": "Ho ho ho! So you did, so you did.{p}But you know, Kitaro, a parent...{p}...never stops worrying about their child, no matter how grown-up.",
+   "en": "Ho ho ho! So you did, so you did.{p}But you know, Kitaro, my boy, a parent...{p}...never stops worrying about their child, no matter how grown-up.",
    "cue": [
     "0:854 44/0"
    ],

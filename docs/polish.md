@@ -1,94 +1,107 @@
-- [ ] `05:007` - ど　どうしたんですか!?　父さんっ!!!! - Kitaro's shouted "Father!!!!" is folded into a calm vocative. His panic sets up the bath-ad punchline in 05:008, so it should peak here. - `Wh-what is it!? Father!!!!{p}What on earth does it say!?`
-- [ ] `05:088` - 天火(てんか)じゃ!! - "Tenka" has no glossary row. I can't tell from this chapter whether it matches the encyclopedia entry. - Keep the EN, check it against MSG 3, and add a row: 天火 = Tenka.
-- [ ] `06:019` - その前に　アレしなきゃね! - The cheer is hers to give, so "we have to do you-know-what" blurs who acts and can read as innuendo. Suggested: "Oh, wait! Before you go, there's one thing I have to do!"
-- [ ] `06:035` - たしか…/〜だっけ…… - Double hedge ("If I remember right" + "I think"), and it repeats the opener of `06:031`. Suggested: "That yokai just now... That must have been Numagozen!{p}She became a yokai to search for her husband, didn't she...?"
-- [ ] `06:049` - この向こうに何かありそうだな - "The other side" has no referent, which weakens the setup for calling Nurikabe. Suggested: "...Hm? Looks like there's something behind here..."
-- [ ] `07:066` - 様子を見に行ってきます: he goes to check on Nezumi Otoko out of worry. "See what he's up to" sounds suspicious and undercuts Kawauso's death warning and "even more worried" just before it. Suggested: "...Now I'm even more worried...{p}Father, I'll go and check on him..."
-- [ ] `07:047` - 二人ともぶじで: "both" has no referent after the scene change to the alley, and could be read as Kitaro and someone else. Suggested: "Well, well, Sunakake and Konaki are both safe and sound. What a relief!" (check that it fits the box)
-- [ ] `08:051` - なんじゃと!? 一反もめんが…… (shocked, trails off) - "did...?" sits awkwardly after "got himself nabbed", and the line loses his elder voice. - "What's that!? Ittan Momen, captured...!?"
-- [ ] `09:002` - でも一反もめんはわからないの… - "I don't know about Ittan Momen" can read as doubt about him, not that she hasn't found him. This sets up the rescue in 09:028-029. - "But I still haven't found Ittan Momen..."
-- [ ] `09:005`, `09:012` - 鬼太郎が勝てるように… - "So that you'll win, Kitaro..." is stiff for perky Neko Musume. If the charm line repeats in other chapters, change it everywhere. - "To help you win, Kitaro...{p}...I'll cast a little pep charm on you!"
-- [ ] `09:020` - みんなで力を合わせて1つになれば!! - The EN fragment looks cut off by mistake, weakening Kitaro's plea just before Nurarihyon's "can never become one". - "If we all join forces, we can become one!!"
-- [ ] `09:021` - 消えた時のみ / 消そうとする - JP uses the same verb twice, so the threat follows from his own logic. "Gone" / "erase" loses the link. - "...it would only be when one of them is erased!" (keep "erase you" at the end)
-- [ ] `09:022` - たたかうしかないのか!? - "Do we really... have to fight!?" is a little weak for his last appeal. - "Is fighting really... the only way!?{n}Nurarihyon!!"
-- [ ] `09:041` - むねんじゃ…… - "What a bitter end..." sounds like outside comment, not his own chagrin. - "Such bitter defeat..."
+- [x] `05:007` - ど　どうしたんですか!?　父さんっ!!!! - Kitaro's shouted "Father!!!!" is folded into a calm vocative. His panic sets up the bath-ad punchline in 05:008, so it should peak here. - `Wh-what is it!? Father!!!!{p}What on earth does it say!?`
+- [x] `05:088` - 天火(てんか)じゃ!! - "Tenka" has no glossary row. I can't tell from this chapter whether it matches the encyclopedia entry. - Keep the EN, check it against MSG 3, and add a row: 天火 = Tenka.
+- [x] `06:019` - その前に　アレしなきゃね! - The cheer is hers to give, so "we have to do you-know-what" blurs who acts and can read as innuendo. Suggested: "Oh, wait! Before you go, there's one thing I have to do!"
+- [x] `06:035` - たしか…/〜だっけ…… - Double hedge ("If I remember right" + "I think"), and it repeats the opener of `06:031`. Suggested: "That yokai just now... That must have been Numagozen!{p}She became a yokai to search for her husband, didn't she...?"
+- [x] `06:049` - この向こうに何かありそうだな - "The other side" has no referent, which weakens the setup for calling Nurikabe. Suggested: "...Hm? Looks like there's something behind here..."
+- [x] `07:066` - 様子を見に行ってきます: he goes to check on Nezumi Otoko out of worry. "See what he's up to" sounds suspicious and undercuts Kawauso's death warning and "even more worried" just before it. Suggested: "...Now I'm even more worried...{p}Father, I'll go and check on him..."
+- [x] `07:047` - 二人ともぶじで: "both" has no referent after the scene change to the alley, and could be read as Kitaro and someone else. Suggested: "Well, well, Sunakake and Konaki are both safe and sound. What a relief!" (check that it fits the box)
+- [x] `08:051` - なんじゃと!? 一反もめんが…… (shocked, trails off) - "did...?" sits awkwardly after "got himself nabbed", and the line loses his elder voice. - "What's that!? Ittan Momen, captured...!?"
+- [x] `09:002` - でも一反もめんはわからないの… - "I don't know about Ittan Momen" can read as doubt about him, not that she hasn't found him. This sets up the rescue in 09:028-029. - "But I still haven't found Ittan Momen..."
+- [x] `09:005`, `09:012` - 鬼太郎が勝てるように… - "So that you'll win, Kitaro..." is stiff for perky Neko Musume. If the charm line repeats in other chapters, change it everywhere. - "To help you win, Kitaro...{p}...I'll cast a little pep charm on you!"
+- [x] `09:020` - みんなで力を合わせて1つになれば!! - The EN fragment looks cut off by mistake, weakening Kitaro's plea just before Nurarihyon's "can never become one". - "If we all join forces, we can become one!!"
+- [x] `09:021` - 消えた時のみ / 消そうとする - JP uses the same verb twice, so the threat follows from his own logic. "Gone" / "erase" loses the link. - "...it would only be when one of them is erased!" (keep "erase you" at the end)
+- [x] `09:022` - たたかうしかないのか!? - "Do we really... have to fight!?" is a little weak for his last appeal. - "Is fighting really... the only way!?{n}Nurarihyon!!"
+- [x] `09:041` - むねんじゃ…… - "What a bitter end..." sounds like outside comment, not his own chagrin. - "Such bitter defeat..."
 - [x] `09:057` - ここはわしの上にのるんじゃ~! - "On top of me here" misplaces ここは ("for this spot"), and Konaki Jiji's gruff old-man voice goes neutral. - "Kitarooo! Climb up on these old shoulders!" or, closer, "Kitarooo! Up on top of me, quick now!"
-- [ ] `09:061` - たおしました - The polite form shows he is talking to his father. EN could be said to anyone. - "Phew... I managed to beat Nurarihyon, Father."
-- [ ] `10:050` - そうだね / 早くみんなを助けないとね - "That's right" is a stiff reply to her teasing "You've got to do your best for us again". Kitaro is mild with friends. - "Yeah. I have to hurry and save everyone."
-- [ ] `10:076` - この妖気の正体はわかりませんでした - Answers his own question at 10:033 ("the aura that Nezumi Otoko felt"), but he's now reporting to his father, so "this yokai aura" points at nothing. - "But I couldn't find out what that yokai aura really is..."
-- [ ] `10:077` - かなりの大物がいるということになるぞ - "some real big shot" is closer to Nezumi Otoko's slang than an elder's voice. - "...then someone very powerful indeed must be behind them!"
-- [ ] `10:079` - 大物と言えば…『バックベアード』をおいて他にない - Same "big shot" wording. "their boss" also trails after the name, softening the reveal and Kitaro's echo at 10:080. - "Hmmm...{p}Only one yokai could bring the Western yokai together...{p}Their boss... Backbeard!"
-- [ ] `11:014` - いや でも考えていても始まらないね - "No, it's all right. Thinking won't get us anywhere, though." The trailing "though" muddles his turn from brooding to resolve, and "us" switches to "I" on the next page. - "No, it's all right. Just thinking won't get me anywhere.{p}For now, I have to keep moving forward."
-- [ ] `11:022` - わしの姉の…かたきだからじゃ!!! - This is Chi's emotional peak, but "was the ruin of" is bookish and softens the hatred. Kitaro's "avenge your sister" (`11:023`) needs a plain grievance to answer. - "Because this land destroyed my elder sister, the Nine-Tailed Fox!!!"
-- [ ] `11:039` - 魔界の妖気って言うらしいんだ - "is apparently called" is stiff for Kitaro and weakens the setup for Sunakake's shock in `11:040`. - "Sunakake Babaa, this aura...{p}...it seems it's the aura of the Demon World."
-- [ ] `11:040` / `11:041` - 市街地 - "over Downtown" is followed at once by "go downtown". The glossary allows both, but the switch shows in back-to-back lines. - `11:040`: "...the aura did seem to be gathering downtown..."
-- [ ] `11:048` - よくやったぞ!鬼太郎! あともう少しじゃ - Medama Oyaji's only line in the chapter reads neutral, with no elder flavour. - "Well done, Kitaro, my boy! Just a little further now!"
-- [ ] `12:032` - つないでいる所をこわす (destroy the place where the worlds are joined) - "whatever is joining the two" drops 所. This line sets up the ch. 10 reveal, so it should point to a place or link, not an open "whatever". - "...we have to destroy the spot where the two are joined."
-- [ ] `12:032` - だれかが魔界と人間界をつないだ - "somebody has joined the Demon World" reads at first as "became a member of". - "Most likely, somebody has linked the Demon World to the human world..." If changed, use the same verb in the ch. 10 lines about Backbeard joining his body to the Demon World.
-- [ ] `12:032` - のじゃ/じゃろう on every page - only "Hmm..." and "you see" mark Medama Oyaji's elder voice. The later pages of this long speech go neutral. - Last pages: "So to set the human world right again, my boy..." / "...we must destroy the spot where the two are joined."
-- [ ] `12:008` - 行く前にいつもの…おうえんをやってあげるね - "here's my usual cheer" sounds as if the cheer starts now, but Kitaro still replies (009) and she starts it in 010 ("Okay, here goes!!"). - "...let me give you my usual cheer to pep you up!"
+- [x] `09:061` - たおしました - The polite form shows he is talking to his father. EN could be said to anyone. - "Phew... I managed to beat Nurarihyon, Father."
+- [x] `10:050` - そうだね / 早くみんなを助けないとね - "That's right" is a stiff reply to her teasing "You've got to do your best for us again". Kitaro is mild with friends. - "Yeah. I have to hurry and save everyone."
+- [x] `10:076` - この妖気の正体はわかりませんでした - Answers his own question at 10:033 ("the aura that Nezumi Otoko felt"), but he's now reporting to his father, so "this yokai aura" points at nothing. - "But I couldn't find out what that yokai aura really is..."
+- [x] `10:077` - かなりの大物がいるということになるぞ - "some real big shot" is closer to Nezumi Otoko's slang than an elder's voice. - "...then someone very powerful indeed must be behind them!"
+- [x] `10:079` - 大物と言えば…『バックベアード』をおいて他にない - Same "big shot" wording. "their boss" also trails after the name, softening the reveal and Kitaro's echo at 10:080. - "Hmmm...{p}Only one yokai could bring the Western yokai together...{p}Their boss... Backbeard!"
+- [x] `11:014` - いや でも考えていても始まらないね - "No, it's all right. Thinking won't get us anywhere, though." The trailing "though" muddles his turn from brooding to resolve, and "us" switches to "I" on the next page. - "No, it's all right. Just thinking won't get me anywhere.{p}For now, I have to keep moving forward."
+- [x] `11:022` - わしの姉の…かたきだからじゃ!!! - This is Chi's emotional peak, but "was the ruin of" is bookish and softens the hatred. Kitaro's "avenge your sister" (`11:023`) needs a plain grievance to answer. - "Because this land destroyed my elder sister, the Nine-Tailed Fox!!!"
+- [x] `11:039` - 魔界の妖気って言うらしいんだ - "is apparently called" is stiff for Kitaro and weakens the setup for Sunakake's shock in `11:040`. - "Sunakake Babaa, this aura...{p}...it seems it's the aura of the Demon World."
+- [x] `11:040` / `11:041` - 市街地 - "over Downtown" is followed at once by "go downtown". The glossary allows both, but the switch shows in back-to-back lines. - `11:040`: "...the aura did seem to be gathering downtown..."
+- [x] `11:048` - よくやったぞ!鬼太郎! あともう少しじゃ - Medama Oyaji's only line in the chapter reads neutral, with no elder flavour. - "Well done, Kitaro, my boy! Just a little further now!"
+- [x] `12:032` - つないでいる所をこわす (destroy the place where the worlds are joined) - "whatever is joining the two" drops 所. This line sets up the ch. 10 reveal, so it should point to a place or link, not an open "whatever". - "...we have to destroy the spot where the two are joined."
+- [x] `12:032` - だれかが魔界と人間界をつないだ - "somebody has joined the Demon World" reads at first as "became a member of". - "Most likely, somebody has linked the Demon World to the human world..." If changed, use the same verb in the ch. 10 lines about Backbeard joining his body to the Demon World.
+- [x] `12:032` - のじゃ/じゃろう on every page - only "Hmm..." and "you see" mark Medama Oyaji's elder voice. The later pages of this long speech go neutral. - Last pages: "So to set the human world right again, my boy..." / "...we must destroy the spot where the two are joined."
+- [x] `12:008` - 行く前にいつもの…おうえんをやってあげるね - "here's my usual cheer" sounds as if the cheer starts now, but Kitaro still replies (009) and she starts it in 010 ("Okay, here goes!!"). - "...let me give you my usual cheer to pep you up!"
 - [x] **13:037** - のう~ / わしもいっしょに行こう! - Medama Oyaji's big decision has no elder marker and reads neutral next to 030, 032 and 042. Suggest: "Hmm... Kitaro may be right, indeed...{p}But this is Backbeard we're dealing with.{p}No ordinary approach will work on him...{p}All right! I'm coming with you, my boy!"
 - [x] **13:039** - お主一人では いかん! - "You mustn't go all by yourself" is gentle, but Sunakake is gruff and bossy. Suggest: "Listen here, Kitaro! Going alone is out of the question!{p}Take Oyaji-dono with you...{p}...and his wisdom is sure to show you the way!"
 - [x] **13:048** - わしの上に のるんじゃ~! - "Climb on top of me here!" is stilted and has none of Konaki's voice. Suggest: "Kitarooo! Leave this one to me! Climb aboard!" If his ride line repeats in other chapters, change them all together.
 - [x] **13:055** - おとなしくするんだ! - "That's enough" is slightly off after Frankenstein's one line in 054; the Japanese tells him to settle down. Suggest: "Settle down, Frankenstein!"
-- [ ] `14:012` - かならず ちゃんと帰るよ - Kitaro answers her "make it home safe" (14:011), but ちゃんと is dropped, so the echo is lost. - "Thank you, Neko Musume. I promise I'll come home safe."
-- [ ] `14:018` - お前なんかに 負けないぞ! - "I'd never lose" sounds hypothetical, weaker than his firm voice with enemies. - "Backbeard! I won't lose to the likes of you!"
-- [ ] `14:020` - まだ 力をかくしている - "His true power" slightly pre-empts Backbeard's own "This is my true power!" (14:029). The JP only says he is still hiding power. - "...I have a feeling he's still holding something back..."
-- [ ] `14:037` - 何より 早く わしは フロに 入りたいんじゃ! - The bath gag's last beat in this scene. 早く is dropped, and his childish impatience goes flat. - "And besides, more than anything, I can't wait to get into my bath!"
-- [ ] `14:046` - うむ まだたたかいは 終わってないようじゃ - "Yes, it seems" is neutral for Medama Oyaji. - "Indeed, it seems this fight isn't over yet."
-- [ ] `14:052` - 本当に よくやったぞ!! - "You did truly well" is stiff for a proud father. - "Splendid, Kitaro! Well done, my boy, well done!!"
-- [ ] `14:054` - わたしに 勝てるかな? - "I wonder" clashes with "!?", which blunts the taunt. - "Do you think you can defeat me, Mister Kitaro!?"
-- [ ] `16:034-040` - おっと! これはココンの… - "Whoa!" on seven routine page finds is too loud for calm, mild Kitaro. It also weakens the one earned "Whoa!" at 16:018 (Aojiru). - "Oh! This is Aburasumashi's page of the Encyclopedia." (same for the other six)
-- [ ] `16:044` - うむ そうじゃぞ 鬼太郎 - "Kitaro, my boy!" repeats Medama Oyaji's greeting from 16:041, three lines earlier, so the catchphrase wears thin. - "Indeed we have, Kitaro! We've been waiting and waiting!"
-- [ ] `16:051` - 何が そんなに めでたいんですか? - "What is there to congratulate me for?" is stiff for Kitaro. It also misses the link to Neko Musume's "If we don't celebrate THIS..." at 16:053. - "What exactly are we celebrating?"
-- [ ] `16:053` (page 5) - 今 起きている全てのじけんも かいけつしちゃったのよ - "every single case around" is unidiomatic and slows her build-up. - "You even solved every single case going on right now!"
-- [ ] `01:075` - mummy with two heads, fire from the right mouth, cold from the left - "It/its" for a boss who talks and brags (オレ様). The other talking bosses (Vampire Elite, Chi, Frankenstein, Backbeard) get "he". - "A Western yokai: a mummy with two heads on one body. He breathes fire from his right mouth and freezing cold from his left."
-- [ ] `01:085` - giant skeleton born from the dead - same "it" problem; Gashadokuro is a speaking boss (わし). - "A yokai in the shape of a giant skeleton, born from a mass of dead souls. He lures people out and eats them. His weak point is his face, above all the eyes."
-- [ ] `01:089` - 頭をふみつけられるのが弱点らしい - a stomp isn't a "weak point", so the gameplay hint reads clumsily. - last sentence: "Its weak point seems to be its head: try stomping on it."
-- [ ] `01:106` - その名前の通りに - the added gloss "painted wall" is slightly off; ぬりかべ is a plastered wall. - "True to his name, "plastered wall", he becomes a wall to protect Kitaro, or uses his size and weight to crush enemies flat."
-- [ ] **19:033** - プレイ時間は…じゃ / 古今ずかんは…じゃ / そざいは…じゃ - Medama Oyaji is speaking (じゃ x2), but the EN is a bare stat table, same wording as the system line 19:034. His voice drops out mid-screen. Suggest, if it fits: `You've played {v0} hr {v1} min!{n}Encyclopedia: {v2}%, I see.{n}Ingredients: {v3}%, indeed!`
-- [ ] **19:018, 19:032** - からっぽじゃ!! - reads as a neutral system message next to his other lines. Suggest: `Why, this file is empty!!`
-- [ ] **19:010** - どのファイルのきろくを消すんじゃな? - neutral; the matching line 19:002 has "Well now". Suggest: `Now then, which file's record shall we erase?`
-- [ ] **19:006, 19:013, 19:015** - 切っちゃいかんぞ! - "don't you dare" is a threat, harsher than a kindly elder's "you mustn't", and it comes three times. Suggest: `I'm saving your record now, so you mustn't turn off the power!` (same for loading and erasing).
-- [ ] **18:020-022** - 何をいれようかな? / これでいいかな? / まぜてみようか? - tagged Medama Oyaji, but there is no じゃ/のう, and 〜かな fits Kitaro preparing the bath. Unconfirmed; check the scene. The EN works for Kitaro. If it really is Medama Oyaji, it is too neutral. Suggest: `Hmm... What shall I put in?` / `Will this do, I wonder?` / `Shall I try mixing two?`
-- [ ] **21:000-002** - time strings `{v0}:{v1}:{v2}`, `{v3}:{v4}:{v5}`, `--:--:--` - EN is empty. Fine if the build falls back to the JP; if not, the times show blank. Suggest: copy the JP strings into EN.
+- [x] `14:012` - かならず ちゃんと帰るよ - Kitaro answers her "make it home safe" (14:011), but ちゃんと is dropped, so the echo is lost. - "Thank you, Neko Musume. I promise I'll come home safe."
+- [x] `14:018` - お前なんかに 負けないぞ! - "I'd never lose" sounds hypothetical, weaker than his firm voice with enemies. - "Backbeard! I won't lose to the likes of you!"
+- [x] `14:020` - まだ 力をかくしている - "His true power" slightly pre-empts Backbeard's own "This is my true power!" (14:029). The JP only says he is still hiding power. - "...I have a feeling he's still holding something back..."
+- [x] `14:037` - 何より 早く わしは フロに 入りたいんじゃ! - The bath gag's last beat in this scene. 早く is dropped, and his childish impatience goes flat. - "And besides, more than anything, I can't wait to get into my bath!"
+- [x] `14:046` - うむ まだたたかいは 終わってないようじゃ - "Yes, it seems" is neutral for Medama Oyaji. - "Indeed, it seems this fight isn't over yet."
+- [x] `14:052` - 本当に よくやったぞ!! - "You did truly well" is stiff for a proud father. - "Splendid, Kitaro! Well done, my boy, well done!!"
+- [x] `14:054` - わたしに 勝てるかな? - "I wonder" clashes with "!?", which blunts the taunt. - "Do you think you can defeat me, Mister Kitaro!?"
+- [x] `16:034-040` - おっと! これはココンの… - "Whoa!" on seven routine page finds is too loud for calm, mild Kitaro. It also weakens the one earned "Whoa!" at 16:018 (Aojiru). - "Oh! This is Aburasumashi's page of the Encyclopedia." (same for the other six)
+- [x] `16:044` - うむ そうじゃぞ 鬼太郎 - "Kitaro, my boy!" repeats Medama Oyaji's greeting from 16:041, three lines earlier, so the catchphrase wears thin. - "Indeed we have, Kitaro! We've been waiting and waiting!"
+- [x] `16:051` - 何が そんなに めでたいんですか? - "What is there to congratulate me for?" is stiff for Kitaro. It also misses the link to Neko Musume's "If we don't celebrate THIS..." at 16:053. - "What exactly are we celebrating?"
+- [x] `16:053` (page 5) - 今 起きている全てのじけんも かいけつしちゃったのよ - "every single case around" is unidiomatic and slows her build-up. - "You even solved every single case going on right now!"
+- [x] `01:075` - mummy with two heads, fire from the right mouth, cold from the left - "It/its" for a boss who talks and brags (オレ様). The other talking bosses (Vampire Elite, Chi, Frankenstein, Backbeard) get "he". - "A Western yokai: a mummy with two heads on one body. He breathes fire from his right mouth and freezing cold from his left."
+- [x] `01:085` - giant skeleton born from the dead - same "it" problem; Gashadokuro is a speaking boss (わし). - "A yokai in the shape of a giant skeleton, born from a mass of dead souls. He lures people out and eats them. His weak point is his face, above all the eyes."
+- [x] `01:089` - 頭をふみつけられるのが弱点らしい - a stomp isn't a "weak point", so the gameplay hint reads clumsily. - last sentence: "Its weak point seems to be its head: try stomping on it."
+- [x] `01:106` - その名前の通りに - the added gloss "painted wall" is slightly off; ぬりかべ is a plastered wall. - "True to his name, "plastered wall", he becomes a wall to protect Kitaro, or uses his size and weight to crush enemies flat."
+- [x] **19:033** - プレイ時間は…じゃ / 古今ずかんは…じゃ / そざいは…じゃ - Medama Oyaji is speaking (じゃ x2), but the EN is a bare stat table, same wording as the system line 19:034. His voice drops out mid-screen. Suggest, if it fits: `You've played {v0} hr {v1} min!{n}Encyclopedia: {v2}%, I see.{n}Ingredients: {v3}%, indeed!`
+- [x] **19:018, 19:032** - からっぽじゃ!! - reads as a neutral system message next to his other lines. Suggest: `Why, this file is empty!!`
+- [x] **19:010** - どのファイルのきろくを消すんじゃな? - neutral; the matching line 19:002 has "Well now". Suggest: `Now then, which file's record shall we erase?`
+- [x] **19:006, 19:013, 19:015** - 切っちゃいかんぞ! - "don't you dare" is a threat, harsher than a kindly elder's "you mustn't", and it comes three times. Suggest: `I'm saving your record now, so you mustn't turn off the power!` (same for loading and erasing).
+- [x] **18:020-022** - 何をいれようかな? / これでいいかな? / まぜてみようか? - tagged Medama Oyaji, but there is no じゃ/のう, and 〜かな fits Kitaro preparing the bath. Unconfirmed; check the scene. The EN works for Kitaro. If it really is Medama Oyaji, it is too neutral. Suggest: `Hmm... What shall I put in?` / `Will this do, I wonder?` / `Shall I try mixing two?`
+- [x] **21:000-002** - time strings `{v0}:{v1}:{v2}`, `{v3}:{v4}:{v5}`, `--:--:--` - EN is empty. Fine if the build falls back to the JP; if not, the times show blank. Suggest: copy the JP strings into EN.
 - [x] **banner / 20:017, 20:025** (now "Namco Bandai Games", the company's English name in 2008) - バンダイナムコゲームス - "BANDAI NAMCO Games" in the banner, "Bandai Namco Games Inc." in the credits. Suggest one capitalisation; "Inc." can stay credits-only.
-- [ ] `09:020` - みんなで力を合わせて1つになれば!! - The EN page is a dangling "If..." that repeats "join forces" from the page before, so Kitaro's plea loses force just before his "why rule by force!?". Keep "become one", because 09:021 answers it. - "We could all stand together and become one!!"
-- [ ] `09:005`, `09:012` - 鬼太郎が勝てるように… - "So that you'll win, Kitaro..." is stiff for perky Neko Musume. If this charm line recurs in other chapters, change it everywhere. - "To help you win, Kitaro...{p}...I'll cast a little pep charm on you!"
-- [ ] `09:061` - なんとか『ぬらりひょん』をたおしました - Kitaro's polite register to his father is lost, so the line could be addressed to anyone. - "Phew... I managed to beat Nurarihyon, Father."
+- [x] `09:020` - みんなで力を合わせて1つになれば!! - The EN page is a dangling "If..." that repeats "join forces" from the page before, so Kitaro's plea loses force just before his "why rule by force!?". Keep "become one", because 09:021 answers it. - "We could all stand together and become one!!"
+- [x] `09:005`, `09:012` - 鬼太郎が勝てるように… - "So that you'll win, Kitaro..." is stiff for perky Neko Musume. If this charm line recurs in other chapters, change it everywhere. - "To help you win, Kitaro...{p}...I'll cast a little pep charm on you!"
+- [x] `09:061` - なんとか『ぬらりひょん』をたおしました - Kitaro's polite register to his father is lost, so the line could be addressed to anyone. - "Phew... I managed to beat Nurarihyon, Father."
 - [x] **13:001** - まるで　ネズミみたいだね~ - Flat full stop loses the innocent, drawn-out tease that sets up "A MOUSE!?". - last page: "Why, you're just like a little mouse!"
 - [x] **13:015** - 元気が　わたしの　とりえ - Stiff echo of 014, not perky. - "Well, sure! Energy's one of my best points!"
 - [x] **13:032** - 目に止まったんじゃろう - The trailing "indeed" is tacked on. Keep the "caught Backbeard's eye" pun. - last page: "That must be what caught Backbeard's eye, I'd wager."
 - [x] **13:035** - 足手まといだから? - "Would we just..." drops the "because", so the hurt guess at his reason is weaker, and 036 "that's not it" answers it less directly. - "Whaaat!? Kitaro, why!?{p}Is it because we'd just... get in your way?"
 - [x] **13:040** - おいどんだって　行きたかよ - In a talk about going alone, "come along my own self" can read as "by myself"; the sense is "me too". - first page: "Kitaro-don, truth be told, I'm itchin' to come along too."
-- [ ] `19:006`, `19:013`, `19:015` - 切っちゃいかんぞ! - "don't you dare" sounds like a threat, three times over; he's a kindly elder giving a warning - "I'm saving your record now, so you mustn't turn off the power!" (same for loading, erasing)
-- [ ] `19:018`, `19:032` - からっぽじゃ!! - goes neutral, could be a system message - "Why, this file is empty!!"
-- [ ] `19:010` - どのファイルのきろくを消すんじゃな? - neutral next to its sister prompt `19:002` ("Well now...") - "Now then, which file's record do you want to erase?"
-- [ ] `19:011` - 消していいんじゃな? - clipped; loses his "are you sure" tone - "So, I can erase this file's record, can I?"
-- [ ] `18:020`-`18:022` - 何をいれようかな? etc. - speaker tagged Medama Oyaji, but no わし/じゃ; 〜かな is a Kitaro marker, and Kitaro may be the one preparing the bath. Check speaker in game. EN works for either, no change needed.
-- [ ] `22:001` - 一度とばすと... - dangling "Once fired, you..." - "Once you fire them, you can't use them{n}again until they come back, so watch out!"
-- [ ] `22:000` - たくさんおすとたくさん... - "many times / many needles" is flat; JP is punchy - "The more you press it,{n}the more needles you shoot!"
-- [ ] `22:025` - かぼちゃ出口あり - "Pumpkin exit this way!" can read as a way out to aim for; it's where a pumpkin drops you - "← Pumpkins spit you out here!{n}If one sucks you in,{n}you'll be brought back to this spot!"
-- [ ] `20:019` - センティアン, レイアップ - can't confirm the companies' own spellings ("Sentian", "Lay-Up") from here; check.
-- [ ] `20:012` vs `20:008`, `20:015`-`20:017`, `20:019` - two-line company name became one line; `20:012` puts the spare `{n}` above the name, the others below, so the gap under the company name differs. Pick one.
-- [ ] `21:000`-`21:002` - time formats, `--:--:--` - EN empty. Fine if the build falls back to JP; otherwise copy JP as is.
-- [ ] `13:055` - おとなしくするんだ! - "Settle down" sounds like calming a child. Kitaro should be firm and direct with enemies, and this is a boss rematch opener. - "That's enough, Frankenstein!"
-- [ ] `13:001` - まるで ネズミみたいだね~ - "just like a little mouse" sounds affectionate, so her outrage in 13:002 has less to push against. - "Why, you're just like a mouse!"
-- [ ] `13:036` - 『バックベアード』も…思ってない - "Even Backbeard" implies he is the least likely to be fooled, which isn't the point. "That's not it" also appears twice on one page. - "No, Neko Musume, it's not that at all...{p}Backbeard won't be expecting me to come alone, either."
-- [ ] `13:037` - ひとすじなわではいかん相手 - "He's no ordinary foe, indeed..." is stilted, and the warning that justifies his coming along loses force. - "He won't be beaten by ordinary means..."
-- [ ] `13:032` - 目に止まったんじゃろう - "must be" and "I'd wager" hedge the same guess twice. - "That must be what caught Backbeard's eye."
-- [ ] `13:040` - まかせられるですたい - "in y'all's hands" is a stumble in a sincere send-off, and the drawl is already clear from the rest. - "...I can leave it to y'all."
-- [ ] `13:043` - 妖気を 消しましょう!! - "put an end to the aura" is a little abstract for the chapter's closing vow. - "...and wipe out the aura of the Demon World!!"
-- [ ] `13:053` - もうゴールは目の前じゃ! - "The goal" sounds like a game term rather than Medama Oyaji. - "We're almost there! Keep at it, Kitaro, my boy!"
-- [ ] This file (phase 6 review) - rows that cover the same string twice: `09:005`/`09:012`, `09:020`, `09:061`, `19:006` and its two siblings, `19:010`, `19:018`/`19:032`, `18:020-022`, `21:000-002`. `09:020` and `19:010` have two different suggestions: pick one. For `13:055` the open row wins over the ticked one: おとなしくするんだ! is "That's enough" in `05:050`, `05:075` and `08:064` too.
-- [ ] `spr005` (`tools/gfx.py`) - オフィス街 - drawn "Office District", but the travel map, `00:006` and the dialogue call the area Downtown. - draw "Downtown", or add a glossary row that says why it differs.
-- [ ] `glossary.md` - the 20 drinks are prose, so lint does not check them, and ジュカイ (`08:052`) has no row. - one table row per drink, and ジュカイ = Sea of Trees (天火: see `05:088` above).
-- [ ] `01:035` - 化けイカ - is it a named yokai? If so, it follows the glossary's rule for names.
-- [ ] `01:098` - "souvenir" is not in the Japanese. - drop it.
-- [ ] `02:000` - "None" as a place of origin: check how it reads on screen.
-- [ ] `02:005`, `02:010` - "Great Britain" or "Britain": pick one.
-- [ ] `03:013` - かりーか - Karika or Kalika, not verified: check its encyclopedia text for an Indian origin. If it changes, change `17:013` with it (it has no name plate).
-- [ ] `16:022-040` - "X's page of the Encyclopedia" is stiff and repeats "Encyclopedia". Decide together with the `16:034-040` row above.
-- [ ] `07:070` - Ittan Momen's entrance line differs from the same line in `11:044` ("Just leave it to me!!"). - use the `11:044` wording.
-- [ ] `stg224`, `stg254` (`tools/gfx.py`) - a flat light box shows round "Kumo Island Coast" on the dark night signs. - patch them row by row from the paper colour beside the text; check at 1:1 in phase 8.
-- [ ] `spr289` (`tools/gfx.py`) - "DONE" in the red seal is thin and hard to read. - a tick, a heavy "OK", or white letters on a filled seal; judge it on the encyclopedia page in phase 8.
+- [x] `19:006`, `19:013`, `19:015` - 切っちゃいかんぞ! - "don't you dare" sounds like a threat, three times over; he's a kindly elder giving a warning - "I'm saving your record now, so you mustn't turn off the power!" (same for loading, erasing)
+- [x] `19:018`, `19:032` - からっぽじゃ!! - goes neutral, could be a system message - "Why, this file is empty!!"
+- [x] `19:010` - どのファイルのきろくを消すんじゃな? - neutral next to its sister prompt `19:002` ("Well now...") - "Now then, which file's record do you want to erase?"
+- [x] `19:011` - 消していいんじゃな? - clipped; loses his "are you sure" tone - "So, I can erase this file's record, can I?"
+- [x] `18:020`-`18:022` - 何をいれようかな? etc. - speaker tagged Medama Oyaji, but no わし/じゃ; 〜かな is a Kitaro marker, and Kitaro may be the one preparing the bath. Check speaker in game. EN works for either, no change needed.
+- [x] `22:001` - 一度とばすと... - dangling "Once fired, you..." - "Once you fire them, you can't use them{n}again until they come back, so watch out!"
+- [x] `22:000` - たくさんおすとたくさん... - "many times / many needles" is flat; JP is punchy - "The more you press it,{n}the more needles you shoot!"
+- [x] `22:025` - かぼちゃ出口あり - "Pumpkin exit this way!" can read as a way out to aim for; it's where a pumpkin drops you - "← Pumpkins spit you out here!{n}If one sucks you in,{n}you'll be brought back to this spot!"
+- [x] `20:019` - センティアン, レイアップ - can't confirm the companies' own spellings ("Sentian", "Lay-Up") from here; check.
+- [x] `20:012` vs `20:008`, `20:015`-`20:017`, `20:019` - two-line company name became one line; `20:012` puts the spare `{n}` above the name, the others below, so the gap under the company name differs. Pick one.
+- [x] `21:000`-`21:002` - time formats, `--:--:--` - EN empty. Fine if the build falls back to JP; otherwise copy JP as is.
+- [x] `13:055` - おとなしくするんだ! - "Settle down" sounds like calming a child. Kitaro should be firm and direct with enemies, and this is a boss rematch opener. - "That's enough, Frankenstein!"
+- [x] `13:001` - まるで ネズミみたいだね~ - "just like a little mouse" sounds affectionate, so her outrage in 13:002 has less to push against. - "Why, you're just like a mouse!"
+- [x] `13:036` - 『バックベアード』も…思ってない - "Even Backbeard" implies he is the least likely to be fooled, which isn't the point. "That's not it" also appears twice on one page. - "No, Neko Musume, it's not that at all...{p}Backbeard won't be expecting me to come alone, either."
+- [x] `13:037` - ひとすじなわではいかん相手 - "He's no ordinary foe, indeed..." is stilted, and the warning that justifies his coming along loses force. - "He won't be beaten by ordinary means..."
+- [x] `13:032` - 目に止まったんじゃろう - "must be" and "I'd wager" hedge the same guess twice. - "That must be what caught Backbeard's eye."
+- [x] `13:040` - まかせられるですたい - "in y'all's hands" is a stumble in a sincere send-off, and the drawl is already clear from the rest. - "...I can leave it to y'all."
+- [x] `13:043` - 妖気を 消しましょう!! - "put an end to the aura" is a little abstract for the chapter's closing vow. - "...and wipe out the aura of the Demon World!!"
+- [x] `13:053` - もうゴールは目の前じゃ! - "The goal" sounds like a game term rather than Medama Oyaji. - "We're almost there! Keep at it, Kitaro, my boy!"
+- [x] This file (phase 6 review) - rows that cover the same string twice: `09:005`/`09:012`, `09:020`, `09:061`, `19:006` and its two siblings, `19:010`, `19:018`/`19:032`, `18:020-022`, `21:000-002`. `09:020` and `19:010` have two different suggestions: pick one. For `13:055` the open row wins over the ticked one: おとなしくするんだ! is "That's enough" in `05:050`, `05:075` and `08:064` too.
+- [x] `spr005` (`tools/gfx.py`) - オフィス街 - drawn "Office District", but the travel map, `00:006` and the dialogue call the area Downtown. - draw "Downtown", or add a glossary row that says why it differs.
+- [x] `glossary.md` - the 20 drinks are prose, so lint does not check them, and ジュカイ (`08:052`) has no row. - one table row per drink, and ジュカイ = Sea of Trees (天火: see `05:088` above).
+- [x] `01:035` - 化けイカ - is it a named yokai? If so, it follows the glossary's rule for names.
+- [x] `01:098` - "souvenir" is not in the Japanese. - drop it.
+- [x] `02:000` - "None" as a place of origin: check how it reads on screen.
+- [x] `02:005`, `02:010` - "Great Britain" or "Britain": pick one.
+- [x] `03:013` - かりーか - Karika or Kalika, not verified: check its encyclopedia text for an Indian origin. If it changes, change `17:013` with it (it has no name plate).
+- [x] `16:022-040` - "X's page of the Encyclopedia" is stiff and repeats "Encyclopedia". Decide together with the `16:034-040` row above.
+- [x] `07:070` - Ittan Momen's entrance line differs from the same line in `11:044` ("Just leave it to me!!"). - use the `11:044` wording.
+- [x] `stg224`, `stg254` (`tools/gfx.py`) - a flat light box shows round "Kumo Island Coast" on the dark night signs. - patch them row by row from the paper colour beside the text; check at 1:1 in phase 8.
+- [x] `spr289` (`tools/gfx.py`) - "DONE" in the red seal is thin and hard to read. - a tick, a heavy "OK", or white letters on a filled seal; judge it on the encyclopedia page in phase 8.
+
+Phase 7 worked through every row above (2026-12-23). Applied as suggested or in close wording, except:
+- `18:020-022`: kept, the English works for Kitaro and for his father.
+- `21:000-002`: no English on purpose, the build writes the Japanese string (only numbers and colons).
+- `02:000` "None": only on entries without a description. `03:013` Karika is one of them: nothing in the game says more about it, so the literal reading stays.
+- `02:005`, `02:010`: "Great Britain" in both, nothing else in the script names the country.
+- `01:035`: 化けイカ read as a kind of animal, not a name: "monster squid".
+- `13:001`, `13:032`, `13:055`: a later row replaced the wording an earlier one asked for.
+- `20:019`: "Centean" is the spelling of the company's own web address (centean.co.jp); "Lay-Up" is Sega Retro's.
+- `spr289` now says "OK" in heavy letters; it and the night signs `stg224`, `stg254` were judged as pictures, phase 8 sees them in the game.
+
+After those edits all 13 chapters had a new story review: 13 x `ok`. About 45 of its Minor suggestions went in as well, without
+another review round. Not taken: `05:050`, `05:075` "Settle down, Jami!!" (おとなしくするんだ! stays "That's enough" in every fight).

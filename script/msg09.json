@@ -22,7 +22,7 @@
   {
    "id": "09:002",
    "jp": "うふふ~　まかせて!{n}{n}『ぬらりひょん』のことも{n}バッチリよ!{n}この先の　見せもの小屋の{n}1番おくに　いるみたい{n}でも　一反もめんは{n}わからないの…{n}たぶん　この近くにつかまって{n}いると思うんだけど…",
-   "en": "Hee hee! Leave it to me!{p}I've got the scoop on Nurarihyon, too!{p}He seems to be at the very back of the sideshow tent up ahead.{p}But I don't know about Ittan Momen...{p}I think they're holding him somewhere near here, though...",
+   "en": "Hee hee! Leave it to me!{p}I've got the scoop on Nurarihyon, too!{p}He seems to be at the very back of the sideshow tent up ahead.{p}But I still haven't found Ittan Momen...{p}I think they're holding him somewhere near here, though...",
    "cue": [
     "77:4D4 4A/2"
    ],
@@ -49,7 +49,7 @@
   {
    "id": "09:005",
    "jp": "あ　ちょっと　待って!{n}鬼太郎が勝てるように…{n}元気が出る　おまじないを{n}してあげるね!",
-   "en": "Oh, wait a second! So that you'll win, Kitaro...{p}...I'll cast a little pep charm on you!",
+   "en": "Oh, wait a second! To help you win, Kitaro...{p}...I'll cast a little pep charm on you!",
    "cue": [
     "77:500 4A/2"
    ],
@@ -112,7 +112,7 @@
   {
    "id": "09:012",
    "jp": "それじゃあ{n}鬼太郎が勝てるように…{n}元気が出る　おまじないを{n}してあげるね!",
-   "en": "Okay! So that you'll win, Kitaro...{p}...I'll cast a little pep charm on you!",
+   "en": "Okay! To help you win, Kitaro...{p}...I'll cast a little pep charm on you!",
    "cue": [
     "77:6D0 4A/2"
    ],
@@ -184,7 +184,7 @@
   {
    "id": "09:020",
    "jp": "日本が　ねらわれている?{n}{n}………　………　………{n}………　………{n}もし　その話が　本当なら{n}みんなで力を　合わせて…{n}いっしょに　たたかえば{n}いいじゃないか!?{n}みんなで　力を合わせて{n}1つになれば!!{n}なぜ　力でしはいする{n}ひつようが　あるんだ!?",
-   "en": "Somebody has their sights on Japan?{p}... ... ...{p}... ...{p}If that story's true, then can't we all join forces...{p}...and fight them together!?{p}If we all join forces and become one!!{p}Why do you have to rule by force!?",
+   "en": "Somebody has their sights on Japan?{p}... ... ...{p}... ...{p}If that story's true, then can't we all join forces...{p}...and fight them together!?{p}We could all stand together and become one!!{p}Why do you have to rule by force!?",
    "cue": [
     "128:1E4 141/1"
    ],
@@ -193,7 +193,7 @@
   {
    "id": "09:021",
    "jp": "わたしと　お前のように…{n}{n}水とあぶらは　1つに{n}することはできん…{n}もし　できるとすれば{n}どちらかが　消えた時のみ!{n}力による　はいじょ!{n}力による　しはい!!{n}その力を持つ　わしが{n}ジャマとなる　お前を…{n}消そうとするのは　とうぜんの{n}ことじゃないかね?",
-   "en": "You and I are oil and water...{p}...and oil and water can never become one...{p}If ever they could, it would only be when one of them is gone!{p}Elimination by force! Rule by force!!{p}I hold that power, and you stand in my way...{p}Is it not natural that I should seek to erase you?",
+   "en": "You and I are oil and water...{p}...and oil and water can never become one...{p}If ever they could, it would only be when one of them is erased!{p}Elimination by force! Rule by force!!{p}I hold that power, and you stand in my way...{p}Is it not natural that I should seek to erase you?",
    "cue": [
     "128:208 3E/1"
    ],
@@ -202,7 +202,7 @@
   {
    "id": "09:022",
    "jp": "本当に…{n}たたかうしかないのか!?{n}『ぬらりひょん』!!",
-   "en": "Do we really... have to fight!?{n}Nurarihyon!!",
+   "en": "Is fighting really... the only way!?{n}Nurarihyon!!",
    "cue": [
     "128:22C 141/1"
    ],
@@ -256,7 +256,7 @@
   {
    "id": "09:028",
    "jp": "つかまって　身動きが{n}取れんかったところを…{n}ネコ娘が{n}助けてくれたとです~",
-   "en": "They had me trussed up so tight, I couldn't move a stitch...{p}...but then Neko Musume went and saved me!",
+   "en": "They had me trussed up so tight, I couldn't budge an inch...{p}...but then Neko Musume came along and saved me, I tell ya!",
    "cue": [
     "128:708 4F/2"
    ],
@@ -310,7 +310,7 @@
   {
    "id": "09:034",
    "jp": "うん　そうだね…{n}一反もめん…",
-   "en": "Yeah, you're right, Ittan Momen...",
+   "en": "Yeah... I guess you're right, Ittan Momen...",
    "cue": [
     "128:780 4F/0"
    ],
@@ -373,7 +373,7 @@
   {
    "id": "09:041",
    "jp": "お　おのれ　鬼太郎……{n}こ　こんなはずでは……{n}むねんじゃ……………{n}…………………………",
-   "en": "C-curse you, Kitaro...{p}Th-this was not supposed to...{p}What a bitter end...{p}...........................",
+   "en": "C-curse you, Kitaro...{p}Th-this was not supposed to...{p}Such bitter defeat...{p}...........................",
    "cue": [
     "128:9EC 3E/1"
    ],
@@ -554,7 +554,7 @@
   {
    "id": "09:061",
    "jp": "ふぅ…なんとか{n}『ぬらりひょん』をたおしました",
-   "en": "Phew... I managed to beat Nurarihyon.",
+   "en": "Phew... I managed to beat Nurarihyon, Father.",
    "cue": [
     "128:E08 44/2"
    ],

@@ -11,6 +11,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Graphics: `python -X utf8 tools/gfx.py [bg086 ..]` -> work/gfx/out, before and after pictures; `build.py` puts them into the ROM
 - Fixes:    `python -X utf8 tools/fixes.py FILE --since none` (lines `NN:NNN English`) checks box fit and glossary, then writes `script/`
+- Find:     `python -X utf8 tools/grepmsg.py REGEX ..` -> script strings by id, Japanese or English
 - Review:   `python -X utf8 tools/review.py batch mNN ..` or `story CHAPTER ..` (review agent; run in the background)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/kitaro_daigekisen_en.nds --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/kitaro_daigekisen_en.nds --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='win125'" --frames 2000 --sheet` (scene names: `tools/debug/scenes.tsv`; options, steps, many scenes at once: top of `warp.lua`); never ask the user to play to a scene

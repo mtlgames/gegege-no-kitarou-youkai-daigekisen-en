@@ -40,7 +40,7 @@
   {
    "id": "14:004",
    "jp": "うん!　鬼太郎なら{n}そう　言ってくれると思った!{n}鬼太郎が　ぶじに{n}帰ってこれるように…{n}いつもの元気が出る{n}おうえんを　してあげるね!",
-   "en": "Yeah! I knew you'd say that, Kitaro!{p}To make sure you come home safe, Kitaro...{p}...I'll give you a cheer to pep you up, just like always!",
+   "en": "Yeah! I knew you'd say that, Kitaro!{p}So, to make sure you come home safe...{p}...I'll give you a cheer to pep you up, just like always!",
    "cue": [
     "104:364 53/2"
    ],
@@ -112,7 +112,7 @@
   {
    "id": "14:012",
    "jp": "ありがとう　ネコ娘{n}かならず　ちゃんと帰るよ",
-   "en": "Thank you, Neko Musume. I promise I'll come home.",
+   "en": "Thank you, Neko Musume. I promise I'll come home safe.",
    "cue": [
     "104:540 53/0"
    ],
@@ -130,7 +130,7 @@
   {
    "id": "14:014",
    "jp": "魔界(まかい)と人間界を{n}つなげて…{n}人間界を第2の魔界{n}(まかい)にする…{n}お前のやぼうもここまでだ!{n}『バックベアード』!!!",
-   "en": "You wanted to join the Demon World and the human world...{p}...and make the human world a second Demon World...{p}Well, your ambition ends here! Backbeard!!!",
+   "en": "You wanted to link the Demon World to the human world...{p}...and make the human world a second Demon World...{p}Well, your ambition ends here! Backbeard!!!",
    "cue": [
     "133:180 141/1"
    ],
@@ -166,7 +166,7 @@
   {
    "id": "14:018",
    "jp": "『バックベアード』!　ぼくは{n}お前なんかに　負けないぞ!",
-   "en": "Backbeard! I'd never lose to the likes of you!",
+   "en": "Backbeard! I won't lose to the likes of you!",
    "cue": [
     "133:210 141/1"
    ],
@@ -184,7 +184,7 @@
   {
    "id": "14:020",
    "jp": "う~~む!{n}ここは　鬼太郎…{n}ヤツを追いかける{n}しかないのう~…{n}しかし…{n}何か　みょうじゃな…{n}…まだ　力をかくしている{n}ような気がするのう……{n}とにかく　注意するんじゃ{n}鬼太郎!!",
-   "en": "Hmmm! There's nothing for it, Kitaro...{p}We'll have to go after him...{p}But... something is strange...{p}...I have a feeling he's still hiding his true power...{p}In any case, be on your guard, Kitaro!!",
+   "en": "Hmmm! There's nothing for it, Kitaro...{p}We'll have to go after him...{p}But... something is strange...{p}...I have a feeling he's still holding something back...{p}In any case, be on your guard, Kitaro!!",
    "cue": [
     "133:32C 141/0"
    ],
@@ -211,7 +211,7 @@
   {
    "id": "14:023",
    "jp": "こ　これは魔界(まかい)の{n}妖気(ようき)じゃ!{n}………　………　………{n}………　………{n}ま　まさか!!!{n}たいへんじゃ　鬼太郎!{n}ヤツは　魔界(まかい)と{n}自分をつないどったんじゃ!{n}この妖気(ようき)は{n}本気になったヤツから…{n}魔界(まかい)の妖気{n}(ようき)が　たいりょうに…{n}出ているに　ちがいないぞ!",
-   "en": "Th-this is the aura of the Demon World!{p}... ... ...{p}... ...{p}I-it can't be!!!{p}This is terrible, Kitaro!{p}He has joined his own body to the Demon World!{p}This aura is coming from him, now that he's getting serious...{p}The aura of the Demon World must be pouring out of him!",
+   "en": "Th-this is the aura of the Demon World!{p}... ... ...{p}... ...{p}I-it can't be!!!{p}This is dreadful, Kitaro, my boy!{p}He has linked his own body to the Demon World!{p}This aura is coming from him, now that he means business...{p}The aura of the Demon World must be pouring out of him!",
    "cue": [
     "133:410 141/0"
    ],
@@ -229,7 +229,7 @@
   {
    "id": "14:025",
    "jp": "なるほど……{n}さすがは　ミスター鬼太郎{n}見事だ…{n}おどろいたよ…{n}だが魔界(まかい)の力をえた{n}わたしを本気にさせるとは…{n}おろかとしか　言いようがない{n}かくごしたまえ!!",
-   "en": "I see... Just what I'd expect of you, Mister Kitaro. Splendid...{p}You have surprised me...{p}But to make me fight in earnest, now that I hold the power of the Demon World...{p}...can only be called foolish.{p}Prepare yourself!!",
+   "en": "I see... Just what I'd expect of you, Mister Kitaro. Splendid...{p}You have surprised me...{p}But to make me fight in earnest, now that I hold the power of the Demon World...{p}...was nothing short of foolish.{p}Prepare yourself!!",
    "cue": [
     "134:16C 42/1"
    ],
@@ -238,7 +238,7 @@
   {
    "id": "14:026",
    "jp": "やっぱりそうか!{n}『バックベアード』!!{n}お前は　自分の体と魔界{n}(まかい)を　つないだんだな",
-   "en": "I knew it! Backbeard!!{p}You've joined your own body to the Demon World!",
+   "en": "I knew it! Backbeard!!{p}You've linked your own body to the Demon World!",
    "cue": [
     "134:190 141/1"
    ],
@@ -328,7 +328,7 @@
   {
    "id": "14:036",
    "jp": "よかった……{n}{n}これでまた　人間界も{n}平和に　もどるのね{n}鬼太郎　さっすが!",
-   "en": "Thank goodness...{p}So now the human world will be at peace again.{p}That's Kitaro for you!",
+   "en": "Thank goodness...{p}So now the human world will be at peace again.{p}You're amazing, Kitaro!",
    "cue": [
     "134:518 46/0"
    ],
@@ -337,7 +337,7 @@
   {
    "id": "14:037",
    "jp": "…さて　たたかいも{n}終わったことじゃし…{n}そろそろ　みんなの所へ{n}帰るとするかのう~{n}みんな　心配して{n}待っておるじゃろうし…{n}それに　何より　早く　わしは{n}フロに　入りたいんじゃ!",
-   "en": "...Well, then. Now that the fighting is over...{p}...let's be getting home to everyone, shall we?{p}They must be waiting for us, worried sick...{p}And besides, more than anything, I want to get into my bath!",
+   "en": "...Well, then. Now that the fighting is over...{p}...let's be getting home to everyone, shall we?{p}They must be waiting for us, worried sick...{p}And besides, more than anything, I can't wait to get into my bath!",
    "cue": [
     "134:53C 44/0"
    ],
@@ -418,7 +418,7 @@
   {
    "id": "14:046",
    "jp": "うむ　まだたたかいは{n}終わってないようじゃ{n}鬼太郎{n}気をぬくんじゃないぞ!!",
-   "en": "Yes, it seems this fight isn't over yet.{p}Don't let your guard down, Kitaro!!",
+   "en": "Indeed, it seems this fight isn't over yet.{p}Don't let your guard down, Kitaro!!",
    "cue": [
     "133:838 44/0"
    ],
@@ -454,7 +454,7 @@
   {
    "id": "14:050",
    "jp": "ハハハ!{n}大げさですよ　父さん{n}じゃあ　家に帰りましょうか",
-   "en": "Ha ha ha! You're exaggerating, Father.{p}Let's go home, shall we?",
+   "en": "Ha ha ha! You're making too much of it, Father.{p}Let's go home, shall we?",
    "cue": [
     "134:80C 44/2"
    ],
@@ -472,7 +472,7 @@
   {
    "id": "14:052",
    "jp": "鬼太郎　見事じゃ!{n}本当に　よくやったぞ!!{n}ほっほっほ!　わが息子ながら{n}よくぞ　ここまでリッパに……!",
-   "en": "Splendid, Kitaro! You did truly well!!{p}Ho ho ho! To think that my own son...{p}...would grow up to be this fine...!",
+   "en": "Splendid, Kitaro! Well done, my boy, well done!!{p}Ho ho ho! To think that my own son...{p}...would grow up to be this fine...!",
    "cue": [
     "134:984 44/0"
    ],
@@ -490,7 +490,7 @@
   {
    "id": "14:054",
    "jp": "わたしに　勝てるかな?{n}ミスター鬼太郎!!",
-   "en": "Can you defeat me, I wonder, Mister Kitaro!?",
+   "en": "Do you think you can defeat me, Mister Kitaro!?",
    "cue": [
     "133:5CC 41/1"
    ],
@@ -499,7 +499,7 @@
   {
    "id": "14:055",
    "jp": "これで　さいごだッ!{n}いくぞッ　『バックベアード』!",
-   "en": "This is the end! Here I come, Backbeard!",
+   "en": "This ends now! Here I come, Backbeard!",
    "cue": [
     "133:5F0 141/1"
    ],

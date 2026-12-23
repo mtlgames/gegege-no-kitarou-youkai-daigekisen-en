@@ -63,6 +63,7 @@ Crunchyroll's subtitles use "Daddy Eyeball" and "Ratman"; the rows below keep th
 | ゆきにゅうどう | Yuki-Nyudo | | | |
 | わにゅうどう / 輪入道 | Wanyudo | | exception to the hyphen rule: the common English spelling (D11) | Wa-Nyudo |
 | カルラ様 | Karura-sama | | | |
+| 天火 / てんか | Tenka | | fireball yokai | |
 
 ## Places
 | JP | EN | max | notes | Avoid |
@@ -74,6 +75,7 @@ Crunchyroll's subtitles use "Daddy Eyeball" and "Ratman"; the rows below keep th
 | 遊園地 | Amusement Park | | in a sentence also "amusement park" | |
 | 魔眼城 | Evil Eye Castle | | Backbeard's volcano fortress | Magan Castle |
 | 鬼界島 | Kikai Island | | | |
+| ジュカイ | Sea of Trees | | the forest round Nurarihyon's Amusement Park | |
 | 妖怪横丁 | Yokai Alley | | | |
 | 横丁 | Alley | | | |
 | 妖怪病院 | Yokai Hospital | | | |
@@ -105,9 +107,29 @@ Crunchyroll's subtitles use "Daddy Eyeball" and "Ratman"; the rows below keep th
 | ゆうれい族 | Ghost Tribe | | Kitaro's people | |
 | ヒントかんばん | Hint Sign | | | |
 
-Drinks (MSG 18): Green Tea, Soda Pop, Oolong Tea, Earl Grey, Darjeeling, Blended Coffee, Milk, Premium Sake, Beer, Red Wine,
-White Wine, Fine Wine, Hot Spring Water, Pure Spring Water, Whisky, Yuzu Bath Salts, Iris Bath Salts, Aojiru, Orange Juice,
-Apple Juice.
+### Drinks (MSG 18)
+| JP | EN | max | notes | Avoid |
+|---|---|---|---|---|
+| せん茶 | Green Tea | | | |
+| サイダー | Soda Pop | | | |
+| ウーロン茶 | Oolong Tea | | | |
+| アールグレイ | Earl Grey | | | |
+| ダージリン | Darjeeling | | | |
+| ブレンドコーヒー | Blended Coffee | | | |
+| ミルク | Milk | | | |
+| 大ぎんじょう | Premium Sake | | | |
+| ビール | Beer | | | |
+| 赤ワイン | Red Wine | | | |
+| 白ワイン | White Wine | | | |
+| 高級ワイン | Fine Wine | | | |
+| おんせん水 | Hot Spring Water | | | |
+| 名水いわしみず | Pure Spring Water | | | |
+| ウィスキー | Whisky | | | |
+| ゆず湯のもと | Yuzu Bath Salts | | | |
+| しょうぶ湯のもと | Iris Bath Salts | | | |
+| あおじる | Aojiru | | | |
+| オレンジジュース | Orange Juice | | | |
+| リンゴジュース | Apple Juice | | | |
 
 ## Decisions from earlier batches
 - The encyclopedia names are MSG 3; MSG 17 is their sort key and gets the same English (with the digit the Japanese has).

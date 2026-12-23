@@ -76,7 +76,7 @@
   {
    "id": "10:008",
    "jp": "やれやれ……{n}少しはネコ娘を　見習って…{n}バイトでもしたら{n}どうなんじゃ?",
-   "en": "Good grief...{p}Take a page out of Neko Musume's book...{p}...and get yourself a part-time job, why don't you?",
+   "en": "Honestly, you...{p}Take a page out of Neko Musume's book...{p}...and get yourself a part-time job, why don't you?",
    "cue": [
     "139:E68 4D/2"
    ],
@@ -454,7 +454,7 @@
   {
    "id": "10:050",
    "jp": "そうだね{n}早く　みんなを助けないとね",
-   "en": "That's right. I have to hurry and save everyone.",
+   "en": "Yeah. I have to hurry and save everyone.",
    "cue": [
     "67:7B0 49/0"
    ],
@@ -481,7 +481,7 @@
   {
    "id": "10:053",
    "jp": "ねんのため　もう一度{n}かくにんしようと思ってね",
-   "en": "I thought I'd make sure one more time, just in case.",
+   "en": "I thought I'd go over it one more time, just in case.",
    "cue": [
     "67:950 49/0"
    ],
@@ -672,7 +672,7 @@
   {
    "id": "10:076",
    "jp": "…西洋妖怪のたくらみの{n}ようです{n}でも　この妖気(ようき)の{n}正体は　わかりませんでした…",
-   "en": "...It seems to be a plot by the Western yokai.{p}But I couldn't find out what this yokai aura really is...",
+   "en": "...It seems to be a plot by the Western yokai.{p}But I couldn't find out what that yokai aura really is...",
    "cue": [
     "137:167C 44/2"
    ],
@@ -681,7 +681,7 @@
   {
    "id": "10:077",
    "jp": "なんと　西洋妖怪じゃと!?{n}う~~むぅ~…{n}ヤツらが　おおぜい{n}この国に来たということは…{n}はいごに　かなりの大物が{n}いるということになるぞ!",
-   "en": "Good heavens, the Western yokai!?{p}Hmmm...{p}If so many of them have come to this land...{p}...then there must be some real big shot behind them!",
+   "en": "Good heavens, the Western yokai!?{p}Hmmm...{p}If so many of them have come to this land...{p}...then someone very powerful indeed must be behind them!",
    "cue": [
     "137:1688 44/0"
    ],
@@ -699,7 +699,7 @@
   {
    "id": "10:079",
    "jp": "う~~むぅ~…{n}西洋妖怪たちを　1つに…{n}まとめられる　大物と言えば{n}西洋妖怪の　顔役である…{n}『バックベアード』をおいて{n}他にないじゃろう",
-   "en": "Hmmm...{p}A big shot who could bring the Western yokai together...{p}It can only be Backbeard, their boss.",
+   "en": "Hmmm...{p}Someone powerful enough to bring the Western yokai together...{p}It can only be their boss... Backbeard!",
    "cue": [
     "137:16A0 44/0"
    ],
@@ -780,7 +780,7 @@
   {
    "id": "10:088",
    "jp": "少しずつきびしくなるのう{n}鬼太郎　がんばるんじゃ!",
-   "en": "Each one's a little tougher than the last, indeed.{p}Give it your all, Kitaro, my boy!",
+   "en": "Hmm, they're getting tougher bit by bit.{p}Give it your all, Kitaro, my boy!",
    "cue": [
     "123:6E4 44/0"
    ],

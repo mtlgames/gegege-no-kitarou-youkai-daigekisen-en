@@ -139,7 +139,7 @@
   {
    "id": "06:015",
    "jp": "なーーんだ!{n}ざんねん!{n}鬼太郎ってば{n}てれちゃって　もう!",
-   "en": "Awww! Too bad!{p}Kitaro, you're blushing! Jeez!",
+   "en": "Awww! Too bad!{p}Oh, Kitaro, you're blushing! Jeez!",
    "cue": [
     "56:8E8 49/2"
    ],
@@ -175,7 +175,7 @@
   {
    "id": "06:019",
    "jp": "もう　鬼太郎ってば~{n}{n}あ　そうだ!{n}その前に　アレしなきゃね!{n}鬼太郎が　がんばれるように{n}それッ!!",
-   "en": "Honestly, Kitaro!{p}Oh, wait! Before you go, we have to do you-know-what!{p}So you can do your best, Kitaro... Here goes!!",
+   "en": "Honestly, Kitaro!{p}Oh, wait! There's one thing I have to do first!{p}So you can do your best, Kitaro... Here goes!!",
    "cue": [
     "56:918 49/2"
    ],
@@ -222,7 +222,7 @@
   {
    "id": "06:026",
    "jp": "そうだ!{n}『おおむかで』だ!!{n}こいつは　みかげ石に{n}ふうじられたはずの…{n}『おおむかで』にちがいない!!{n}{n}いったい　だれがこいつの{n}ふういんを　といたんだ?",
-   "en": "That's it! It's Omukade!!{p}It was supposed to be sealed in the Mikage Stone...{p}This has to be Omukade!!{p}Who on earth broke the seal?",
+   "en": "That's it! It's Omukade!!{p}The one that was supposed to be sealed in the Mikage Stone...{p}It has to be!!{p}Who on earth broke the seal?",
    "cue": [
     "127:1F4 141/1"
    ],
@@ -303,7 +303,7 @@
   {
    "id": "06:035",
    "jp": "今の妖怪は　たしか…{n}『ぬまごぜん』!{n}だんなさんを　さがすために{n}妖怪になったんだっけ……",
-   "en": "That yokai just now... If I remember right, that was Numagozen!{p}She became a yokai to search for her husband, I think...",
+   "en": "That yokai just now... That must have been Numagozen!{p}She became a yokai to search for her husband, didn't she...?",
    "cue": [
     "113:214 43/1"
    ],
@@ -429,7 +429,7 @@
   {
    "id": "06:049",
    "jp": "……ん?　この向こうに{n}何かありそうだな……{n}そうだ!　こういうときは{n}ぬりかべに　たのんでみよう!!{n}ぬりかべ~!{n}力を　かしてくれ~!!",
-   "en": "...Hm? Looks like there's something on the other side...{p}I know! This is just the job for Nurikabe!!{p}Nurikabeee! Lend me a hand!!",
+   "en": "...Hm? Looks like there's something beyond here...{p}I know! This is a job for Nurikabe!!{p}Nurikabeee! Lend me a hand!!",
    "cue": [
     "51:7D0 43/1"
    ],
