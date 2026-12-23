@@ -4,177 +4,201 @@
   {
    "id": "19:000",
    "jp": "さて　おぬしのファイルを{n}つくるとするかのう",
-   "en": ""
+   "en": "Now then, let's make a file for you, shall we?",
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "19:001",
    "jp": "さて　どうするんじゃな?",
-   "en": ""
+   "en": "Now then, what will you do?",
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "19:002",
    "jp": "どのファイルに{n}するんじゃ?",
-   "en": ""
+   "en": "Which file will it be?",
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "19:003",
    "jp": "おぬしのファイルと{n}わかるように{n}マークをえらぶんじゃ",
-   "en": ""
+   "en": "Choose a mark, so you'll know which file is yours.",
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "19:004",
    "jp": "おぬしのファイルは{n}これじゃ!!!",
-   "en": ""
+   "en": "This one is your file!!!",
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "19:005",
    "jp": "このファイルに{n}おぬしのきろくを{n}セーブしていいんじゃな?",
-   "en": ""
+   "en": "So I may save your record in this file?",
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "19:006",
    "jp": "きろくをセーブ中じゃから{n}でんげんを{n}切っちゃいかんぞ!",
-   "en": ""
+   "en": "I'm saving your record now, so don't turn off the power!",
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "19:007",
    "jp": "セーブ中です…",
-   "en": ""
+   "en": "Saving..."
   },
   {
    "id": "19:008",
    "jp": "このファイルは{n}こわれているようじゃ",
-   "en": ""
+   "en": "This file seems to be corrupted.",
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "19:009",
    "jp": "これらのファイルは{n}こわれているようじゃ",
-   "en": ""
+   "en": "These files seem to be corrupted.",
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "19:010",
    "jp": "どのファイルの{n}きろくを消すんじゃな?",
-   "en": ""
+   "en": "Which file's record do you want to erase?",
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "19:011",
    "jp": "このファイルのきろくを{n}消していいんじゃな?",
-   "en": ""
+   "en": "So I may erase this file's record?",
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "19:012",
    "jp": "このファイルのきろくを{n}ロードするんじゃな?",
-   "en": ""
+   "en": "You want to load this file's record?",
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "19:013",
    "jp": "きろくをロード中じゃから{n}でんげんを{n}切っちゃいかんぞ!",
-   "en": ""
+   "en": "I'm loading your record now, so don't turn off the power!",
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "19:014",
    "jp": "消したきろくは二度と{n}もどらんぞ!!{n}それでも消すんじゃな?",
-   "en": ""
+   "en": "Once it's erased, a record is gone for good!!{n}Erase it even so?",
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "19:015",
    "jp": "きろくを消しているから{n}でんげんを{n}切っちゃいかんぞ!",
-   "en": ""
+   "en": "I'm erasing the record now, so don't turn off the power!",
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "19:016",
    "jp": "さくじょ中です…",
-   "en": ""
+   "en": "Erasing..."
   },
   {
    "id": "19:017",
    "jp": "…さいごのファイルを{n}本当に消して{n}いいんじゃな?",
-   "en": ""
+   "en": "...It's your last file. Do you really want to erase it?",
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "19:018",
    "jp": "このファイルは{n}からっぽじゃ!!",
-   "en": ""
+   "en": "This file is empty!!",
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "19:019",
    "jp": "データをほぞんできません{n}でんげんを切ってカードを{n}さしこみ直して下さい",
-   "en": ""
+   "en": "The data can't be saved. Turn off the power and reinsert the DS Card."
   },
   {
    "id": "19:020",
    "jp": "データを読みこめません{n}でんげんを切ってカードを{n}さしこみ直して下さい",
-   "en": ""
+   "en": "The data can't be read. Turn off the power and reinsert the DS Card."
   },
   {
    "id": "19:021",
    "jp": "セーブにしっぱいしました{n}タイトルがめんに{n}もどります",
-   "en": ""
+   "en": "Saving failed. Returning to the title screen."
   },
   {
    "id": "19:022",
    "jp": "さくじょがおわりました",
-   "en": ""
+   "en": "Erasing complete."
   },
   {
    "id": "19:023",
    "jp": "きろくを{n}消しおわったぞ!",
-   "en": ""
+   "en": "There, the record is erased!",
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "19:024",
    "jp": "セーブがおわりました",
-   "en": ""
+   "en": "Saving complete."
   },
   {
    "id": "19:025",
    "jp": "セーブがおわったぞ{n}もう　だいじょうぶじゃ",
-   "en": ""
+   "en": "I'm done saving. It's all safe now.",
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "19:026",
    "jp": "セーブ中です…{n}でんげんを{n}切らないで下さい",
-   "en": ""
+   "en": "Saving... Do not turn off the power."
   },
   {
    "id": "19:027",
    "jp": "クリアデータをセーブしますか?",
-   "en": ""
+   "en": "Save the clear data?"
   },
   {
    "id": "19:028",
    "jp": "クリアデータをセーブしますか?",
-   "en": ""
+   "en": "Save the clear data?"
   },
   {
    "id": "19:029",
    "jp": "このファイルを{n}ロードするんじゃな?",
-   "en": ""
+   "en": "You want to load this file?",
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "19:030",
    "jp": "このファイルに{n}あたらしいきろくを{n}つくるんじゃな?",
-   "en": ""
+   "en": "You want to make a new record in this file?",
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "19:031",
    "jp": "このファイルのきろくを{n}消すんじゃな?",
-   "en": ""
+   "en": "You want to erase this file's record?",
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "19:032",
    "jp": "このファイルは{n}からっぽじゃ!!",
-   "en": ""
+   "en": "This file is empty!!",
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "19:033",
    "jp": "プレイ時間は{v0}時間{v1}分{n}古今ずかんは{v2}%じゃ{n}そざいは{v3}%じゃ",
-   "en": ""
+   "en": "Play time: {v0} hr {v1} min{n}Encyclopedia: {v2}%{n}Ingredients: {v3}%",
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "19:034",
    "jp": "プレイ時間:{v0}時間{v1}分",
-   "en": ""
+   "en": "Play time: {v0} hr {v1} min"
   }
  ]
 }

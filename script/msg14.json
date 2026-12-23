@@ -4,466 +4,524 @@
   {
    "id": "14:000",
    "jp": "鬼太郎……!",
-   "en": "",
+   "en": "Kitaro...!",
    "cue": [
     "104:334 53/2"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "14:001",
    "jp": "…もう　ネコ娘を{n}どこで見かけても…{n}おどろかないと{n}思っていたんだけどなあ",
-   "en": "",
+   "en": "...And here I thought nothing could surprise me anymore...{p}...no matter where I ran into you, Neko Musume.",
    "cue": [
     "104:340 53/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "14:002",
    "jp": "鬼太郎が　心配で……{n}{n}つい　ここまで{n}ついて来ちゃった♪",
-   "en": "",
+   "en": "I was worried about you, Kitaro...{p}So I sort of... followed you all the way here ♪",
    "cue": [
     "104:34C 53/2"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "14:003",
    "jp": "ついて来ちゃったって…{n}まったく……{n}…でも　ありがとう{n}うれしいよ　ネコ娘",
-   "en": "",
+   "en": "You sort of followed me...? Honestly...{p}...But thank you. That makes me happy, Neko Musume.",
    "cue": [
     "104:358 53/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "14:004",
    "jp": "うん!　鬼太郎なら{n}そう　言ってくれると思った!{n}鬼太郎が　ぶじに{n}帰ってこれるように…{n}いつもの元気が出る{n}おうえんを　してあげるね!",
-   "en": "",
+   "en": "Yeah! I knew you'd say that, Kitaro!{p}To make sure you come home safe, Kitaro...{p}...I'll give you a cheer to pep you up, just like always!",
    "cue": [
     "104:364 53/2"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "14:005",
    "jp": "あ　うん{n}ありがとう　ネコ娘{n}それじゃあ　おねがい{n}しようかな~",
-   "en": "",
+   "en": "Oh, okay. Thank you, Neko Musume.{p}I guess I'll take you up on that, then.",
    "cue": [
     "104:370 53/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "14:006",
    "jp": "まっかせて!{n}{n}鬼太郎が　ぜったい{n}勝ちますように~!!",
-   "en": "",
+   "en": "Leave it to me!{p}Please, please let Kitaro win!!",
    "cue": [
     "104:37C 53/2"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "14:007",
    "jp": "そうだ　鬼太郎!{n}{n}この先は　めいろみたいに{n}なってるから　気をつけて",
-   "en": "",
+   "en": "Oh, Kitaro!{p}It's like a maze from here on, so be careful.",
    "cue": [
     "104:504 53/2"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "14:008",
    "jp": "さすがに　かんたんには{n}進ませてくれないみたいだね",
-   "en": "",
+   "en": "I guess they won't let me through that easily.",
    "cue": [
     "104:510 53/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "14:009",
    "jp": "でも　鬼太郎だったら{n}きっと　こえられるよ!{n}これまで　どんな所でも{n}乗りこえてきたんだから!",
-   "en": "",
+   "en": "But I'm sure you can make it through, Kitaro!{p}You've made it through everywhere else so far, after all!",
    "cue": [
     "104:51C 53/2"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "14:010",
    "jp": "そうだね{n}きっと　乗りこえてみせるよ",
-   "en": "",
+   "en": "You're right. I'll make it through for sure.",
    "cue": [
     "104:528 53/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "14:011",
    "jp": "うん!　鬼太郎なら{n}そう　言うと思った!!{n}鬼太郎が　ぶじに帰れるように{n}おうえんしてあげるね!",
-   "en": "",
+   "en": "Yeah! I knew you'd say that, Kitaro!!{p}I'll cheer you on, so you make it home safe!",
    "cue": [
     "104:534 53/2"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "14:012",
    "jp": "ありがとう　ネコ娘{n}かならず　ちゃんと帰るよ",
-   "en": "",
+   "en": "Thank you, Neko Musume. I promise I'll come home.",
    "cue": [
     "104:540 53/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "14:013",
    "jp": "よく来たね{n}ミスター鬼太郎!",
-   "en": "",
+   "en": "How good of you to come, Mister Kitaro!",
    "cue": [
     "133:15C 42/1"
-   ]
+   ],
+   "speaker": "Backbeard"
   },
   {
    "id": "14:014",
    "jp": "魔界(まかい)と人間界を{n}つなげて…{n}人間界を第2の魔界{n}(まかい)にする…{n}お前のやぼうもここまでだ!{n}『バックベアード』!!!",
-   "en": "",
+   "en": "You wanted to join the Demon World and the human world...{p}...and make the human world a second Demon World...{p}Well, your ambition ends here! Backbeard!!!",
    "cue": [
     "133:180 141/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "14:015",
    "jp": "フフフフ…{n}こいつは　ゆかいだ!{n}本当に　わたしのジャマが{n}できると思っているのかね?{n}しかし　四天王をたおし{n}ここまで　やって来た…{n}その力は　実に　すばらしい!{n}どうだね　ミスター鬼太郎…{n}わたしの部下に{n}ならないかね?",
-   "en": "",
+   "en": "Heh heh heh heh... How amusing!{p}Do you really believe you can stand in my way?{p}Still, you defeated the Four Kings and made it this far...{p}That power of yours is truly magnificent!{p}What do you say, Mister Kitaro...?{p}Would you care to work for me?",
    "cue": [
     "133:1A4 42/1"
-   ]
+   ],
+   "speaker": "Backbeard"
   },
   {
    "id": "14:016",
    "jp": "なるわけないだろう!{n}『バックベアード』!!!{n}ぼくは　お前をたおすために{n}やって来たんだ!!!",
-   "en": "",
+   "en": "Of course not! Backbeard!!!{p}I came here to defeat you!!!",
    "cue": [
     "133:1C8 141/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "14:017",
    "jp": "…どうやら　君は　何か{n}カンチガイをしているらしいね{n}君が　わたしを　たおせる{n}わけないだろう?{n}ここは　わたしの力を見せる{n}ひつようが　あるようだね",
-   "en": "",
+   "en": "...You seem to be under some sort of misapprehension.{p}You, defeat me? Impossible, wouldn't you say?{p}It appears I shall have to show you my power.",
    "cue": [
     "133:1EC 42/1"
-   ]
+   ],
+   "speaker": "Backbeard"
   },
   {
    "id": "14:018",
    "jp": "『バックベアード』!　ぼくは{n}お前なんかに　負けないぞ!",
-   "en": "",
+   "en": "Backbeard! I'd never lose to the likes of you!",
    "cue": [
     "133:210 141/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "14:019",
    "jp": "と　父さん!{n}{n}『バックベアード』が{n}にげていきます!!",
-   "en": "",
+   "en": "F-Father! Backbeard's getting away!!",
    "cue": [
     "133:320 141/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "14:020",
    "jp": "う~~む!{n}ここは　鬼太郎…{n}ヤツを追いかける{n}しかないのう~…{n}しかし…{n}何か　みょうじゃな…{n}…まだ　力をかくしている{n}ような気がするのう……{n}とにかく　注意するんじゃ{n}鬼太郎!!",
-   "en": "",
+   "en": "Hmmm! There's nothing for it, Kitaro...{p}We'll have to go after him...{p}But... something is strange...{p}...I have a feeling he's still hiding his true power...{p}In any case, be on your guard, Kitaro!!",
    "cue": [
     "133:32C 141/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "14:021",
    "jp": "わかりました{n}父さん!{n}!!!{n}な　なんだ……!!!!!",
-   "en": "",
+   "en": "Yes, Father!{p}!!!{n}Wh-what's this...!!!!!",
    "cue": [
     "133:338 141/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "14:022",
    "jp": "おくから　ものすごい{n}妖気(ようき)を感じます!{n}今までの　妖気(ようき)とは{n}くらべものにならないほど…{n}ものすごい{n}妖気(ようき)です!!!",
-   "en": "",
+   "en": "I can sense a tremendous yokai aura from deep inside!{p}It's beyond any aura I've ever felt...{p}This aura is just tremendous!!!",
    "cue": [
     "133:404 141/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "14:023",
    "jp": "こ　これは魔界(まかい)の{n}妖気(ようき)じゃ!{n}………　………　………{n}………　………{n}ま　まさか!!!{n}たいへんじゃ　鬼太郎!{n}ヤツは　魔界(まかい)と{n}自分をつないどったんじゃ!{n}この妖気(ようき)は{n}本気になったヤツから…{n}魔界(まかい)の妖気{n}(ようき)が　たいりょうに…{n}出ているに　ちがいないぞ!",
-   "en": "",
+   "en": "Th-this is the aura of the Demon World!{p}... ... ...{p}... ...{p}I-it can't be!!!{p}This is terrible, Kitaro!{p}He has joined his own body to the Demon World!{p}This aura is coming from him, now that he's getting serious...{p}The aura of the Demon World must be pouring out of him!",
    "cue": [
     "133:410 141/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "14:024",
    "jp": "それなら　父さん{n}ヤツをたおせば…{n}魔界(まかい)と人間界の{n}つながりを　こわせますね!!",
-   "en": "",
+   "en": "In that case, Father, if I beat him...{p}...I can break the tie between the Demon World and the human world!!",
    "cue": [
     "133:41C 141/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "14:025",
    "jp": "なるほど……{n}さすがは　ミスター鬼太郎{n}見事だ…{n}おどろいたよ…{n}だが魔界(まかい)の力をえた{n}わたしを本気にさせるとは…{n}おろかとしか　言いようがない{n}かくごしたまえ!!",
-   "en": "",
+   "en": "I see... Just what I'd expect of you, Mister Kitaro. Splendid...{p}You have surprised me...{p}But to make me fight in earnest, now that I hold the power of the Demon World...{p}...can only be called foolish.{p}Prepare yourself!!",
    "cue": [
     "134:16C 42/1"
-   ]
+   ],
+   "speaker": "Backbeard"
   },
   {
    "id": "14:026",
    "jp": "やっぱりそうか!{n}『バックベアード』!!{n}お前は　自分の体と魔界{n}(まかい)を　つないだんだな",
-   "en": "",
+   "en": "I knew it! Backbeard!!{p}You've joined your own body to the Demon World!",
    "cue": [
     "134:190 141/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "14:027",
    "jp": "フフフフフ…{n}その通りだよ　ミスター鬼太郎{n}よくわかったね{n}ほめてあげよう{n}しかし　もう　君には{n}どうすることもできないよ{n}わたしの　この力に{n}ていこうできるかね?",
-   "en": "",
+   "en": "Heh heh heh heh heh...{p}Quite right, Mister Kitaro. You figured it out.{p}You have my compliments.{p}But there is nothing you can do about it now.{p}Can you resist this power of mine?",
    "cue": [
     "134:1B4 42/1"
-   ]
+   ],
+   "speaker": "Backbeard"
   },
   {
    "id": "14:028",
    "jp": "うっ……!!!{n}{n}さらに　妖気(ようき)が{n}強くなってるのか!?",
-   "en": "",
+   "en": "Ngh...!!!{p}His aura's getting even stronger!?",
    "cue": [
     "134:1D8 141/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "14:029",
    "jp": "これが　わたしの{n}本気の力なのだよ!{n}さあ　相手をしてあげよう{n}ミスター鬼太郎!!!{n}かんたんに　ひねりつぶして{n}あげましょう!!!!",
-   "en": "",
+   "en": "This is my true power!{p}Now, allow me to entertain you, Mister Kitaro!!!{p}I shall crush you with ease!!!!",
    "cue": [
     "134:1FC 42/1"
-   ]
+   ],
+   "speaker": "Backbeard"
   },
   {
    "id": "14:030",
    "jp": "こいつをたおせば…{n}{n}魔界(まかい)の妖気{n}(ようき)は　消えるんだ!{n}負けるもんかーッ!!!",
-   "en": "",
+   "en": "If I beat him...{p}...the aura of the Demon World will disappear!{p}I won't lose!!!",
    "cue": [
     "134:220 141/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "14:031",
    "jp": "やった!　『バックベアード』{n}をたおしたぞ!!{n}父さん!{n}見てください!!{n}魔界(まかい)の妖気{n}(ようき)が　消えていきます!",
-   "en": "",
+   "en": "I did it! I beat Backbeard!!{p}Father! Look!!{p}The aura of the Demon World is disappearing!",
    "cue": [
     "134:3CC 43/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "14:032",
    "jp": "うむ　よくやったぞ!{n}鬼太郎!!!{n}これで人間界も{n}元にもどるじゃろう!!{n}しかし　あぶなかったのう~{n}鬼太郎~…{n}ヤツが魔界(まかい)の力を{n}かんぜんにコントロールして…{n}おったら　ヤツに勝つことは{n}できなかったかもしれんのう~{n}『バックベアード』　なんと{n}おそろしい妖怪じゃあ~",
-   "en": "",
+   "en": "Well done indeed, Kitaro, my boy!!!{p}Now the human world should go back to normal, too!!{p}But that was a close call, Kitaro...{p}If he had fully mastered the power of the Demon World...{p}...you might not have been able to beat him.{p}Backbeard... What a frightening yokai...",
    "cue": [
     "134:3D8 43/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "14:033",
    "jp": "鬼太郎~~!",
-   "en": "",
+   "en": "Kitarooo!",
    "cue": [
     "134:3FC 46/0"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "14:034",
    "jp": "鬼太郎　だいじょうぶ?{n}どこも　ケガしてない?",
-   "en": "",
+   "en": "Kitaro, are you okay? You're not hurt anywhere?",
    "cue": [
     "134:500 46/0"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "14:035",
    "jp": "だいじょうぶ{n}この通り　ピンピンしてるよ{n}ネコ娘も　ぶじでよかった",
-   "en": "",
+   "en": "I'm okay. See? Fit as a fiddle.{p}I'm glad you're safe, too, Neko Musume.",
    "cue": [
     "134:50C 46/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "14:036",
    "jp": "よかった……{n}{n}これでまた　人間界も{n}平和に　もどるのね{n}鬼太郎　さっすが!",
-   "en": "",
+   "en": "Thank goodness...{p}So now the human world will be at peace again.{p}That's Kitaro for you!",
    "cue": [
     "134:518 46/0"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "14:037",
    "jp": "…さて　たたかいも{n}終わったことじゃし…{n}そろそろ　みんなの所へ{n}帰るとするかのう~{n}みんな　心配して{n}待っておるじゃろうし…{n}それに　何より　早く　わしは{n}フロに　入りたいんじゃ!",
-   "en": "",
+   "en": "...Well, then. Now that the fighting is over...{p}...let's be getting home to everyone, shall we?{p}They must be waiting for us, worried sick...{p}And besides, more than anything, I want to get into my bath!",
    "cue": [
     "134:53C 44/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "14:038",
    "jp": "そうですね~{n}父さん{n}ぼくも　ひるねでもして{n}のんびりとしたいです",
-   "en": "",
+   "en": "You're right, Father.{p}I'd like to take it easy, too, and maybe have a nap.",
    "cue": [
     "134:548 44/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "14:039",
    "jp": "ねぇ　鬼太郎~{n}せっかく　平和になったんだし…{n}わたしと　どこかに{n}遊びに行こうよ~!",
-   "en": "",
+   "en": "Hey, Kitaro...{p}Now that there's finally peace...{p}...let's go out somewhere together!",
    "cue": [
     "134:56C 46/0"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "14:040",
    "jp": "ええ~~っ?{n}{n}うーーーーーん{n}{n}うーーーーーーーーーーん{n}{n}…とりあえず　ひるねでも{n}しながら　考えてみるよ~",
-   "en": "",
+   "en": "Whaaat?{p}Hmmmmm...{p}Hmmmmmmmmmm...{p}...For now, I'll have a nap and think it over.",
    "cue": [
     "134:578 46/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "14:041",
    "jp": "もうーーーッ!!!{n}鬼太郎ってば…{n}いっつも　そうやって{n}にげるんだからッ!!",
-   "en": "",
+   "en": "Jeeeeez!!! Kitaro...{p}You ALWAYS wriggle out of it like that!!",
    "cue": [
     "134:584 46/0"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "14:042",
    "jp": "やった!　『バックベアード』を{n}たおしたぞ!",
-   "en": "",
+   "en": "I did it! I beat Backbeard!",
    "cue": [
     "133:740 44/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "14:043",
    "jp": "待つんじゃ　鬼太郎!{n}様子がヘンじゃぞ!!",
-   "en": "",
+   "en": "Wait, Kitaro! Something's wrong!!",
    "cue": [
     "133:75C 44/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "14:044",
    "jp": "え!?{n}そ　そんな…まさか!?",
-   "en": "",
+   "en": "Huh!? N-no... It can't be!?",
    "cue": [
     "133:768 44/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "14:045",
    "jp": "父さん　おくから{n}すごい妖気(ようき)です!",
-   "en": "",
+   "en": "Father, there's an incredible yokai aura coming from deep inside!",
    "cue": [
     "133:82C 44/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "14:046",
    "jp": "うむ　まだたたかいは{n}終わってないようじゃ{n}鬼太郎{n}気をぬくんじゃないぞ!!",
-   "en": "",
+   "en": "Yes, it seems this fight isn't over yet.{p}Don't let your guard down, Kitaro!!",
    "cue": [
     "133:838 44/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "14:047",
    "jp": "はい　わかりました!{n}父さん!",
-   "en": "",
+   "en": "Yes, Father! I will!",
    "cue": [
     "133:844 44/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "14:048",
    "jp": "父さん　やりました!{n}全てのボスをたおしましたよ!!",
-   "en": "",
+   "en": "Father, I did it! I beat every last boss!!",
    "cue": [
     "134:7F4 44/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "14:049",
    "jp": "まさか　ここまで{n}やりとげるとはのう{n}わが息子ながら　大したもんじゃ{n}わしも　鼻が高いわい!",
-   "en": "",
+   "en": "I never thought you'd really go through with it all.{p}You may be my own son, but you're quite something.{p}I'm as proud as can be, my boy!",
    "cue": [
     "134:800 44/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "14:050",
    "jp": "ハハハ!{n}大げさですよ　父さん{n}じゃあ　家に帰りましょうか",
-   "en": "",
+   "en": "Ha ha ha! You're exaggerating, Father.{p}Let's go home, shall we?",
    "cue": [
     "134:80C 44/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "14:051",
    "jp": "父さん　やりました!{n}ぼくは　やりとげましたよ!!",
-   "en": "",
+   "en": "Father, I did it! I saw it through to the very end!!",
    "cue": [
     "134:978 44/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "14:052",
    "jp": "鬼太郎　見事じゃ!{n}本当に　よくやったぞ!!{n}ほっほっほ!　わが息子ながら{n}よくぞ　ここまでリッパに……!",
-   "en": "",
+   "en": "Splendid, Kitaro! You did truly well!!{p}Ho ho ho! To think that my own son...{p}...would grow up to be this fine...!",
    "cue": [
     "134:984 44/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "14:053",
    "jp": "父さんが　ずっとそばに{n}いてくれたからですよ{n}それじゃあ　家に帰りましょうか",
-   "en": "",
+   "en": "It's because you were by my side the whole time, Father.{p}Well, let's go home, shall we?",
    "cue": [
     "134:990 44/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "14:054",
    "jp": "わたしに　勝てるかな?{n}ミスター鬼太郎!!",
-   "en": "",
+   "en": "Can you defeat me, I wonder, Mister Kitaro!?",
    "cue": [
     "133:5CC 41/1"
-   ]
+   ],
+   "speaker": "Backbeard"
   },
   {
    "id": "14:055",
    "jp": "これで　さいごだッ!{n}いくぞッ　『バックベアード』!",
-   "en": "",
+   "en": "This is the end! Here I come, Backbeard!",
    "cue": [
     "133:5F0 141/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "14:056",
    "jp": "今度は　本気で相手をしよう!{n}ミスター鬼太郎!!",
-   "en": "",
+   "en": "This time, I shall fight you in earnest, Mister Kitaro!!",
    "cue": [
     "134:6B4 41/1"
-   ]
+   ],
+   "speaker": "Backbeard"
   },
   {
    "id": "14:057",
    "jp": "決着をつけるぞッ!{n}『バックベアード』!!",
-   "en": "",
+   "en": "Let's settle this! Backbeard!!",
    "cue": [
     "134:6D8 141/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   }
  ]
 }

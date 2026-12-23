@@ -4,132 +4,132 @@
   {
    "id": "22:000",
    "jp": "{n}『かみの毛バリ』{n}Yボタンを　おす。{n}ボタンを　たくさん　おすと{n}たくさん　ハリがとばせるぞ!{n}{n}{n}{n}{n}{n}{n}",
-   "en": ""
+   "en": "Hair Needles{n}{n}Press the Y Button.{n}Press it many times{n}to shoot many needles!"
   },
   {
    "id": "22:001",
    "jp": "『リモコンげた　その1』{n}Xボタンを　おす。{n}一度　とばすと　もどるまで{n}つかえないから注意!{n}テキをつきぬけて　とぶぞ!{n}{n}{n}{n}{n}{n}{n}",
-   "en": ""
+   "en": "Remote-Control Geta, Part 1{n}{n}Press the X Button.{n}Once fired, you can't use them again{n}until they come back, so watch out!{n}They fly right through enemies!"
   },
   {
    "id": "22:002",
    "jp": "『リモコンげた　その2』{n}十字ボタンの上や　ななめ上を{n}Xボタンといっしょに　おすと{n}その方向に　げたがとぶぞ!{n}{n}{n}{n}{n}{n}{n}{n}",
-   "en": ""
+   "en": "Remote-Control Geta, Part 2{n}{n}Press the X Button together with{n}Up or diagonally Up on the +Control Pad,{n}and the geta fly in that direction!"
   },
   {
    "id": "22:003",
    "jp": "『ジャンプ　その1』{n}Bボタンを　おす。{n}高い所にも　のれるぞ!{n}{n}{n}{n}{n}{n}{n}{n}{n}",
-   "en": ""
+   "en": "Jump, Part 1{n}{n}Press the B Button.{n}You can get up to high places, too!"
   },
   {
    "id": "22:004",
    "jp": "　　『ジャンプ　その2』{n}ジャンプ中　もう1回{n}Bボタンをおすと　さらに{n}高い所にのれるぞ!{n}{n}{n}{n}{n}{n}{n}{n}",
-   "en": ""
+   "en": "Jump, Part 2{n}{n}Press the B Button once more in midair{n}to get up to even higher places!"
   },
   {
    "id": "22:005",
    "jp": "{n}『霊玉(れいぎょく)』{n}霊玉(れいぎょく)を{n}100コ　集めると{n}体内電気が　使えるぞ!{n}{n}{n}{n}{n}{n}{n}",
-   "en": ""
+   "en": "Spirit Orbs{n}{n}Collect 100 spirit orbs,{n}and you can use Body Electricity!"
   },
   {
    "id": "22:006",
    "jp": "{n}『注意!!』{n}リモコンげたで{n}『こわせる岩』あり!→{n}{n}{n}{n}{n}{n}{n}{n}",
-   "en": ""
+   "en": "Watch Out!!{n}{n}Breakable Rock ahead! →{n}Use your Remote-Control Geta!"
   },
   {
    "id": "22:007",
    "jp": "{n}『注意!!』{n}←『ひこう岩』あり!{n}{n}{n}{n}{n}{n}{n}{n}{n}",
-   "en": ""
+   "en": "Watch Out!!{n}{n}← Floating Rocks this way!"
   },
   {
    "id": "22:008",
    "jp": "　　　　『注意!!』{n}十字ボタンの下を{n}おしながら{n}Bボタンを　おすと{n}おりられる所が{n}あるぞ!{n}{n}{n}{n}{n}{n}{n}",
-   "en": ""
+   "en": "Watch Out!!{n}{n}In some places, you can drop down:{n}hold Down on the +Control Pad{n}and press the B Button!"
   },
   {
    "id": "22:009",
    "jp": "　　『ジャンプこうげき』{n}高い所にいるテキを{n}こうげきする時は{n}ジャンプして　Xボタン{n}または　Yボタンだ!{n}{n}{n}{n}{n}{n}{n}",
-   "en": ""
+   "en": "Jump Attack{n}{n}To attack enemies in high places,{n}jump, then press the X Button{n}or the Y Button!"
   },
   {
    "id": "22:010",
    "jp": "　　　『ふみつけ』{n}ジャンプ中　下に{n}テキがいた時は{n}十字ボタンの{n}下を　おせ!{n}{n}{n}{n}{n}{n}{n}",
-   "en": ""
+   "en": "Stomp{n}{n}If there's an enemy below you{n}while you're in midair,{n}press Down on the +Control Pad!"
   },
   {
    "id": "22:011",
    "jp": "『しゃがみこうげき』{n}せのひくいテキには{n}十字ボタンの下を{n}おしながら{n}Yボタンを　おせ!{n}{n}{n}{n}{n}{n}{n}",
-   "en": ""
+   "en": "Crouch Attack{n}{n}Against short enemies,{n}hold Down on the +Control Pad{n}and press the Y Button!"
   },
   {
    "id": "22:012",
    "jp": "{n}『ネコ娘と会話』{n}ネコ娘の近くで{n}十字ボタンの上を　おす。{n}ネコ娘と　話ができるぞ!{n}{n}{n}{n}{n}{n}{n}",
-   "en": ""
+   "en": "Talking to Neko Musume{n}{n}Press Up on the +Control Pad{n}near Neko Musume,{n}and you can talk to her!"
   },
   {
    "id": "22:013",
    "jp": "『体内電気　その1』{n}霊玉(れいぎょく)を{n}100コ集めると使える{n}体内電気は　ふれたテキに{n}ダメージを　あたえる。{n}ただし　電気を使う{n}テキには　きかないぞ!{n}{n}{n}{n}{n}",
-   "en": ""
+   "en": "Body Electricity, Part 1{n}{n}Collect 100 spirit orbs to use it.{n}Body Electricity damages{n}any enemy that touches you.{n}But it doesn't work on enemies{n}that use electricity themselves!"
   },
   {
    "id": "22:014",
    "jp": "『体内電気　その2』{n}体内電気中は　ムテキだ!{n}テキに　ふれても{n}火の玉が　当たっても{n}トゲトゲゆかの上でも{n}ダメージを　受けないぞ!{n}{n}{n}{n}{n}{n}",
-   "en": ""
+   "en": "Body Electricity, Part 2{n}{n}You're invincible while you use{n}Body Electricity! Enemies, fireballs,{n}even spiked floors:{n}nothing can damage you!"
   },
   {
    "id": "22:015",
    "jp": "『チャンチャンコ　その1』{n}空中で{n}Aボタンを　おす。{n}チャンチャンコが{n}パラシュートの{n}ように　開いて{n}ゆっくり{n}おりられるぞ!{n}{n}{n}{n}",
-   "en": ""
+   "en": "Chanchanko, Part 1{n}{n}Press the A Button in midair.{n}The Chanchanko opens like a parachute,{n}and you float down slowly!"
   },
   {
    "id": "22:016",
    "jp": "『チャンチャンコ　その2』{n}2だんジャンプした後に{n}Aボタンを　おせば{n}さらに　遠くに{n}ジャンプできる!{n}{n}{n}{n}{n}{n}{n}",
-   "en": ""
+   "en": "Chanchanko, Part 2{n}{n}Press the A Button after a double jump,{n}and you can jump even farther!"
   },
   {
    "id": "22:017",
    "jp": "『チャンチャンコ　その3』{n}パラシュート中{n}毛バリや　リモコンげたで{n}こうげきできるぞ!{n}{n}{n}{n}{n}{n}{n}{n}",
-   "en": ""
+   "en": "Chanchanko, Part 3{n}{n}While using the parachute,{n}you can attack with your Hair Needles{n}and Remote-Control Geta!"
   },
   {
    "id": "22:018",
    "jp": "『チャンチャンコ　その4』{n}パラシュート中{n}十字ボタンの{n}下を　おすと{n}ふみつけが{n}できる。{n}あっというまに{n}おりれるぞ!{n}{n}{n}{n}",
-   "en": ""
+   "en": "Chanchanko, Part 4{n}{n}While using the parachute,{n}press Down on the +Control Pad{n}to stomp.{n}You'll be down in a flash!"
   },
   {
    "id": "22:019",
    "jp": "{n}『注意!!』{n}この先　きけん!{n}{n}{n}{n}{n}{n}{n}{n}{n}",
-   "en": ""
+   "en": "Watch Out!!{n}{n}Danger ahead!"
   },
   {
    "id": "22:020",
    "jp": "『チャンチャンコ　その5』{n}地上で　Aボタンを{n}おすと　チャンチャンコで{n}火の玉などのこうげきを{n}ふせげるぞ!{n}でも　ビームとかは{n}ふせげないから注意!{n}{n}{n}{n}{n}",
-   "en": ""
+   "en": "Chanchanko, Part 5{n}{n}Press the A Button on the ground,{n}and the Chanchanko blocks{n}fireballs and other attacks!{n}But it can't block beams{n}and the like, so watch out!"
   },
   {
    "id": "22:021",
    "jp": "{n}『チャンチャンコ　その6』{n}タイミングよく{n}Aボタンを　おせば{n}火の玉とかを{n}はねかえせるぞ!{n}{n}{n}{n}{n}{n}",
-   "en": ""
+   "en": "Chanchanko, Part 6{n}{n}Press the A Button with good timing{n}to bounce fireballs{n}and other shots right back!"
   },
   {
    "id": "22:022",
    "jp": "『チャンチャンコ　その7』{n}チャンチャンコを{n}使って{n}たて風に乗れば{n}より高く{n}とべるぞ!{n}{n}{n}{n}{n}{n}",
-   "en": ""
+   "en": "Chanchanko, Part 7{n}{n}Use the Chanchanko to ride{n}a rising wind,{n}and you can fly higher!"
   },
   {
    "id": "22:023",
    "jp": "『チャンチャンコ　その8』{n}チャンチャンコを使って{n}横風に乗れば{n}より遠くに　とべるぞ!{n}{n}{n}{n}{n}{n}{n}{n}",
-   "en": ""
+   "en": "Chanchanko, Part 8{n}{n}Use the Chanchanko to ride{n}a side wind,{n}and you can fly farther!"
   },
   {
    "id": "22:024",
    "jp": "　　　　『注意!!』{n}十字ボタンの下を{n}おしながら{n}Bボタンを　おすと{n}おりられる所が{n}あるぞ!{n}{n}{n}{n}{n}{n}{n}",
-   "en": ""
+   "en": "Watch Out!!{n}{n}In some places, you can drop down:{n}hold Down on the +Control Pad{n}and press the B Button!"
   },
   {
    "id": "22:025",
    "jp": "　　　　『注意!!』{n}←かぼちゃ出口あり{n}　　かぼちゃにすいこまれると{n}　　　ここに　もどされるぞ!{n}{n}{n}{n}{n}{n}{n}{n}",
-   "en": ""
+   "en": "Watch Out!!{n}{n}← Pumpkin exit this way!{n}If a pumpkin sucks you in,{n}you'll be brought back here!"
   }
  ]
 }

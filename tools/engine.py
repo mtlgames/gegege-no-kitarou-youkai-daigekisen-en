@@ -10,6 +10,7 @@ from pathlib import Path
 sys.path.append(str(Path(__file__).resolve().parent))
 import font
 import pak
+import script_dis
 from charset import CHARS, CODE, LATIN
 
 BASE = 0x02000000
@@ -114,9 +115,22 @@ def glyphs(entry):
     return out
 
 
+def centred(script):
+    """a script with every text it draws from MSG 20 (credits) and 22 (boards) centred: the Japanese pads some with spaces"""
+    out, entry = bytearray(script), None
+    for off, op, a in script_dis.parse(script):
+        if op == 0x74:
+            entry = a[2]
+        elif op == 0x76 and entry in (20, 22):
+            struct.pack_into("<I", out, off + 4 + 4 * 5, 6)  # flags: 2 = fixed advance (off, see above), 4 = centre
+    return bytes(out)
+
+
 def edits():
-    """build.build() edits: the three 16 px fonts"""
-    return {"font.pak": {i: font.build(16, 16, glyphs(i)) for i in (1, 7, 9)}}
+    """build.build() edits: the three 16 px fonts, and the scripts that draw credits and boards"""
+    scripts = {i: (b, centred(b)) for i, (b, _, _) in enumerate(pak.blobs(pak.load()[0]["SCRIPT_DATA.PAK"]))}
+    return {"font.pak": {i: font.build(16, 16, glyphs(i)) for i in (1, 7, 9)},
+            "SCRIPT_DATA.PAK": {i: new for i, (old, new) in scripts.items() if new != old}}
 
 
 def width(text, entry=1):

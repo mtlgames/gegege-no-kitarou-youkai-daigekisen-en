@@ -4,132 +4,132 @@
   {
    "id": "20:000",
    "jp": "{n}{n}{n}{n}　ゲゲゲの鬼太郎{n}　ようかいだいげきせん{n}{n}　かいはつスタッフ{n}{n}{n}{n}",
-   "en": ""
+   "en": "{n}{n}{n}{n}GeGeGe no Kitaro{n}Yokai Daigekisen{n}{n}Development Staff"
   },
   {
    "id": "20:001",
    "jp": "{n}{n}　キャスト{n}{n}　　鬼太郎{n}　　　　たかやま　みなみ{n}{n}　　目玉おやじ{n}　　　　たのなか　いさむ{n}{n}{n}",
-   "en": ""
+   "en": "{n}{n}Cast{n}{n}Kitaro{n}Minami Takayama{n}{n}Medama Oyaji{n}Isamu Tanonaka"
   },
   {
    "id": "20:002",
    "jp": "{n}{n}{n}{n}　ゲームかいはつ{n}{n}　　かぶしきがいしゃ　ベック{n}{n}{n}{n}{n}",
-   "en": ""
+   "en": "{n}{n}{n}{n}Game Development{n}{n}BEC Co., Ltd."
   },
   {
    "id": "20:003",
    "jp": "{n}{n}{n}{n}　ディレクター{n}{n}　　　　いで　やすひと{n}{n}{n}{n}{n}",
-   "en": ""
+   "en": "{n}{n}{n}{n}Director{n}{n}Yasuhito Ide"
   },
   {
    "id": "20:004",
    "jp": "{n}{n}{n}　プログラム{n}{n}　　　さいとう　のぶひろ{n}　　　さかもと　ひろとも{n}　　　なかむら　なおや{n}{n}{n}{n}",
-   "en": ""
+   "en": "{n}{n}{n}Programming{n}{n}Nobuhiro Saito{n}Hirotomo Sakamoto{n}Naoya Nakamura"
   },
   {
    "id": "20:005",
    "jp": "{n}{n}{n}　プログラムサポート{n}{n}　　　　てらお　まさひろ{n}　　　なかむら　しずお{n}　　　たけうち　かずひと{n}{n}{n}{n}",
-   "en": ""
+   "en": "{n}{n}{n}Programming Support{n}{n}Masahiro Terao{n}Shizuo Nakamura{n}Kazuhito Takeuchi"
   },
   {
    "id": "20:006",
    "jp": "{n}{n}{n}　グラフィック{n}{n}　　　　のぞえ　やすお{n}　　　　　なら　やすゆき{n}　　　まつおか　じゅん{n}　　　　　ばば　たかかず{n}{n}{n}",
-   "en": ""
+   "en": "{n}{n}{n}Graphics{n}{n}Yasuo Nozoe{n}Yasuyuki Nara{n}Jun Matsuoka{n}Takakazu Baba"
   },
   {
    "id": "20:007",
    "jp": "{n}{n}　　　さかもと　けんたろう{n}　　　　つちや　たかし{n}{n}　　ゆうげんがいしゃ　ぎんが{n}{n}　　　みやもと　かずお{n}　　　あらかわ　けんじ{n}{n}{n}",
-   "en": ""
+   "en": "{n}{n}Kentaro Sakamoto{n}Takashi Tsuchiya{n}{n}Ginga Ltd.{n}{n}Kazuo Miyamoto{n}Kenji Arakawa"
   },
   {
    "id": "20:008",
    "jp": "{n}{n}　　ゆうげんがいしゃ{n}　　デジキーノ{n}{n}　　　いしぐろ　せいいちろう{n}　　　いしかわ　たくみ{n}　　　　はつや　さとし{n}　　　　まつだ　じゅん{n}{n}{n}",
-   "en": ""
+   "en": "{n}{n}Digikino Ltd.{n}{n}{n}Seiichiro Ishiguro{n}Takumi Ishikawa{n}Satoshi Hatsuya{n}Jun Matsuda"
   },
   {
    "id": "20:009",
    "jp": "{n}　きかく{n}{n}　　　　たかせ　ようじ{n}　　　　　いで　やすひと{n}　　　　　ほり　ひろあき{n}　　　　わたべ　まこと{n}{n}　　　　かんべ　あきよし{n}　　　　えさか　たかお{n}{n}",
-   "en": ""
+   "en": "{n}Planning{n}{n}Yoji Takase{n}Yasuhito Ide{n}Hiroaki Hori{n}Makoto Watabe{n}{n}Akiyoshi Kanbe{n}Takao Esaka"
   },
   {
    "id": "20:010",
    "jp": "{n}{n}{n}{n}　スクリプト{n}{n}　　　　わたべ　まこと{n}　　　　かない　たかひと{n}{n}{n}{n}",
-   "en": ""
+   "en": "{n}{n}{n}{n}Scripting{n}{n}Makoto Watabe{n}Takahito Kanai"
   },
   {
    "id": "20:011",
    "jp": "{n}{n}{n}{n}　サウンドせいさく{n}{n}　　　　やまだ　こうじ{n}{n}{n}{n}{n}",
-   "en": ""
+   "en": "{n}{n}{n}{n}Sound Production{n}{n}Koji Yamada"
   },
   {
    "id": "20:012",
    "jp": "{n}　　かぶしきがいしゃ{n}　　ティー・フォース{n}{n}　　　　おくだ　たくや{n}　　　なかかぜ　だいすけ{n}　　　　あかま　ともみ{n}　　　　いはら　まさとも{n}　　　　　どい　しょうへい{n}　　　なかやま　まゆみ{n}　　　　はらだ　げんき{n}",
-   "en": ""
+   "en": "{n}{n}T-Force Co., Ltd.{n}{n}Takuya Okuda{n}Daisuke Nakakaze{n}Tomomi Akama{n}Masatomo Ihara{n}Shohei Doi{n}Mayumi Nakayama{n}Genki Harada"
   },
   {
    "id": "20:013",
    "jp": "{n}　　ベックひんしつかんりしつ{n}{n}　　　なかがわ　しんいち{n}　　　　いしい　ひろき{n}　　　　いしい　しょう{n}　　　みやもり　たかゆき{n}　　　あんどう　まさのり{n}　　　　はまい　しょう{n}　　　　いぐち　ようすけ{n}　　　　くにた　かずゆき{n}",
-   "en": ""
+   "en": "{n}BEC Quality Control Office{n}{n}Shinichi Nakagawa{n}Hiroki Ishii{n}Sho Ishii{n}Takayuki Miyamori{n}Masanori Ando{n}Sho Hamai{n}Yosuke Iguchi{n}Kazuyuki Kunita"
   },
   {
    "id": "20:014",
    "jp": "{n}{n}{n}{n}　せいさくプロデューサー{n}{n}　　　　　ゆさ　てつや{n}{n}{n}　{n}{n}",
-   "en": ""
+   "en": "{n}{n}{n}{n}Production Producer{n}{n}Tetsuya Yusa"
   },
   {
    "id": "20:015",
    "jp": "{n}　スペシャルサンクス{n}{n}　　とうえいアニメーション{n}　　かぶしきがいしゃ{n}{n}　　　　たかみ　ぎょう{n}　　たかやなぎ　かおり{n}　　　もとやま　ゆういちろう{n}　　　あらしま　まみ{n}　　　やまもと　みちよ{n}",
-   "en": ""
+   "en": "{n}Special Thanks{n}{n}Toei Animation Co., Ltd.{n}{n}{n}Gyo Takami{n}Kaori Takayanagi{n}Yuichiro Motoyama{n}Mami Arashima{n}Michiyo Yamamoto"
   },
   {
    "id": "20:016",
    "jp": "{n}{n}{n}　　かぶしきがいしゃ{n}　　バンダイ{n}{n}　　　　あつみ　まき{n}　　　　　いば　しゅうさく{n}{n}{n}{n}",
-   "en": ""
+   "en": "{n}{n}{n}Bandai Co., Ltd.{n}{n}{n}Maki Atsumi{n}Shusaku Iba"
   },
   {
    "id": "20:017",
    "jp": "{n}{n}　　かぶしきがいしゃ{n}　　バンダイナムコゲームス{n}{n}　　　よしざわ　ひでお{n}　　　おおもり　やすし{n}　　　　おかの　たかひろ{n}　　　　ひがし　まさのり{n}　　　　すずき　ふみひろ{n}{n}",
-   "en": ""
+   "en": "{n}{n}Bandai Namco Games Inc.{n}{n}{n}Hideo Yoshizawa{n}Yasushi Omori{n}Takahiro Okano{n}Masanori Higashi{n}Fumihiro Suzuki"
   },
   {
    "id": "20:018",
    "jp": "{n}{n}　　　　いしだ　みお{n}　　　　いけだ　ひろし{n}　　　　なみま　たかし{n}　　なんじょう　ともあき{n}　　　　　もり　ひろま{n}　　　なかじま　こうじ{n}　　　　いしだ　チューヤ{n}{n}{n}",
-   "en": ""
+   "en": "{n}{n}Mio Ishida{n}Hiroshi Ikeda{n}Takashi Namima{n}Tomoaki Nanjo{n}Hiroma Mori{n}Koji Nakajima{n}Chuya Ishida"
   },
   {
    "id": "20:019",
    "jp": "{n}{n}　　かぶしきがいしゃ{n}　　よみうりこうこくしゃ{n}{n}　　かぶしきがいしゃ{n}　　センティアン{n}{n}　　かぶしきがいしゃ{n}　　レイアップ{n}{n}",
-   "en": ""
+   "en": "{n}{n}Yomiko Advertising Inc.{n}{n}{n}Sentian Inc.{n}{n}{n}Lay-Up Co., Ltd."
   },
   {
    "id": "20:020",
    "jp": "{n}{n}{n}　プロモーション{n}{n}　　　わたなべ　ひろたか{n}　　　　いけだ　さとし{n}　　　　きむら　まさゆき{n}{n}{n}{n}",
-   "en": ""
+   "en": "{n}{n}{n}Promotion{n}{n}Hirotaka Watanabe{n}Satoshi Ikeda{n}Masayuki Kimura"
   },
   {
    "id": "20:021",
    "jp": "{n}{n}{n}{n}　セールス{n}{n}　　　にしざわ　ふゆき{n}　　　やまざき　ひでゆき{n}{n}{n}{n}",
-   "en": ""
+   "en": "{n}{n}{n}{n}Sales{n}{n}Fuyuki Nishizawa{n}Hideyuki Yamazaki"
   },
   {
    "id": "20:022",
    "jp": "{n}{n}{n}{n}　プロデューサー{n}{n}　　　　　みと　りょう{n}　　　たかはし　りょうじ{n}{n}{n}{n}",
-   "en": ""
+   "en": "{n}{n}{n}{n}Producers{n}{n}Ryo Mito{n}Ryoji Takahashi"
   },
   {
    "id": "20:023",
    "jp": "{n}{n}{n}{n}　チーフプロデューサー{n}{n}　　　いまにし　ともあき{n}{n}{n}{n}{n}",
-   "en": ""
+   "en": "{n}{n}{n}{n}Chief Producer{n}{n}Tomoaki Imanishi"
   },
   {
    "id": "20:024",
    "jp": "{n}{n}{n}{n}　エグゼクティブプロデューサー{n}{n}　　　　うのざわ　しん{n}{n}{n}{n}{n}",
-   "en": ""
+   "en": "{n}{n}{n}{n}Executive Producer{n}{n}Shin Unozawa"
   },
   {
    "id": "20:025",
    "jp": "{n}{n}{n}{n}　produced　by　{n}{n}　　かぶしきがいしゃ{n}　　バンダイナムコゲームス{n}{n}{n}{n}",
-   "en": ""
+   "en": "{n}{n}{n}{n}produced by{n}{n}Bandai Namco Games Inc."
   }
  ]
 }

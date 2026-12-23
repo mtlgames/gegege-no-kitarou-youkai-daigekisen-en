@@ -4,474 +4,533 @@
   {
    "id": "10:000",
    "jp": "やあ　一反もめん{n}調子は　どうだい?",
-   "en": "",
+   "en": "Hi, Ittan Momen. How are you feeling?",
    "cue": [
     "139:D70 4F/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "10:001",
    "jp": "おお　鬼太郎どん!{n}{n}おかげさんで{n}まーまーよかとよ{n}ところで　鬼太郎どんは{n}今日は　どぎゃんしたとね?",
-   "en": "",
+   "en": "Well, howdy, Kitaro-don!{p}I'm doin' fair to middlin', thank ya kindly.{p}So what brings ya out today, Kitaro-don?",
    "cue": [
     "139:D7C 4F/2"
-   ]
+   ],
+   "speaker": "Ittan Momen"
   },
   {
    "id": "10:002",
    "jp": "ちょっと　父さんのすきな{n}魚の目玉を　買いに…{n}これから　人間界に{n}行くところだよ",
-   "en": "",
+   "en": "I'm just off to the human world for a bit...{p}...to buy some of those fish eyes Father likes.",
    "cue": [
     "139:D88 4F/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "10:003",
    "jp": "鬼太郎どんは　いつも{n}親こうこうですたい!{n}気をつけて　行ってきんしゃい",
-   "en": "",
+   "en": "You always are so good to your pa, Kitaro-don!{p}You take care out there, now.",
    "cue": [
     "139:D94 4F/2"
-   ]
+   ],
+   "speaker": "Ittan Momen"
   },
   {
    "id": "10:004",
    "jp": "おお　鬼太郎{n}{n}今日は　めずらしく{n}出かけるんじゃな?",
-   "en": "",
+   "en": "Oh, Kitaro!{p}Heading out for once, I see?",
    "cue": [
     "139:E38 4D/2"
-   ]
+   ],
+   "speaker": "Sunakake Babaa"
   },
   {
    "id": "10:005",
    "jp": "ちょっと　買い物にね{n}他にすることもないしね~",
-   "en": "",
+   "en": "I've got a little shopping to do. There's nothing else to do, anyway.",
    "cue": [
     "139:E44 4D/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "10:006",
    "jp": "鬼太郎は　{n}いつも　ヒマそうじゃの~",
-   "en": "",
+   "en": "You've always got time on your hands, haven't you, Kitaro?",
    "cue": [
     "139:E50 4D/2"
-   ]
+   ],
+   "speaker": "Sunakake Babaa"
   },
   {
    "id": "10:007",
    "jp": "ん?　そうかな~?{n}ぼくって　そんなヒマそう?{n}ひるねをしたり…{n}{n}父さんに　おふろを{n}入れたり…{n}けっこう　いそがしいん{n}だけどな~",
-   "en": "",
+   "en": "Hm? You think so? Do I really look that idle?{p}What with taking naps...{p}...and running baths for Father...{p}...I'm actually pretty busy, you know.",
    "cue": [
     "139:E5C 4D/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "10:008",
    "jp": "やれやれ……{n}少しはネコ娘を　見習って…{n}バイトでもしたら{n}どうなんじゃ?",
-   "en": "",
+   "en": "Good grief...{p}Take a page out of Neko Musume's book...{p}...and get yourself a job, why don't you?",
    "cue": [
     "139:E68 4D/2"
-   ]
+   ],
+   "speaker": "Sunakake Babaa"
   },
   {
    "id": "10:009",
    "jp": "うーーん……{n}{n}ま~そういうことって…{n}{n}あいしょうとか　あるから{n}………　………　………{n}そのうち~{n}やってみるよ~~…",
-   "en": "",
+   "en": "Hmmm...{p}Well, that kind of thing doesn't suit everybody, you know...{p}... ... ...{p}Maybe I'll give it a try... one of these days...",
    "cue": [
     "139:E74 4D/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "10:010",
    "jp": "はぁ~……{n}こりゃ　当分ムリじゃわい……",
-   "en": "",
+   "en": "Haaah...{p}Good grief... That's not happening any time soon...",
    "cue": [
     "139:E80 4D/2"
-   ]
+   ],
+   "speaker": "Sunakake Babaa"
   },
   {
    "id": "10:011",
    "jp": "き　鬼太郎~!!!!!{n}{n}たいへんだーーーーッ!!!",
-   "en": "",
+   "en": "K-Kitarooo!!!!!{p}We got BIG trouble!!!",
    "cue": [
     "139:F10 4B/2"
-   ]
+   ],
+   "speaker": "Nezumi Otoko"
   },
   {
    "id": "10:012",
    "jp": "どうしたんだい?{n}ねずみ男?{n}また　使えそうで使えない{n}ガラクタでも　見つけたかい?",
-   "en": "",
+   "en": "What's wrong, Nezumi Otoko?{p}Did you find some more junk that looks useful but isn't?",
    "cue": [
     "139:FC0 43/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "10:013",
    "jp": "そんな　くだらない{n}ことじゃねぇ~~よ!{n}いつ　このオレ様が{n}そんなくだらね~ことで…{n}あわてたんだよ!?{n}鬼太郎!!!!{n}とにかく　今回のは目玉が{n}とびでるくれぇ~~~ッ{n}スンゲぇえええ~~ッ{n}じけんなんだぜぇーー!!!",
-   "en": "",
+   "en": "It ain't nothin' dumb like that!{p}Since when does a guy like me get worked up over dumb stuff, huh!?{p}Kitaro!!!!{p}Listen, this one's so HUGE, it'll make your eyeballs pop out!!!",
    "cue": [
     "139:FCC 43/2"
-   ]
+   ],
+   "speaker": "Nezumi Otoko"
   },
   {
    "id": "10:014",
    "jp": "ええーい　ねずみ男!{n}{n}もったいつけんで　はよー　{n}その大じけんのことを　話せ!",
-   "en": "",
+   "en": "Enough already, Nezumi Otoko!{p}Quit stringing us along and spit it out! What's this big news!?",
    "cue": [
     "139:FF0 4D/0"
-   ]
+   ],
+   "speaker": "Sunakake Babaa"
   },
   {
    "id": "10:015",
    "jp": "砂かけばばあ　聞いて{n}こしぬかすなよ~!!{n}倉庫街(そうこがい)で{n}人間がバッタバタと…{n}たおれているのよ!!{n}{n}もう　そこら中で人間が{n}たおれちまって…{n}病院なんか　もう　たおれた{n}人間で　いっぱいよ~!!",
-   "en": "",
+   "en": "Listen up, Sunakake Babaa, and don't keel over!!{p}In the Warehouse District, people are droppin' like flies!!{p}I'm tellin' ya, there's folks passed out all over the place...{p}The hospitals are already packed to the rafters with 'em!!",
    "cue": [
     "139:FFC 4D/2"
-   ]
+   ],
+   "speaker": "Nezumi Otoko"
   },
   {
    "id": "10:016",
    "jp": "な…なんじゃと!?",
-   "en": "",
+   "en": "Wh... What!?",
    "cue": [
     "139:1008 4D/0"
-   ]
+   ],
+   "speaker": "Sunakake Babaa"
   },
   {
    "id": "10:017",
    "jp": "人間たちは　でんせん病だとか{n}言ってるけどよ~{n}あれは　そんなもんじゃねー{n}ぜぇってぇ~ちがう!!{n}み~んな　タマシイを{n}ぬかれてるのよっ!!!{n}倉庫街(そうこがい)はよ~{n}オレ様のじまんのひげが…{n}ビンビンするくらいスンゲぇ~{n}妖気(ようき)でよ~…{n}きっと　ものスンゲぇ~妖怪が{n}かくれてるにちげぇ~ね-よ!",
-   "en": "",
+   "en": "The humans are sayin' it's some kinda plague, but...{p}...it ain't nothin' like that! No way, no how!!{p}Every last one of 'em's had their soul sucked out!!!{p}In that Warehouse District, these fine whiskers of mine...{p}...were buzzin' like crazy, the yokai aura's so darn strong...{p}I betcha there's some monster of a yokai hidin' there!",
    "cue": [
     "139:1014 4D/2"
-   ]
+   ],
+   "speaker": "Nezumi Otoko"
   },
   {
    "id": "10:018",
    "jp": "うぬ~……{n}{n}ねずみ男{n}ウソじゃないじゃろうな?",
-   "en": "",
+   "en": "Hrmm...{p}Nezumi Otoko, this had better not be one of your lies!",
    "cue": [
     "139:1020 4D/0"
-   ]
+   ],
+   "speaker": "Sunakake Babaa"
   },
   {
    "id": "10:019",
    "jp": "そうですばい!{n}{n}ねずみ男の言うことは{n}しんようできんばい!",
-   "en": "",
+   "en": "That's right!{p}Ain't no trustin' a word Nezumi Otoko says!",
    "cue": [
     "139:1044 4F/0"
-   ]
+   ],
+   "speaker": "Ittan Momen"
   },
   {
    "id": "10:020",
    "jp": "なんだと~!!!{n}{n}このオレ様が　ウソを{n}言ってるだと~!!!{n}ビビビのねずみ男様に{n}向かって…{n}しんようできないだと!!",
-   "en": "",
+   "en": "What was that!?!?{p}You sayin' that I'M a liar!?!?{p}You're talkin' to the great Nezumi Otoko, the Bibibi Man himself...{p}...and you're sayin' I can't be trusted!!",
    "cue": [
     "139:1050 4F/2"
-   ]
+   ],
+   "speaker": "Nezumi Otoko"
   },
   {
    "id": "10:021",
    "jp": "ちょっと　三人とも{n}落ち着けって!{n}今回ばかりは{n}ねずみ男が…{n}ウソを　言ってるとは{n}思えないよ",
-   "en": "",
+   "en": "Hey, calm down, you three!{p}For once, I don't think Nezumi Otoko's lying.",
    "cue": [
     "139:1074 43/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "10:022",
    "jp": "さすがは　鬼太郎!{n}{n}オレ様の{n}マイ・ベスト・フレンド!!",
-   "en": "",
+   "en": "That's my Kitaro!{p}My! Best! Friend!!",
    "cue": [
     "139:1080 43/2"
-   ]
+   ],
+   "speaker": "Nezumi Otoko"
   },
   {
    "id": "10:023",
    "jp": "じゃあ　ねずみ男{n}父さんの所で…{n}もうちょっと　くわしく{n}話してくれないか?",
-   "en": "",
+   "en": "Then, Nezumi Otoko, let's go to Father's...{p}...and you can tell us a little more about it.",
    "cue": [
     "139:108C 43/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "10:024",
    "jp": "まかしてくれって!{n}{n}親友のためなら{n}何度でも　話すぜ!!",
-   "en": "",
+   "en": "You got it!{p}For my best pal, I'll tell it as many times as ya like!!",
    "cue": [
     "139:1098 43/2"
-   ]
+   ],
+   "speaker": "Nezumi Otoko"
   },
   {
    "id": "10:025",
    "jp": "……ってわけでよ~{n}倉庫街(そうこがい)で…{n}人がバタバタと{n}たおれてるってわけよ~",
-   "en": "",
+   "en": "...And that's the story. In the Warehouse District...{p}...folks are just keelin' over, one after another.",
    "cue": [
     "137:1384 4B/2"
-   ]
+   ],
+   "speaker": "Nezumi Otoko"
   },
   {
    "id": "10:026",
    "jp": "父さん　いったい{n}どういうことなんでしょう?",
-   "en": "",
+   "en": "Father, what in the world is going on?",
    "cue": [
     "137:13A8 141/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "10:027",
    "jp": "そりゃあ　鬼太郎{n}妖怪のせいに　決まってるだろ!{n}それもよ~あんなやべぇ~{n}妖気(ようき)を…{n}持ってるってことはよぉ~{n}ものすげぇ~強い…{n}大妖怪様に{n}ちげぇーーね~~よ!!{n}そうでなけりゃ{n}一度に　あんなすげぇ数の…{n}人間が　タマシイを{n}ぬかれるわけねぇーぜっ!",
-   "en": "",
+   "en": "Well, duh, Kitaro! It's gotta be some yokai's doin'!{p}And lemme tell ya, with a yokai aura that nasty...{p}...it's gotta be some crazy strong...{p}...super-duper mega-yokai!!{p}How else could that many people...{p}...get their souls sucked out all at once!?",
    "cue": [
     "137:13CC 4B/0"
-   ]
+   ],
+   "speaker": "Nezumi Otoko"
   },
   {
    "id": "10:028",
    "jp": "ふ~~む………",
-   "en": "",
+   "en": "Hmmm...",
    "cue": [
     "137:13F0 44/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "10:029",
    "jp": "それほど　すごい妖気{n}(ようき)を持つ妖怪とは…{n}いったい　どんなヤツ{n}なんじゃろうか?",
-   "en": "",
+   "en": "A yokai with such a mighty aura...{p}What kind of creature could it be?",
    "cue": [
     "137:1414 4D/2"
-   ]
+   ],
+   "speaker": "Sunakake Babaa"
   },
   {
    "id": "10:030",
    "jp": "きっと　すごいでかい{n}妖怪に　ちがいなかとばい!!",
-   "en": "",
+   "en": "I reckon it's gotta be one great big ol' yokai!!",
    "cue": [
     "137:1438 4F/2"
-   ]
+   ],
+   "speaker": "Ittan Momen"
   },
   {
    "id": "10:031",
    "jp": "一反もめん…妖気(ようき)が{n}大きいからと言って…{n}体も　大きいとは{n}かぎらないよ……",
-   "en": "",
+   "en": "Ittan Momen... Just because the aura's big...{p}...doesn't mean the body is, too...",
    "cue": [
     "137:145C 43/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "10:032",
    "jp": "ふ~~む~{n}そうじゃのう~~…{n}う~む~~…{n}………　………{n}今のところ　何とも{n}言えんのう~{n}とにかく　じょうほうを{n}もっと集めるんじゃ!!",
-   "en": "",
+   "en": "Hmm... Let me see...{p}Hmmm...{p}... ...{p}There's no saying for certain just yet.{p}In any case, we must gather more information!!",
    "cue": [
     "137:1468 43/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "10:033",
    "jp": "そうですね　父さん{n}{n}でも……{n}ねずみ男が感じた…{n}妖気(ようき)は{n}いったい　何なんでしょうか?",
-   "en": "",
+   "en": "You're right, Father.{p}But...{p}...what could the aura that Nezumi Otoko felt really be?",
    "cue": [
     "137:1474 43/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "10:034",
    "jp": "今は　まだ{n}わからんのう~{n}倉庫街(そうこがい)へ行って{n}調べてみるんじゃ!",
-   "en": "",
+   "en": "There's no telling yet, my boy...{p}Go to the Warehouse District and look into it!",
    "cue": [
     "137:1480 43/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "10:035",
    "jp": "はい　わかりました{n}父さん",
-   "en": "",
+   "en": "Yes, I understand, Father.",
    "cue": [
     "137:148C 43/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "10:036",
    "jp": "わしらも　他の場所を{n}手分けして　さがすぞ!{n}あ　そういえば　ネコ娘が{n}倉庫街(そうこがい)で…{n}バイトしているはずじゃ!",
-   "en": "",
+   "en": "We'll split up and search the other places!{p}Oh, that reminds me... Neko Musume should be working at the Warehouse District!",
    "cue": [
     "137:14B0 4D/2"
-   ]
+   ],
+   "speaker": "Sunakake Babaa"
   },
   {
    "id": "10:037",
    "jp": "またバイトをしてるのか?{n}ネコ娘も　がんばるのう~{n}鬼太郎　何かしってるかもしれん{n}よってみるといい",
-   "en": "",
+   "en": "Working again, is she? She never lets up, that Neko Musume.{p}She might know something, Kitaro. Go and see her.",
    "cue": [
     "137:14BC 4D/0"
-   ]
+   ],
+   "speaker": "Sunakake Babaa"
   },
   {
    "id": "10:038",
    "jp": "わかりました{n}父さん{n}じゃあ　行ってきます!",
-   "en": "",
+   "en": "All right. I'm off, then, Father!",
    "cue": [
     "137:14E0 43/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "10:039",
    "jp": "鬼太郎!{n}よかった…来てくれたのね",
-   "en": "",
+   "en": "Kitaro! Thank goodness... You came.",
    "cue": [
     "67:72C 49/2"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "10:040",
    "jp": "ネコ娘　{n}だいじょうぶだったかい?",
-   "en": "",
+   "en": "Neko Musume, are you all right?",
    "cue": [
     "67:738 49/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "10:041",
    "jp": "わたしなら　平気よ…{n}{n}でも　みんなバタバタと{n}たおれちゃって……",
-   "en": "",
+   "en": "I'm fine...{p}But everybody just collapsed, one after another...",
    "cue": [
     "67:744 49/2"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "10:042",
    "jp": "そうみたいだね…{n}{n}でも　ネコ娘だけでも{n}ぶじでよかった…",
-   "en": "",
+   "en": "So it seems...{p}But I'm glad that at least you're safe, Neko Musume...",
    "cue": [
     "67:750 49/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "10:043",
    "jp": "この　いような　フンイキは…{n}やっぱり　妖怪のしわざなの?",
-   "en": "",
+   "en": "This eerie feeling... It's a yokai's doing, isn't it?",
    "cue": [
     "67:75C 49/2"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "10:044",
    "jp": "いや　それがまだ{n}わかってないんだ……{n}ネコ娘　まちの人たちが{n}たおれてから…{n}何か　気づいたことはあるかい?",
-   "en": "",
+   "en": "Well, we don't know that yet...{p}Neko Musume, have you noticed anything since the people in town collapsed?",
    "cue": [
     "67:768 49/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "10:045",
    "jp": "気づいたこと?{n}………………そういえば　{n}上の方から　ヘンな音が{n}するようになったの",
-   "en": "",
+   "en": "Noticed anything?{p}.........Now that you mention it...{p}I've started hearing a strange noise from up above.",
    "cue": [
     "67:774 49/2"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "10:046",
    "jp": "ヘンな音?{n}ここの上からなんだね?{n}…わかった{n}調べてみるよ",
-   "en": "",
+   "en": "A strange noise? From right above here, you mean?{p}...Okay. I'll look into it.",
    "cue": [
     "67:780 49/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "10:047",
    "jp": "あ　鬼太郎!{n}行く前に　ちょっと待って!{n}鬼太郎が　元気になるように{n}おうえんしてあげるね!",
-   "en": "",
+   "en": "Oh, Kitaro! Wait a second before you go!{p}I'll give you a cheer to pep you up, Kitaro!",
    "cue": [
     "67:78C 49/2"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "10:048",
    "jp": "そういえば　ネコ娘の{n}おうえんも　ひさしぶりだね",
-   "en": "",
+   "en": "Come to think of it, it's been a while since you last cheered me on, Neko Musume.",
    "cue": [
     "67:798 49/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "10:049",
    "jp": "ふふふ{n}{n}鬼太郎には　また{n}がんばってもらわないとね",
-   "en": "",
+   "en": "Hee hee hee!{p}You've got to do your best for us again, Kitaro.",
    "cue": [
     "67:7A4 49/2"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "10:050",
    "jp": "そうだね{n}早く　みんなを助けないとね",
-   "en": "",
+   "en": "That's right. I have to hurry and save everyone.",
    "cue": [
     "67:7B0 49/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "10:051",
    "jp": "おねがいね　鬼太郎{n}でも　気をつけて……{n}今回は　なんだか{n}いつもと　ちがう気がするから…",
-   "en": "",
+   "en": "I'm counting on you, Kitaro. But be careful...{p}Somehow, this time feels different from usual...",
    "cue": [
     "67:7BC 49/2"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "10:052",
    "jp": "あれ　鬼太郎?{n}どうしたの?",
-   "en": "",
+   "en": "Huh, Kitaro? What's wrong?",
    "cue": [
     "67:944 49/2"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "10:053",
    "jp": "ねんのため　もう一度{n}かくにんしようと思ってね",
-   "en": "",
+   "en": "I thought I'd make sure one more time, just in case.",
    "cue": [
     "67:950 49/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "10:054",
    "jp": "もしかして　ちゃんと{n}聞いてなかったの!?",
-   "en": "",
+   "en": "Don't tell me you weren't listening!?",
    "cue": [
     "67:95C 49/2"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "10:055",
    "jp": "いやいや　ちがうよ{n}{n}今度のじけんは{n}いつもとちがうみたいだから…{n}用心してかからないと{n}いけないなって思ったんだ",
-   "en": "",
+   "en": "No, no, it's not that.{p}This case seems different from the usual ones...{p}...so I was thinking that I'd better stay on my guard.",
    "cue": [
     "67:968 49/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "10:056",
    "jp": "な~んだ　そっか{n}てっきり　鬼太郎が…{n}平和ボケしちゃったのかと{n}ちょっと心配しちゃった",
-   "en": "",
+   "en": "Oh, is that all? I was so sure that you'd...{p}...gone soft from all the peace, Kitaro. You had me worried!",
    "cue": [
     "67:974 49/2"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "10:057",
    "jp": "ハハハ{n}やだなぁ　ネコ娘{n}……それで　おかしな音が{n}するのは　この上からなんだね?",
-   "en": "",
+   "en": "Ha ha ha! Oh, come on, Neko Musume.{p}...So the strange sound is coming from right above here, isn't it?",
    "cue": [
     "67:980 49/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "10:058",
    "jp": "そうなの!　何か…{n}キーキーって音が聞こえるの{n}もう　気味が悪いの…{n}………　………{n}鬼太郎　ちょっと調べて{n}きてよ~~おねがいっ!{n}元気になるよう{n}おうえんしてあげるから…{n}おねが~~いっ!!",
-   "en": "",
+   "en": "That's right! I can hear this kind of...{p}...screech, screech! It's really giving me the creeps...{p}... ...{p}Kitaro, go and look into it for me! Pleeease!{p}I'll give you a cheer to pep you up...{p}...so pretty pleeease!!",
    "cue": [
     "67:98C 49/2"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "10:059",
@@ -496,226 +555,254 @@
   {
    "id": "10:063",
    "jp": "待っていましたよ{n}鬼太郎君",
-   "en": "",
+   "en": "I have been expecting you, Kitaro-kun.",
    "cue": [
     "123:15C 34/1"
-   ]
+   ],
+   "speaker": "Vampire Elite"
   },
   {
    "id": "10:064",
    "jp": "!!!{n}お前は　何者だ!?",
-   "en": "",
+   "en": "!!!{n}Who are you!?",
    "cue": [
     "123:180 141/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "10:065",
    "jp": "わたしの名は{n}『きゅう血鬼エリート』!{n}日本の　セレブの血を{n}もとめてやってきた…{n}きゅう血鬼のエリートにして{n}西洋妖怪　四天王の一人!",
-   "en": "",
+   "en": "My name is Vampire Elite!{p}I have come in search of the blood of Japan's celebrities...{p}I am the elite among vampires, and one of the Four Kings of the Western yokai!",
    "cue": [
     "123:1A4 34/1"
-   ]
+   ],
+   "speaker": "Vampire Elite"
   },
   {
    "id": "10:066",
    "jp": "西洋妖怪!?{n}『きゅう血鬼エリート』!?{n}お前たち　西洋妖怪が{n}ここで　何をしてるんだ!?",
-   "en": "",
+   "en": "Western yokai!? Vampire Elite!?{p}What are you Western yokai doing here!?",
    "cue": [
     "123:1C8 141/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "10:067",
    "jp": "そんなことは{n}決まってるじゃないですか?{n}われわれは　この国を手に{n}入れるために　来たんですよ",
-   "en": "",
+   "en": "But isn't that obvious?{p}We have come to make this land our own.",
    "cue": [
     "123:1EC 34/1"
-   ]
+   ],
+   "speaker": "Vampire Elite"
   },
   {
    "id": "10:068",
    "jp": "なんだって!?{n}{n}…じゃあ　ぬらりひょんが{n}言っていた…{n}日本をねらってるヤツらって{n}西洋妖怪のことだったのか!?",
-   "en": "",
+   "en": "What did you say!?{p}...Then that's who Nurarihyon was talking about...{p}So the ones who are after Japan are the Western yokai!?",
    "cue": [
     "123:210 141/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "10:069",
    "jp": "日本妖怪の実力者{n}君と　『ぬらりひょん』が…{n}手を組むことを　われわれは{n}心配していましたが…{n}君　一人では{n}おそれるに足りず!",
-   "en": "",
+   "en": "You and Nurarihyon, Japan's most powerful yokai...{p}We were worried that you two might join hands...{p}But you alone, my dear, are nothing to fear!",
    "cue": [
     "123:234 34/1"
-   ]
+   ],
+   "speaker": "Vampire Elite"
   },
   {
    "id": "10:070",
    "jp": "………　………　………",
-   "en": "",
+   "en": "... ... ...",
    "cue": [
     "123:258 141/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "10:071",
    "jp": "ここで　君をたおせば{n}西洋妖怪　四天王の中で…{n}わたしが　1番だと{n}しょうめいできます!{n}さあ　鬼太郎君　おとなしく{n}わたしに　たおされてください",
-   "en": "",
+   "en": "If I defeat you here...{p}...I will have proved that I am the best of the Four Kings of the Western yokai!{p}Come now, Kitaro-kun, be a good boy and let me defeat you.",
    "cue": [
     "123:27C 34/1"
-   ]
+   ],
+   "speaker": "Vampire Elite"
   },
   {
    "id": "10:072",
    "jp": "お前になんかに{n}まけるものか!!!",
-   "en": "",
+   "en": "I'd never lose to the likes of you!!!",
    "cue": [
     "123:2A0 141/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "10:073",
    "jp": "西洋妖怪が　日本を{n}しはいしようとしているって…{n}『きゅう血鬼エリート』は{n}言ってたな……{n}早く　みんなに{n}しらせないと……",
-   "en": "",
+   "en": "The Western yokai are trying to take over Japan...{p}That's what Vampire Elite said...{p}I have to let everyone know, quickly...",
    "cue": [
     "123:38C 141/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "10:074",
    "jp": "ん!?{n}何だろう?{n}この妖気(ようき)は…?{n}いったい　何がいるんだ?",
-   "en": "",
+   "en": "Hm!? What's that?{p}This yokai aura...? What could be here?",
    "cue": [
     "118:110 141/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "10:075",
    "jp": "今の妖怪は　たしか…{n}『ぬまごぜん』!{n}だんなさんを　さがすために{n}妖怪になったんだっけ……",
-   "en": "",
+   "en": "That yokai just now... If I remember right, that was Numagozen!{p}She became a yokai to search for her husband, I think...",
    "cue": [
     "118:214 43/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "10:076",
    "jp": "…西洋妖怪のたくらみの{n}ようです{n}でも　この妖気(ようき)の{n}正体は　わかりませんでした…",
-   "en": "",
+   "en": "...It seems to be a plot by the Western yokai.{p}But I couldn't find out what this yokai aura really is...",
    "cue": [
     "137:167C 44/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "10:077",
    "jp": "なんと　西洋妖怪じゃと!?{n}う~~むぅ~…{n}ヤツらが　おおぜい{n}この国に来たということは…{n}はいごに　かなりの大物が{n}いるということになるぞ!",
-   "en": "",
+   "en": "Good heavens, the Western yokai!?{p}Hmmm...{p}If so many of them have come to this land...{p}...then there must be some real big shot behind them!",
    "cue": [
     "137:1688 44/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "10:078",
    "jp": "いったい{n}どんなヤツなんでしょう…?",
-   "en": "",
+   "en": "What kind of yokai could it be...?",
    "cue": [
     "137:1694 44/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "10:079",
    "jp": "う~~むぅ~…{n}西洋妖怪たちを　1つに…{n}まとめられる　大物と言えば{n}西洋妖怪の　顔役である…{n}『バックベアード』をおいて{n}他にないじゃろう",
-   "en": "",
+   "en": "Hmmm...{p}A big shot who could bring the Western yokai together...{p}It can only be Backbeard, their boss.",
    "cue": [
     "137:16A0 44/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "10:080",
    "jp": "『バックベアード』……",
-   "en": "",
+   "en": "Backbeard...",
    "cue": [
     "137:16AC 44/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "10:081",
    "jp": "鬼太郎ど~~ん!{n}たいへんですば~い!!",
-   "en": "",
+   "en": "Kitaro-dooon! We got us some big trouble!!",
    "cue": [
     "137:1704 4F/2"
-   ]
+   ],
+   "speaker": "Ittan Momen"
   },
   {
    "id": "10:082",
    "jp": "一反もめん{n}どうしたんだ?",
-   "en": "",
+   "en": "What's wrong, Ittan Momen?",
    "cue": [
     "137:17B8 4F/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "10:083",
    "jp": "今度は　九喪島(くもじま)で{n}人がバタバタたおれてるばい!{n}ネコ娘から　急ぎの{n}しらせがあったばい!",
-   "en": "",
+   "en": "Now folks are droppin' like flies over on Kumo Island!{p}Neko Musume sent word, and it's urgent!",
    "cue": [
     "137:17C4 4F/2"
-   ]
+   ],
+   "speaker": "Ittan Momen"
   },
   {
    "id": "10:084",
    "jp": "なんだって!?{n}父さん　今すぐ…{n}九喪島(くもじま)へ{n}行ってきます!!",
-   "en": "",
+   "en": "What!?{p}Father, I'm off to Kumo Island right away!!",
    "cue": [
     "137:17E8 141/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "10:085",
    "jp": "……ん?　この向こうに{n}何かありそうだな……{n}そうだ!{n}ぬりかべに　たのんでみよう!!{n}ぬりかべ~!{n}力を　かしてくれ~!!",
-   "en": "",
+   "en": "...Hm? Looks like there's something on the other side...{p}I know! This is just the job for Nurikabe!!{p}Nurikabeee! Lend me a hand!!",
    "cue": [
     "62:D00 43/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "10:086",
    "jp": "ぬりかべ　助かったよ!{n}ありがとう!!",
-   "en": "",
+   "en": "You're a lifesaver, Nurikabe! Thank you!!",
    "cue": [
     "62:1048 43/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "10:087",
    "jp": "『きゅう血鬼エリート』を{n}たおしたぞ!",
-   "en": "",
+   "en": "I beat Vampire Elite!",
    "cue": [
     "123:6D8 44/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "10:088",
    "jp": "少しずつきびしくなるのう{n}鬼太郎　がんばるんじゃ!",
-   "en": "",
+   "en": "Each one's a little tougher than the last, indeed.{p}Give it your all, Kitaro, my boy!",
    "cue": [
     "123:6E4 44/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "10:089",
    "jp": "カクゴは　いいかい?{n}鬼太郎君!!",
-   "en": "",
+   "en": "Are you prepared to meet your end, Kitaro-kun!?",
    "cue": [
     "123:4F4 34/1"
-   ]
+   ],
+   "speaker": "Vampire Elite"
   },
   {
    "id": "10:090",
    "jp": "『きゅう血鬼エリート』!{n}お前の方こそ　カクゴしろッ!",
-   "en": "",
+   "en": "Vampire Elite! You're the one who'd better be prepared!",
    "cue": [
     "123:518 141/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   }
  ]
 }

@@ -9,102 +9,102 @@
   {
    "id": "00:001",
    "jp": "ステージ:{v0}",
-   "en": ""
+   "en": "Stage: {v0}"
   },
   {
    "id": "00:002",
    "jp": "クリア:",
-   "en": ""
+   "en": "Clear:"
   },
   {
    "id": "00:003",
    "jp": "ゲゲゲの森",
-   "en": ""
+   "en": "GeGeGe Forest"
   },
   {
    "id": "00:004",
    "jp": "倉庫街",
-   "en": ""
+   "en": "Warehouse District"
   },
   {
    "id": "00:005",
    "jp": "九喪島",
-   "en": ""
+   "en": "Kumo Island"
   },
   {
    "id": "00:006",
    "jp": "市街地",
-   "en": ""
+   "en": "Downtown"
   },
   {
    "id": "00:007",
    "jp": "遊園地",
-   "en": ""
+   "en": "Amusement Park"
   },
   {
    "id": "00:008",
    "jp": "魔の倉庫街",
-   "en": ""
+   "en": "Demon Warehouse District"
   },
   {
    "id": "00:009",
    "jp": "魔の九喪島",
-   "en": ""
+   "en": "Demon Kumo Island"
   },
   {
    "id": "00:010",
    "jp": "魔の市街地",
-   "en": ""
+   "en": "Demon Downtown"
   },
   {
    "id": "00:011",
    "jp": "魔の遊園地",
-   "en": ""
+   "en": "Demon Amusement Park"
   },
   {
    "id": "00:012",
    "jp": "魔眼城",
-   "en": ""
+   "en": "Evil Eye Castle"
   },
   {
    "id": "00:013",
    "jp": "ボス・ラッシュ",
-   "en": ""
+   "en": "Boss Rush"
   },
   {
    "id": "00:014",
    "jp": "ノンストップ",
-   "en": ""
+   "en": "Non-Stop"
   },
   {
    "id": "00:015",
    "jp": "ステージ13",
-   "en": ""
+   "en": "Stage 13"
   },
   {
    "id": "00:016",
    "jp": "ゲームをつづける{n}ココンをみる{n}鬼太郎ハウスへ帰る",
-   "en": ""
+   "en": "Continue Game{n}View Encyclopedia{n}Return to Kitaro's House"
   },
   {
    "id": "00:017",
    "jp": "ほんとうに帰る{n}{n}やっぱりゲームをつづける",
-   "en": ""
+   "en": "Yes, Go Home{n}{n}No, Continue Game"
   },
   {
    "id": "00:018",
    "jp": "ゲームをつづける{n}ステージマップを見る{n}鬼太郎ハウスへ帰る",
-   "en": ""
+   "en": "Continue Game{n}View Stage Map{n}Return to Kitaro's House"
   },
   {
    "id": "00:019",
    "jp": "ゲームをつづける{n}{n}鬼太郎ハウスへ帰る",
-   "en": ""
+   "en": "Continue Game{n}{n}Return to Kitaro's House"
   },
   {
    "id": "00:020",
    "jp": "----------　",
-   "en": ""
+   "en": "----------"
   }
  ]
 }

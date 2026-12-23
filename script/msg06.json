@@ -4,162 +4,182 @@
   {
    "id": "06:000",
    "jp": "あ　鬼太郎!?{n}どうしたの?{n}もしかして…わざわざ{n}会いに来てくれたの?{n}うれしぃ~~ッ!!",
-   "en": "",
+   "en": "Oh, Kitaro!? What's up?{p}Could it be... You came all the way here just to see me?{p}I'm so happyyy!!",
    "cue": [
     "56:6A8 49/2"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "06:001",
    "jp": "えっ?　まぁ…それは{n}そーなんだけど…{n}ちがうと　言えば{n}ちがうんだよな~",
-   "en": "",
+   "en": "Huh? Well... I guess you could say that...{p}...but then again, not exactly...",
    "cue": [
     "56:6B4 49/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "06:002",
    "jp": "鬼太郎ってば{n}てれちゃって　もう!",
-   "en": "",
+   "en": "Oh, Kitaro, you're blushing! Jeez!",
    "cue": [
     "56:6C0 49/2"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "06:003",
    "jp": "……それより　みかげ石を{n}ぬすんだ妖怪が…{n}ここに　にげこんだって{n}聞いたんだけど…{n}本当かい?{n}ネコ娘?",
-   "en": "",
+   "en": "...More importantly, I heard...{p}...that the yokai who stole the Mikage Stone ran in here...{p}Is that true, Neko Musume?",
    "cue": [
     "56:6CC 49/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "06:004",
    "jp": "あっ　そうなのよ!!{n}鬼太郎　たいへんなの!!{n}この先の　けんせつ中の橋の方に{n}にげたみたいなの……{n}でっかい顔の妖怪だった{n}みたいなんだけど…{n}暗くて　よく見えなかったの",
-   "en": "",
+   "en": "Oh, that's right!!{p}Kitaro, it's awful!!{p}I think it ran off toward the bridge they're building up ahead...{p}It looked like a yokai with a huge face...{p}...but it was dark, so I couldn't see it very well.",
    "cue": [
     "56:6D8 49/2"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "06:005",
    "jp": "大きな顔の妖怪が{n}橋の方に　にげたのか{n}わかったよ",
-   "en": "",
+   "en": "So a yokai with a big face ran toward the bridge...{p}Got it.",
    "cue": [
     "56:6E4 49/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "06:006",
    "jp": "うん……{n}しかも　さっき…{n}ぬりかべが　そっちの方に{n}行っちゃったの……",
-   "en": "",
+   "en": "Yeah...{p}And just now, Nurikabe went off that way, too...",
    "cue": [
     "56:700 49/2"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "06:007",
    "jp": "ぬりかべが?{n}いったい　どうして?",
-   "en": "",
+   "en": "Nurikabe did? But why?",
    "cue": [
     "56:70C 49/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "06:008",
    "jp": "さぁ　わかんないけど…{n}でも　心配だわ……{n}鬼太郎　助けに{n}行ってあげて!　おねがい!",
-   "en": "",
+   "en": "Beats me... But I'm worried...{p}Kitaro, go and help him! Please!",
    "cue": [
     "56:718 49/2"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "06:009",
    "jp": "わかった!{n}ぼくが　なんとかするよ!",
-   "en": "",
+   "en": "All right! I'll take care of it!",
    "cue": [
     "56:724 49/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "06:010",
    "jp": "気をつけてね　鬼太郎!{n}………　………{n}じゃあ　元気になるように{n}おうえんして　あげるね!!",
-   "en": "",
+   "en": "Be careful, Kitaro!{p}... ...{p}Okay, I'll give you a cheer to pep you up!!",
    "cue": [
     "56:730 49/2"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "06:011",
    "jp": "えっ?　べつに{n}そんなことしてくれなくても……",
-   "en": "",
+   "en": "Huh? You really don't have to do that...",
    "cue": [
     "56:73C 49/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "06:012",
    "jp": "も~　鬼太郎ったら{n}てれちゃって　もうッ!{n}じゃあ　いくわよ~",
-   "en": "",
+   "en": "Oh, Kitaro, you're blushing! Jeez!{p}Okay, here goes!",
    "cue": [
     "56:748 49/2"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "06:013",
    "jp": "あれ　鬼太郎!?{n}どうしたの?{n}まだ　聞きたいことがあるの?{n}{n}それとも　わたしの顔を{n}見ていたいとか?",
-   "en": "",
+   "en": "Huh, Kitaro!? What's wrong?{p}Is there something else you want to ask?{p}Or did you just want to look at my face?",
    "cue": [
     "56:8D0 49/2"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "06:014",
    "jp": "えっ?　{n}いや　なんて言うか…{n}もう一度　しっかり{n}かくにんしておこうと思ってね",
-   "en": "",
+   "en": "Huh? Well, uh, how do I put this...?{p}I just wanted to make sure I've got everything straight.",
    "cue": [
     "56:8DC 49/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "06:015",
    "jp": "なーーんだ!{n}ざんねん!{n}鬼太郎ってば{n}てれちゃって　もう!",
-   "en": "",
+   "en": "Awww! Too bad!{p}Kitaro, you're blushing! Jeez!",
    "cue": [
     "56:8E8 49/2"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "06:016",
    "jp": "…それより　みかげ石を{n}ぬすんだ妖怪…{n}顔の大きい妖怪は　どっちに{n}行ったんだっけ?　ネコ娘?",
-   "en": "",
+   "en": "...Anyway, that yokai who stole the Mikage Stone...{p}Which way did the one with the big face go, Neko Musume?",
    "cue": [
     "56:8F4 49/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "06:017",
    "jp": "もう　しっかりしてよ{n}鬼太郎~…{n}この先の橋の方に{n}にげたのよ~!",
-   "en": "",
+   "en": "Get it together, Kitaro...{p}It ran toward the bridge up ahead!",
    "cue": [
     "56:900 49/2"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "06:018",
    "jp": "ああ　そうだったね~{n}ありがとう　ネコ娘",
-   "en": "",
+   "en": "Oh, that's right. Thanks, Neko Musume.",
    "cue": [
     "56:90C 49/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "06:019",
    "jp": "もう　鬼太郎ってば~{n}{n}あ　そうだ!{n}その前に　アレしなきゃね!{n}鬼太郎が　がんばれるように{n}それッ!!",
-   "en": "",
+   "en": "Honestly, Kitaro!{p}Oh, that's right! Before you go, we have to do you-know-what!{p}So you can do your best, Kitaro... Here goes!!",
    "cue": [
     "56:918 49/2"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "06:020",
@@ -184,250 +204,281 @@
   {
    "id": "06:024",
    "jp": "こいつが　ネコ娘の{n}言っていた　妖怪か?{n}……でも　ネコ娘は顔の{n}大きい妖怪って言ってたぞ{n}じゃあ　こいつは　ちがう{n}妖怪なのか……{n}みかげ石にかかわる{n}妖怪と言えば……{n}………　………　………{n}………　………　あ!?",
-   "en": "",
+   "en": "Is this the yokai Neko Musume was talking about?{p}...But she said it had a big face.{p}So is this a different yokai...?{p}A yokai connected to the Mikage Stone...{p}... ... ...{p}... ... Ah!?",
    "cue": [
     "127:194 141/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "06:025",
    "jp": "キシャァァァァァァァァッー!!",
-   "en": "",
+   "en": "KSHAAAAAAAAAAA!!",
    "cue": [
     "127:1CC 3F/1"
-   ]
+   ],
+   "speaker": "Omukade"
   },
   {
    "id": "06:026",
    "jp": "そうだ!{n}『おおむかで』だ!!{n}こいつは　みかげ石に{n}ふうじられたはずの…{n}『おおむかで』にちがいない!!{n}{n}いったい　だれがこいつの{n}ふういんを　といたんだ?",
-   "en": "",
+   "en": "That's it! It's Omukade!!{p}It was supposed to be sealed in the Mikage Stone...{p}This has to be Omukade!!{p}Who on earth broke the seal?",
    "cue": [
     "127:1F4 141/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "06:027",
    "jp": "そこにいるのは{n}ぬりかべ　じゃないか!{n}だいじょうぶか!?{n}{n}……ひどいケガじゃないか{n}{n}どうして　一人で{n}こんなむちゃを……?",
-   "en": "",
+   "en": "Is that you there, Nurikabe!? Are you okay!?{p}...You're badly hurt!{p}Why would you do something so reckless all alone...?",
    "cue": [
     "127:4CC 43/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "06:028",
    "jp": "き　鬼太郎……{n}ぐっ……すまない……{n}ねずみ男に…たのまれて…{n}みかげ…石を…　{n}ぬすん…だ妖怪を…{n}追って…いたんだ…が……{n}みか…げ石か…ら…{n}さっきの…妖怪が出…てきて……",
-   "en": "",
+   "en": "K-Kitaro...{p}Ngh... Sorry...{p}Nezumi Otoko... asked me...{p}...to chase... the yokai...{p}...that stole... the Mikage Stone... and then...{p}...that yokai... came out... of the stone...",
    "cue": [
     "127:4F0 51/1"
-   ]
+   ],
+   "speaker": "Nurikabe"
   },
   {
    "id": "06:029",
    "jp": "そうだったのか……{n}{n}ねずみ男のヤツ!{n}{n}ぼくに　そうだんもなしに{n}勝手なことをして!{n}とにかく　ぬりかべ{n}妖怪病院に行こう!!",
-   "en": "",
+   "en": "So that's what happened...{p}Damn that Nezumi Otoko!{p}Doing whatever he likes without even talking to me first!{p}Anyway, Nurikabe, let's get you to the Yokai Hospital!!",
    "cue": [
     "127:514 43/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "06:030",
    "jp": "ぐぅぅ……{n}か…かたじけない……",
-   "en": "",
+   "en": "Nnngh... Much... obliged...",
    "cue": [
     "127:538 51/1"
-   ]
+   ],
+   "speaker": "Nurikabe"
   },
   {
    "id": "06:031",
    "jp": "出たな!　『おおむかで』!{n}{n}こいつは　ふみつけに{n}弱いんだったな{n}{n}よし　いくぞーッ!!",
-   "en": "",
+   "en": "So you've shown yourself, Omukade!{p}If I remember right, it's weak to being stomped on.{p}All right, here I go!!",
    "cue": [
     "127:2E8 141/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "06:032",
    "jp": "キシャァァァァァァァァッー!!",
-   "en": "",
+   "en": "KSHAAAAAAAAAAA!!",
    "cue": [
     "127:320 3F/1"
-   ]
+   ],
+   "speaker": "Omukade"
   },
   {
    "id": "06:033",
    "jp": "よしッ!　『おおむかで』を{n}たおしたぞ!",
-   "en": "",
+   "en": "Yes! I beat Omukade!",
    "cue": [
     "127:660 43/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "06:034",
    "jp": "ん!?{n}何だろう?{n}この妖気(ようき)は…?{n}いったい　何がいるんだ?",
-   "en": "",
+   "en": "Hm!? What's that?{p}This yokai aura...? What could be here?",
    "cue": [
     "113:110 141/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "06:035",
    "jp": "今の妖怪は　たしか…{n}『ぬまごぜん』!{n}だんなさんを　さがすために{n}妖怪になったんだっけ……",
-   "en": "",
+   "en": "That yokai just now... If I remember right, that was Numagozen!{p}She became a yokai to search for her husband, I think...",
    "cue": [
     "113:214 43/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "06:036",
    "jp": "ぬりかべは　しばらくすれば{n}よくなるって話です{n}大きなケガじゃなくて{n}よかったですね~",
-   "en": "",
+   "en": "They say Nurikabe will be fine before long.{p}It's a good thing he wasn't hurt any worse.",
    "cue": [
     "137:718 43/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "06:037",
    "jp": "そうか　そうか{n}それは　本当によかったのう~",
-   "en": "",
+   "en": "I see, I see. That is a relief indeed!",
    "cue": [
     "137:724 43/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "06:038",
    "jp": "カァアアアァァ~~~ッ!",
-   "en": "",
+   "en": "CAAAAAAAAW!",
    "cue": [
     "137:820 55/2"
-   ]
+   ],
+   "speaker": "Obakegarasu"
   },
   {
    "id": "06:039",
    "jp": "おや?{n}大化けガラスじゃないか?{n}どうしたんだい?",
-   "en": "",
+   "en": "Hm? Isn't that Obakegarasu? What's the matter?",
    "cue": [
     "137:82C 55/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "06:040",
    "jp": "カァカァカアァーーッ!!",
-   "en": "",
+   "en": "Caw, caw, CAAAAAW!!",
    "cue": [
     "137:838 55/2"
-   ]
+   ],
+   "speaker": "Obakegarasu"
   },
   {
    "id": "06:041",
    "jp": "砂かけばばあと　子泣きじじいが{n}ぼくを　よんでるって?",
-   "en": "",
+   "en": "Sunakake Babaa and Konaki Jiji are asking for me?",
    "cue": [
     "137:844 55/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "06:042",
    "jp": "ほう?　で　砂かけたちは{n}今　どこにいるんじゃ?",
-   "en": "",
+   "en": "Oho? And where are Sunakake and Konaki now?",
    "cue": [
     "137:868 44/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "06:043",
    "jp": "カァカァ~~!!",
-   "en": "",
+   "en": "Caw, caaaw!!",
    "cue": [
     "137:874 44/2"
-   ]
+   ],
+   "speaker": "Obakegarasu"
   },
   {
    "id": "06:044",
    "jp": "『九喪島(くもじま)』?{n}なんでまた　そんな所に……",
-   "en": "",
+   "en": "Kumo Island? What are they doing in a place like that...?",
    "cue": [
     "137:880 44/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "06:045",
    "jp": "カァカァ~~{n}カァ~カァ~~!!",
-   "en": "",
+   "en": "Caw, caaaw... Caw, caw, caaaw!!",
    "cue": [
     "137:88C 44/2"
-   ]
+   ],
+   "speaker": "Obakegarasu"
   },
   {
    "id": "06:046",
    "jp": "ねずみ男が　二人を{n}しょうたいしたじゃと?",
-   "en": "",
+   "en": "Nezumi Otoko invited the two of them, you say?",
    "cue": [
     "137:898 44/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "06:047",
    "jp": "………　………　………{n}………　………{n}ねずみ男のヤツ　また{n}何か　たくらんでるな…{n}………　………　………{n}………　………{n}『九喪島(くもじま)』に{n}行ってみます　父さん",
-   "en": "",
+   "en": "... ... ...{p}... ...{p}Nezumi Otoko's up to something again...{p}... ... ...{p}... ...{p}I'll go and take a look at Kumo Island, Father.",
    "cue": [
     "137:8BC 43/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "06:048",
    "jp": "そうじゃの~{n}気をつけるんじゃぞ",
-   "en": "",
+   "en": "Yes, indeed. Take care, my boy!",
    "cue": [
     "137:8C8 43/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "06:049",
    "jp": "……ん?　この向こうに{n}何かありそうだな……{n}そうだ!　こういうときは{n}ぬりかべに　たのんでみよう!!{n}ぬりかべ~!{n}力を　かしてくれ~!!",
-   "en": "",
+   "en": "...Hm? Looks like there's something on the other side...{p}I know! This is just the job for Nurikabe!!{p}Nurikabeee! Lend me a hand!!",
    "cue": [
     "51:7D0 43/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "06:050",
    "jp": "ぬりかべ　助かったよ!{n}ありがとう!!",
-   "en": "",
+   "en": "You're a lifesaver, Nurikabe! Thank you!!",
    "cue": [
     "51:B18 43/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "06:051",
    "jp": "よしッ!{n}『おおむかで』をたおしたぞ!!",
-   "en": "",
+   "en": "Yes! I beat Omukade!!",
    "cue": [
     "127:938 44/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "06:052",
    "jp": "うむ　うむ{n}ここまでは　じゅんちょうじゃな",
-   "en": "",
+   "en": "Good, good. Everything is going smoothly so far, my boy.",
    "cue": [
     "127:944 44/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "06:053",
    "jp": "出たな!　『おおむかで』!!{n}いくぞーッ!!",
-   "en": "",
+   "en": "So you've shown yourself, Omukade!! Here I go!!",
    "cue": [
     "127:73C 141/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "06:054",
    "jp": "キシャァァァァァァァァッー!!",
-   "en": "",
+   "en": "KSHAAAAAAAAAAA!!",
    "cue": [
     "127:774 3F/1"
-   ]
+   ],
+   "speaker": "Omukade"
   }
  ]
 }

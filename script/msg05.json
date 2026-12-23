@@ -4,718 +4,808 @@
   {
    "id": "05:000",
    "jp": "鬼太郎　おやじさん{n}こんにちは~",
-   "en": "",
+   "en": "Hello there, Kitaro!{n}Hello, Oyaji-san!",
    "cue": [
     "137:3C0 46/1"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "05:001",
    "jp": "やあ　ネコ娘{n}今日も　いい天気だねぇ……{n}やっぱり　こういう日は{n}家でのんびりと　ひるねだね~",
-   "en": "",
+   "en": "Oh, hi, Neko Musume. Another lovely day, isn't it...?{p}On a day like this, nothing beats a lazy nap at home.",
    "cue": [
     "137:428 46/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "05:002",
    "jp": "もう　鬼太郎!　{n}こんな　いい天気なんだから…{n}出かけようとか{n}思わないの~?",
-   "en": "",
+   "en": "Jeez, Kitaro! It's such a gorgeous day...{p}Don't you ever feel like going out somewhere?",
    "cue": [
     "137:434 46/2"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "05:003",
    "jp": "まぁ~　まぁ~{n}ネコ娘や{n}それだけ　平和!{n}ということなんじゃよ{n}のう~　鬼太郎?",
-   "en": "",
+   "en": "Now, now, Neko Musume.{p}It just goes to show how peaceful things are! Eh, Kitaro?",
    "cue": [
     "137:470 43/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "05:004",
    "jp": "そうですね　父さん{n}平和が　1番ですね~",
-   "en": "",
+   "en": "That's right, Father. Nothing beats peace and quiet.",
    "cue": [
     "137:47C 43/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "05:005",
    "jp": "今日の新聞も　これといった{n}じけんは　ないようじゃ{n}うむ　うむ{n}けっこう　けっこう…{n}………　………　………{n}………　………{n}………",
-   "en": "",
+   "en": "No real incidents in today's paper either, it seems.{p}Good, good... Very good indeed...{p}... ... ...{p}... ...",
    "cue": [
     "137:488 43/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "05:006",
    "jp": "んんん!!!???{n}{n}こ　こ　これはぁ~~!!!!",
-   "en": "",
+   "en": "Hmmm!!!???{p}Wh-what's this!?!?",
    "cue": [
     "137:4A0 43/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "05:007",
    "jp": "ど　どうしたんですか!?{n}父さんっ!!!!{n}いったい　何が書いて{n}あったんですか!?",
-   "en": "",
+   "en": "Wh-what is it, Father!?{p}What on earth does it say!?",
    "cue": [
     "137:4B0 43/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "05:008",
    "jp": "薬草(やくそう)のおふろで{n}おはだ　ツルツル!!{n}つかれも　ふきとび{n}体も心も　ウッキウキッ!!{n}じゃと~~!!??{n}{n}うむ~いいのう~~{n}{n}うらやまし~の~~{n}{n}わしも　そ~いう~{n}ふろに　入ってみたいの~",
-   "en": "",
+   "en": "\"A herbal bath leaves your skin silky smooth!!\"{p}\"It washes your weariness away!\"{p}\"Body and soul feel fresh and frisky!!\" it says!!??{p}Ooh, that sounds good...{p}I'm sooo jealous...{p}I want to soak in a bath like that, too...",
    "cue": [
     "137:4BC 43/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "05:009",
    "jp": "あ~なるほど　父さん{n}そういうことですか…{n}………　………　………{n}………　………{n}わかりました　父さん!{n}{n}ゲゲゲの森で薬草(やくそう){n}の代わりになるモノを…{n}ぼくが　見つけて来ますよ{n}{n}ネコ娘　ちょっと{n}つきあってくれないか?",
-   "en": "",
+   "en": "Ahh, I see, Father. So that's what this is about...{p}... ... ...{p}... ...{p}All right, Father!{p}I'll go to GeGeGe Forest...{p}...and find you something to use in place of those herbs.{p}Neko Musume, will you come along for a bit?",
    "cue": [
     "137:4C8 43/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "05:010",
    "jp": "えっ……あっ……{n}………　………　………{n}行きたいんだけど…{n}今日は　バイトがあるの…{n}鬼太郎　ごめんね~…",
-   "en": "",
+   "en": "Huh...? Oh...{p}... ... ...{p}I'd love to, but...{p}I've got my part-time job today...{p}Sorry, Kitaro...",
    "cue": [
     "137:504 46/2"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "05:011",
    "jp": "そうなんだ…じゃあ{n}しょうがないね~",
-   "en": "",
+   "en": "Oh, okay... Oh well, never mind, then.",
    "cue": [
     "137:510 46/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "05:012",
    "jp": "………　………　………",
-   "en": "",
+   "en": "... ... ...",
    "cue": [
     "137:51C 46/2"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "05:013",
    "jp": "ま~　ネコ娘{n}気にせんでもよいわい{n}さてと……{n}それじゃあ……{n}わしが　いっしょに{n}行くとするかの~{n}まちがって　ヘンなモノを{n}ひろってこられても…{n}こまるからの~~{n}の~?　鬼太郎?",
-   "en": "",
+   "en": "Now, now, Neko Musume, don't you worry about it.{p}All right, then... In that case...{p}I suppose I'll go along with him.{p}After all, we can't have him bringing home something weird by mistake...{p}Eh, Kitaro?",
    "cue": [
     "137:558 43/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "05:014",
    "jp": "そ　そんなヘンなモノ{n}ボクは　ひろいませんよ…{n}………　………　………{n}………　………　たぶん{n}…わかりました　父さん{n}ゲゲゲの森に行きましょう",
-   "en": "",
+   "en": "I-I don't pick up weird things...{p}... ... ...{p}... ... At least, I don't think so.{p}...All right, Father. Let's go to GeGeGe Forest.",
    "cue": [
     "137:564 43/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "05:015",
    "jp": "おい　鬼太郎{n}{n}そこに　岩があるから{n}注意するんじゃぞ!",
-   "en": "",
+   "en": "Hey, Kitaro!{p}There's a rock there. Watch your step!",
    "cue": [
     "0:6B8 44/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "05:016",
    "jp": "そ　そうですね{n}父さん……",
-   "en": "",
+   "en": "R-right, Father...",
    "cue": [
     "0:6C4 44/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "05:017",
    "jp": "岩の前で　タイミングよく{n}Bボタンを　おすのじゃ!!",
-   "en": "",
+   "en": "Time it right, and press the B Button in front of the rock!!",
    "cue": [
     "0:6D0 44/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "05:018",
    "jp": "あっ　はい…{n}父さん……{n}でも　わかってますから{n}だいじょうぶですよ",
-   "en": "",
+   "en": "Oh, yes, Father...{p}But I know that already. I'll be fine.",
    "cue": [
     "0:6DC 44/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "05:019",
    "jp": "ほっほっほっほっ{n}そうじゃのう~",
-   "en": "",
+   "en": "Ho ho ho ho! Of course, of course...",
    "cue": [
     "0:6E8 44/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "05:020",
    "jp": "おい　鬼太郎!{n}気をつけるんじゃ!!{n}今度の岩は　さっきのヤツより{n}高いぞ!{n}ジャンプした後に　もう一回{n}Bボタンを　おすんじゃ!{n}そうすれば　高い岩も{n}とびこえられるんじゃ!",
-   "en": "",
+   "en": "Hey, Kitaro! Be careful!!{p}This next rock is higher than the last one!{p}After you jump, press the B Button once more!{p}That way, you can clear even a high rock!",
    "cue": [
     "0:83C 44/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "05:021",
    "jp": "もう…父さんたら{n}だから…{n}そんなに　心配しなくても{n}だいじょうぶですよ……",
-   "en": "",
+   "en": "Oh, Father... I told you...{p}You don't have to worry so much. I'll be fine...",
    "cue": [
     "0:848 44/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "05:022",
    "jp": "ほっほっほっほ{n}そうじゃった　そうじゃった{n}しかし　鬼太郎{n}親というものはな…{n}いくつになっても　子どもの{n}ことが　心配なんじゃよ",
-   "en": "",
+   "en": "Ho ho ho! So you did, so you did.{p}But you know, Kitaro, a parent...{p}...never stops worrying about his child, however old he gets.",
    "cue": [
     "0:854 44/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "05:023",
    "jp": "と　父さん!{n}妖気(ようき)を感じます!",
-   "en": "",
+   "en": "F-Father! I sense a yokai aura!",
    "cue": [
     "0:9E0 44/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "05:024",
    "jp": "うむ~{n}そのようじゃな　鬼太郎{n}こういう時は　Yボタンを{n}おして　かみの毛バリ…{n}もしくは　Xボタンをおして{n}リモコンげた…それか…{n}ジャンプ中に十字ボタンの{n}下をおして…{n}落下キックじゃ~!!!",
-   "en": "",
+   "en": "Hmm... So it seems, Kitaro.{p}At a time like this, press the Y Button to fire your Hair Needles...{p}...or the X Button to launch your Remote-Control Geta... Or else...{p}...press down on the +Control Pad in midair...{p}...for a Diving Kick!!!",
    "cue": [
     "0:9EC 44/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "05:025",
    "jp": "わかりました{n}{n}でも　父さんは　あぶないから{n}かくれていて　くださいね",
-   "en": "",
+   "en": "All right!{p}But please stay hidden, Father. It's dangerous.",
    "cue": [
     "0:9F8 44/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "05:026",
    "jp": "むむ…{n}鬼太郎……{n}ここは2だんジャンプでも{n}とびこえられんのう~…{n}でも　だいじょうぶじゃ!{n}{n}鬼太郎　こういう時は{n}チャンチャンコを　使うんじゃ!{n}ジャンプ中に　タイミングよく{n}Aボタンを　おすんじゃ!!",
-   "en": "",
+   "en": "Hmm... Kitaro...{p}You can't get across here, even with a double jump...{p}But don't worry!{p}At a time like this, Kitaro, use your Chanchanko!{p}While you're in midair, time it right and press the A Button!!",
    "cue": [
     "1:C4C 44/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "05:027",
    "jp": "そ　そうですね{n}父さん…{n}チャンチャンコを　使えば{n}向こう岸に　行けますね",
-   "en": "",
+   "en": "O-of course, Father...{p}With my Chanchanko, I can make it to the other side.",
    "cue": [
     "1:C58 44/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "05:028",
    "jp": "チャンチャンコはパラシュート{n}だけじゃないんじゃよ{n}チャンチャンコを　たてのように{n}使えば　火の玉のような…{n}こうげきも　ふせいで{n}くれるんじゃ!!{n}さすがは　ごせんぞ様の霊毛{n}(れいもう)で作られた…{n}チャンチャンコじゃ!!!",
-   "en": "",
+   "en": "The Chanchanko isn't just a parachute, you know.{p}Use it as a shield...{p}...and it'll even block attacks like fireballs for you!!{p}That's a Chanchanko for you, woven from our ancestors' spirit hair!!!",
    "cue": [
     "1:C64 44/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "05:029",
    "jp": "はい　わかりました{n}父さん!{n}………　………　………{n}………　………{n}……あれ?{n}ヘンだな……{n}いつも　ここは{n}風が　ふき上がってるのに…{n}なんで　今日は{n}風がふいて　ないんだろう?",
-   "en": "",
+   "en": "Yes, I understand, Father!{p}... ... ...{p}... ...{p}...Huh? That's strange...{p}There's always wind blowing up from below here...{p}Why isn't there any today?",
    "cue": [
     "1:C70 44/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "05:030",
    "jp": "父さん……{n}この岩は　どこかヘンですね{n}他の岩と　何かちがう{n}みたいです",
-   "en": "",
+   "en": "Father... There's something odd about this rock.{p}It seems different from the others.",
    "cue": [
     "1:DC4 44/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "05:031",
    "jp": "うむ~…たしかに{n}何か　ありそうな岩じゃのう{n}よし…鬼太郎!　{n}こんな時はXボタンをおして…{n}リモコンげたを{n}使ってみるんじゃ!{n}もしかすると　岩をこわせる{n}かもしれんぞ!!",
-   "en": "",
+   "en": "Hmm... There does seem to be something about it, indeed.{p}All right... Kitaro!{p}At a time like this, press the X Button...{p}...and try your Remote-Control Geta!{p}You just might be able to break that rock!!",
    "cue": [
     "1:DD0 44/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "05:032",
    "jp": "わかりました　{n}やってみます!{n}………　………　………{n}……ん?",
-   "en": "",
+   "en": "All right. I'll give it a try!{p}... ... ...{p}...Hm?",
    "cue": [
     "1:DDC 44/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "05:033",
    "jp": "どうした?　鬼太郎",
-   "en": "",
+   "en": "What's wrong, Kitaro?",
    "cue": [
     "1:EC0 141/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "05:034",
    "jp": "父さん{n}妖気(ようき)が!?",
-   "en": "",
+   "en": "Father, there's a yokai aura!",
    "cue": [
     "1:ECC 141/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "05:035",
    "jp": "な　なんじゃと{n}鬼太郎!?",
-   "en": "",
+   "en": "Wh-what did you say, Kitaro!?",
    "cue": [
     "1:ED8 141/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "05:036",
    "jp": "この岩の向こうから{n}妖気(ようき)を　感じます",
-   "en": "",
+   "en": "The aura's coming from the other side of this rock.",
    "cue": [
     "1:EE4 141/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "05:037",
    "jp": "父さん!?",
-   "en": "",
+   "en": "Father!?",
    "cue": [
     "115:174 44/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "05:038",
    "jp": "そのガケのむこうじゃ!",
-   "en": "",
+   "en": "It's beyond that cliff!",
    "cue": [
     "115:180 44/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "05:039",
    "jp": "こ　こいつは　『じゃみ』じゃ!{n}{n}じごくで　クサリにつながれて{n}おるはずの妖怪が…{n}なぜ　こんな所におるんじゃ!",
-   "en": "",
+   "en": "Th-that's Jami!{p}A yokai that should be chained up in Hell...{p}What's it doing in a place like this!?",
    "cue": [
     "115:2C4 44/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "05:040",
    "jp": "だれかが　クサリを　はずして{n}しまったんでしょうか?{n}とにかく　『じゃみ』が{n}地上に　出てしまう前に…{n}ここで　食い止めます!",
-   "en": "",
+   "en": "Could somebody have undone the chains?{p}Anyway, before Jami gets out to the surface...{p}...I'll stop it right here!",
    "cue": [
     "115:2D0 44/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "05:041",
    "jp": "気をつけるんじゃ{n}鬼太郎!{n}こいつは　とても{n}きょうぼうな妖怪じゃ!{n}『じゃみ』のヒゲこうげきを{n}2だんジャンプで…{n}よけながら　毛バリや{n}リモコンげたで…{n}こうげきするんじゃ!!",
-   "en": "",
+   "en": "Be careful, Kitaro! This one's a savage yokai!{p}Use your double jump to dodge Jami's whisker attacks...{p}...and hit it with your Hair Needles and Remote-Control Geta!!",
    "cue": [
     "115:2DC 44/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "05:042",
    "jp": "はい　わかりました{n}父さん!{n}でも　父さんはあぶない{n}から　かくれててください!!",
-   "en": "",
+   "en": "Yes, Father!{p}But it's dangerous for you, so please stay hidden!!",
    "cue": [
     "115:2E8 44/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "05:043",
    "jp": "ウガァァァァァァァァァァッ!!",
-   "en": "",
+   "en": "GRAAAAAAAAAAAH!!",
    "cue": [
     "115:32C 35/1",
     "138:304 56/1",
     "138:3D4 56/1"
-   ]
+   ],
+   "speaker": "Jami"
   },
   {
    "id": "05:044",
    "jp": "よくやったぞ　鬼太郎!{n}さすがは　わしのむすこじゃ!",
-   "en": "",
+   "en": "Well done, Kitaro! That's my boy!",
    "cue": [
     "115:5DC 44/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "05:045",
    "jp": "なんとか　たおせて{n}よかったですね{n}………　………　………{n}…でも　父さん……{n}さっきの『ひこう岩』といい…{n}『じゃみ』のクサリといい…{n}いったい　だれが　こんな{n}ことを　したんでしょう?{n}………　………　………{n}………　あ!?{n}こんな所に{n}何か　ありますよ!?",
-   "en": "",
+   "en": "I'm glad I managed to beat it.{p}... ... ...{p}...But, Father... First those Floating Rocks...{p}...and then Jami's chains...{p}Who in the world could have done this?{p}... ... ...{p}... Oh!?{p}There's something lying here!?",
    "cue": [
     "115:5E8 44/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "05:046",
    "jp": "おおお!?{n}そ　それは……鬼太郎!{n}『せん茶』じゃ~~~~!!{n}{n}これで　ちゃわんぶろを{n}入れると　サイコーなんじゃ!!",
-   "en": "",
+   "en": "Ooooh!? Th-that's... Kitaro!{p}It's Green Teaaa!!{p}Put that in a Teacup Bath, and it's pure heaven!!",
    "cue": [
     "115:5F4 44/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "05:047",
    "jp": "よかったですね!　{n}父さん!!{n}帰ったら　{n}早速　入れてみましょう!!",
-   "en": "",
+   "en": "That's great, Father!!{p}Let's put it in your bath as soon as we get home!!",
    "cue": [
     "9:95C 43/1",
     "115:600 44/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "05:048",
    "jp": "うむ　『せん茶』ぶろじゃな~{n}楽しみじゃあ~{n}茶のかおりと　エキスで{n}心も体も　あらわれるんじゃ!{n}そうそう　鬼太郎…{n}{n}ちゃわんぶろには{n}いろいろ　しゅるいがあってのう{n}それぞれ　こうかがちがうんじゃ{n}{n}じゃから　ちゃわんぶろの{n}『そざい』を見つけたら…{n}ぜひ　わしにちゃわんぶろを{n}入れてほしいのう",
-   "en": "",
+   "en": "Ahh, a Green Tea bath... I can hardly wait!{p}The scent and the essence of the tea cleanse you, body and soul!{p}Oh, that's right, Kitaro...{p}There are all sorts of Teacup Baths...{p}...and each one has its own effect.{p}So whenever you find an ingredient for the Teacup Bath...{p}...I'd love for you to make me a bath with it.",
    "cue": [
     "115:60C 44/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "05:049",
    "jp": "本当に　ちゃわんぶろが{n}すきなんですね　父さん{n}じゃあ　さっそく{n}『せん茶』ぶろを入れましょう",
-   "en": "",
+   "en": "You really do love your Teacup Baths, Father.{p}Then let's make you that Green Tea bath right away.",
    "cue": [
     "115:618 44/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "05:050",
    "jp": "うわ!　こいつは{n}『じゃみ』じゃないか!{n}じごくに　いるはずなのに{n}どうして　こんな所に!?{n}おとなしくするんだ!{n}『じゃみ』!!",
-   "en": "",
+   "en": "Whoa! It's Jami!{p}It should be in Hell! What's it doing here!?{p}That's enough, Jami!!",
    "cue": [
     "115:444 141/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "05:051",
    "jp": "ウガァァァァァァァァァァッ!!",
-   "en": "",
+   "en": "GRAAAAAAAAAAAH!!",
    "cue": [
     "115:47C 35/1"
-   ]
+   ],
+   "speaker": "Jami"
   },
   {
    "id": "05:052",
    "jp": "よし!　これで{n}だいじょうぶだ!",
-   "en": "",
+   "en": "All right! That takes care of that!",
    "cue": [
     "115:75C 43/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "05:053",
    "jp": "うむ{n}鬼太郎　見事じゃ!",
-   "en": ""
+   "en": "Yes! Splendid work, Kitaro!",
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "05:054",
    "jp": "父さん　妖怪横丁(ようかい{n}よこちょう)に何の用ですか?",
-   "en": "",
+   "en": "Father, what brings us to Yokai Alley?",
    "cue": [
     "139:36C 44/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "05:055",
    "jp": "いや　なに……{n}大した用じゃないんじゃが…{n}砂かけに　ふろ用の砂を{n}もらおうかと思ってのう{n}ちゃわんぶろには{n}『そざい』を　二つ入れると…{n}また　かくべつの{n}おもむきが　えられるんじゃよ",
-   "en": "",
+   "en": "Oh, nothing... Nothing much, really...{p}I just thought I'd ask Sunakake for some bath sand.{p}You see, if you put two ingredients in a Teacup Bath...{p}...it takes on a very special charm of its own.",
    "cue": [
     "139:378 44/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "05:056",
    "jp": "おや?{n}父さん……{n}一反もめんの　もめんやにも{n}砂かけの砂屋にも…{n}だれも　いない{n}みたいですね……{n}みんな　出かけてるなんて{n}めずらしいですね……",
-   "en": "",
+   "en": "Hm? Father...{p}There's nobody at Ittan Momen's cotton shop...{p}...or at Sunakake's sand shop...{p}It's rare for everyone to be out...",
    "cue": [
     "139:434 44/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "05:057",
    "jp": "うむ~{n}そのようじゃのう~…{n}どこかへ{n}出かけたようじゃ……",
-   "en": "",
+   "en": "Hmm... So it seems...{p}They must have gone off somewhere...",
    "cue": [
     "139:440 44/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "05:058",
    "jp": "さて　どうしましょう?{n}父さん??",
-   "en": "",
+   "en": "Well, what should we do now, Father?",
    "cue": [
     "139:44C 44/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "05:059",
    "jp": "鬼太郎~!{n}おやじさ~ん!",
-   "en": "",
+   "en": "Kitarooo! Oyaji-saaan!",
    "cue": [
     "139:4A4 59/2"
-   ]
+   ],
+   "speaker": "Zashiki-Warashi"
   },
   {
    "id": "05:060",
    "jp": "やあ　ざしきわらし{n}ひさしぶりだね~{n}そんなにあわてて{n}いったい　どうしたんだい?",
-   "en": "",
+   "en": "Oh, hi, Zashiki-Warashi. It's been a while.{p}What's got you in such a hurry?",
    "cue": [
     "139:580 59/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "05:061",
    "jp": "あのね　あのね!{n}たいへんなの!{n}みかげ石がね　{n}ぬすまれちゃって…{n}しかも　ネコ娘のバイト先に{n}にげこんだらしいの!",
-   "en": "",
+   "en": "Um, um! Something awful happened!{p}Somebody went and stole the Mikage Stone...{p}...and they ran off to where Neko Musume works!",
    "cue": [
     "139:58C 59/2"
-   ]
+   ],
+   "speaker": "Zashiki-Warashi"
   },
   {
    "id": "05:062",
    "jp": "?????{n}な　なんだって???{n}ざしきわらし　落ちついて{n}話してくれるかい?",
-   "en": "",
+   "en": "?????{n}Wh-what???{p}Zashiki-Warashi, calm down and tell me what happened, okay?",
    "cue": [
     "139:5B0 141/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "05:063",
    "jp": "えっと……{n}えっと…………{n}みかげ石っていう石が{n}妖怪に　ぬすまれちゃったの!{n}そのぬすんだ妖怪が　{n}倉庫街(そうこがい)に…{n}にげこんじゃったって!!{n}でね……{n}倉庫街(そうこがい)でバイト{n}してるネコ娘がこまってるの",
-   "en": "",
+   "en": "Ummm... Ummmmm...{p}A yokai stole this stone called the Mikage Stone!{p}And that yokai ran away...{p}...to the Warehouse District!!{p}And then...{p}Neko Musume has a job there, and now she's in trouble!",
    "cue": [
     "139:5BC 141/2"
-   ]
+   ],
+   "speaker": "Zashiki-Warashi"
   },
   {
    "id": "05:064",
    "jp": "な　なんじゃと?{n}みかげ石じゃと??{n}うむ~　もしかしたら{n}アノ　みかげ石かの~?{n}………　………　………{n}とにかく　鬼太郎{n}行ってみるんじゃ~!",
-   "en": "",
+   "en": "Wh-what? The Mikage Stone, you say??{p}Hmm... Could it be THAT Mikage Stone...?{p}... ... ...{p}Anyway, Kitaro, go and see!",
    "cue": [
     "139:5F8 44/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "05:065",
    "jp": "はい　父さん{n}わかりました!{n}倉庫街(そうこがい)へ{n}行ってみます!",
-   "en": "",
+   "en": "Yes, Father!{p}I'm off to the Warehouse District!",
    "cue": [
     "139:604 44/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "05:066",
    "jp": "うむ~鬼太郎~~…{n}できれば　その前にの~…{n}わしに　『せん茶』ぶろを{n}入れてほしいの~…",
-   "en": ""
+   "en": "Hmm... Kitarooo... If it's not too much trouble...{p}...couldn't you make me that Green Tea bath first...?",
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "05:067",
    "jp": "と　父さん……{n}{n}…わかりました{n}じゃあ　一度家に帰りましょう",
-   "en": ""
+   "en": "F-Father...{p}...All right. Then let's go home first.",
+   "speaker": "Kitaro"
   },
   {
    "id": "05:068",
    "jp": "父さん{n}これは　なんでしょう?",
-   "en": "",
+   "en": "Father, what could this be?",
    "cue": [
     "0:B50 44/2",
     "1:103C 44/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "05:069",
    "jp": "鬼太郎!　これは{n}霊玉(れいぎょく)じゃよ!{n}100コ集めると　体内電気が{n}使えるんじゃ!{n}体内電気は　お前の{n}こうげき力を　上げるんじゃよ{n}しかも　電気にふれたテキに{n}ダメージもあたえられるんじゃ{n}ただしのう~体内電気には{n}弱点があるんじゃよ…{n}第1に　ムテキじゃないから{n}テキのこうげきを　ふせげん{n}第2に　電気を使う妖怪には{n}ダメージを　あたえられん{n}鬼太郎　この2点には{n}注意しなきゃならんぞ!",
-   "en": "",
+   "en": "Kitaro! That's a spirit orb!{p}Collect 100 of them, and you can use Body Electricity!{p}Body Electricity raises your attack power.{p}It even damages any enemy that touches the electricity.{p}However, Body Electricity has its weak points...{p}First, you're not invincible, so it won't block enemy attacks.{p}Second, it does no damage to yokai that use electricity themselves.{p}Keep those two things in mind, Kitaro!",
    "cue": [
     "0:B5C 44/0",
     "1:1048 44/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "05:070",
    "jp": "父さん　どうやら{n}この『どうくつ』の中から…{n}妖気(ようき)を{n}感じるみたいですね…",
-   "en": "",
+   "en": "Father, I think...{p}...there's a yokai aura coming from inside this cave...",
    "cue": [
     "1:11B0 44/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "05:071",
    "jp": "鬼太郎{n}気をつけるんじゃぞ!{n}中に　何がいるか{n}わからんからのう{n}『どうくつ』に　入るときは{n}入口の前に立って…{n}十字ボタンの　上をおすと{n}中に入れるんじゃ!",
-   "en": "",
+   "en": "Take care, Kitaro!{p}There's no telling what's inside.{p}To enter a cave, stand in front of the entrance...{p}...and press up on the +Control Pad!",
    "cue": [
     "1:11BC 44/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "05:072",
    "jp": "はい　わかりました{n}父さん",
-   "en": "",
+   "en": "Yes, I understand, Father.",
    "cue": [
     "1:11C8 44/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "05:073",
    "jp": "やりました!{n}『じゃみ』をたおしました!",
-   "en": "",
+   "en": "I did it! I beat Jami!",
    "cue": [
     "115:A6C 44/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "05:074",
    "jp": "うむ!　この調子で{n}どんどん行くんじゃ!!",
-   "en": "",
+   "en": "Good! Keep it up and press on!!",
    "cue": [
     "115:A78 44/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "05:075",
    "jp": "おとなしくするんだ!{n}『じゃみ』!!",
-   "en": "",
+   "en": "That's enough, Jami!!",
    "cue": [
     "115:874 141/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "05:076",
    "jp": "ウガァァァァァァァァァァッ!!",
-   "en": "",
+   "en": "GRAAAAAAAAAAAH!!",
    "cue": [
     "115:8AC 35/1"
-   ]
+   ],
+   "speaker": "Jami"
   },
   {
    "id": "05:077",
    "jp": "おや?　父さん{n}かんばんが　ありますよ",
-   "en": "",
+   "en": "Hm? Father, there's a sign here.",
    "cue": [
     "0:470 44/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "05:078",
    "jp": "鬼太郎　それは{n}『ヒントかんばん』じゃ{n}かんばんの前で　十字ボタンの{n}上を　おすと…{n}かんばんに　書いてある{n}ヒントが　読めるんじゃ",
-   "en": "",
+   "en": "That, Kitaro, is a Hint Sign.{p}Press up on the +Control Pad in front of the sign...{p}...and you can read the hint written on it.",
    "cue": [
     "0:47C 44/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "05:079",
    "jp": "そうだったんですか…{n}わかりました　父さん",
-   "en": "",
+   "en": "So that's what it is... I understand, Father.",
    "cue": [
     "0:488 44/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "05:080",
    "jp": "あれ?{n}父さん　これは……{n}『ひこう岩』じゃないですか?",
-   "en": "",
+   "en": "Huh? Father, isn't this... one of the Floating Rocks?",
    "cue": [
     "1:468 44/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "05:081",
    "jp": "うむ~　そうじゃな{n}これは　『ひこう岩』じゃ{n}しかし　なんで　ここに{n}落ちてるんじゃろう?{n}いつもは　この上に{n}ういているのにのう~",
-   "en": "",
+   "en": "Hmm, so it is. This is a Floating Rock.{p}But why would it be lying here?{p}They always float up above this spot...",
    "cue": [
     "1:474 44/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "05:082",
    "jp": "ふしぎですね…{n}{n}もしかしたら{n}『ゲゲゲの森』に…{n}何か　起こっているのかも{n}しれませんね…",
-   "en": "",
+   "en": "That's strange...{p}Maybe something's happening in GeGeGe Forest...",
    "cue": [
     "1:480 44/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "05:083",
    "jp": "父さん{n}妖気(ようき)が!?",
-   "en": "",
+   "en": "Father, there's a yokai aura!",
    "cue": [
     "1:5DC 44/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "05:084",
    "jp": "な　なんじゃと{n}鬼太郎!?",
-   "en": "",
+   "en": "Wh-what did you say, Kitaro!?",
    "cue": [
     "1:5E8 44/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "05:085",
    "jp": "どうやら　この{n}『どうくつ』の中から…{n}妖気(ようき)を{n}感じます!!",
-   "en": "",
+   "en": "It seems to come from inside this cave...{p}I can sense the aura!!",
    "cue": [
     "1:5F4 44/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "05:086",
    "jp": "うむ~~…{n}しょうがないのう…{n}ここは　中に入って{n}調べるしかないのう~{n}入り口の前で　十字ボタンの{n}上を　おすんじゃ{n}そうすれば　中に{n}入れるんじゃよ{n}でも　鬼太郎{n}気をつけるんじゃぞ!",
-   "en": "",
+   "en": "Hmmm... Well, there's nothing for it...{p}We'll have to go inside and look into it.{p}Press up on the +Control Pad in front of the entrance.{p}That'll take you inside.{p}But, Kitaro, do be careful!",
    "cue": [
     "1:600 44/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "05:087",
    "jp": "はい　わかりました{n}父さん",
-   "en": "",
+   "en": "Yes, I understand, Father.",
    "cue": [
     "1:60C 44/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "05:088",
    "jp": "鬼太郎!{n}天火(てんか)じゃ!!{n}リモコンげたで{n}たおすんじゃ!",
-   "en": "",
+   "en": "Kitaro! It's Tenka!!{p}Bring it down with your Remote-Control Geta!",
    "cue": [
     "3:6E0 44/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "05:089",
    "jp": "はい　父さん!{n}{n}でも　父さんは　あぶないから{n}かくれていて　くださいね",
-   "en": "",
+   "en": "Yes, Father!{p}But please stay hidden, Father. It's dangerous.",
    "cue": [
     "3:6EC 44/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   }
  ]
 }

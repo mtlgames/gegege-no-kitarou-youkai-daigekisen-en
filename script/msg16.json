@@ -4,7 +4,7 @@
   {
    "id": "16:000",
    "jp": "ふぅ　やられちゃったな……{n}今度は　がんばろう!",
-   "en": "",
+   "en": "Phew... They got me...{p}I'll do better next time!",
    "cue": [
     "0:CF0 43/1",
     "1:135C 43/1",
@@ -146,12 +146,13 @@
     "137:42B4 43/1",
     "138:854 43/1",
     "139:173C 43/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "16:001",
    "jp": "今度は　負けないぞ!",
-   "en": "",
+   "en": "I won't lose this time!",
    "cue": [
     "0:D1C 141/1",
     "1:1388 141/1",
@@ -293,447 +294,503 @@
     "137:42E0 141/1",
     "138:880 141/1",
     "139:1768 141/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "16:002",
    "jp": "おや?　これって{n}たしか…『サイダー』だよね?{n}ちゃわんぶろに　使えそうだ{n}父さん　よろこぶぞ!",
-   "en": "",
+   "en": "Hm? If I'm not mistaken, this is... Soda Pop, isn't it?{p}It should work in a Teacup Bath. Father will be so happy!",
    "cue": [
     "57:89C 43/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "16:003",
    "jp": "あれ?　これは……{n}『ウーロン茶』だよね?{n}ちゃわんぶろに使ったら{n}父さん　よろこんでくれるかな?",
-   "en": "",
+   "en": "Huh? This is... Oolong Tea, isn't it?{p}If I use it in a Teacup Bath, will Father like it?",
    "cue": [
     "78:D04 43/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "16:004",
    "jp": "お!　こんな所に{n}『アールグレイ』があったぞ!{n}ちゃわんぶろに使ったら{n}父さんも　きっとよろこぶぞ!",
-   "en": "",
+   "en": "Oh! Earl Grey, in a place like this!{p}If I use it in a Teacup Bath, Father's sure to be happy!",
    "cue": [
     "57:7E8 43/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "16:005",
    "jp": "あれ?　これは……{n}『ダージリン』だよね?{n}ちゃわんぶろに使ったら{n}父さん　よろこんでくれるかな?",
-   "en": "",
+   "en": "Huh? This is... Darjeeling, isn't it?{p}If I use it in a Teacup Bath, will Father like it?",
    "cue": [
     "64:E6C 43/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "16:006",
    "jp": "あれ?　これは……{n}『ブレンドコーヒー』だよね?{n}これを　ちゃわんぶろにしたら{n}父さん　よろこぶかな?",
-   "en": "",
+   "en": "Huh? This is... Blended Coffee, isn't it?{p}If I make a Teacup Bath with it, will Father be happy?",
    "cue": [
     "62:1124 43/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "16:007",
    "jp": "あ!　こんな所に{n}『ミルク』があったよ!!{n}これを　ちゃわんぶろにしたら{n}父さん　よろこぶかな?",
-   "en": "",
+   "en": "Oh! Milk, in a place like this!!{p}If I make a Teacup Bath with it, will Father be happy?",
    "cue": [
     "2:62C 43/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "16:008",
    "jp": "これは…『大ぎんじょう』{n}だね!!!{n}ちゃわんぶろに使ったら{n}父さんも　きっとよろこぶぞ!",
-   "en": "",
+   "en": "This is... Premium Sake!!!{p}If I use it in a Teacup Bath, Father's sure to be happy!",
    "cue": [
     "16:11C0 43/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "16:009",
    "jp": "おや?　これは{n}たしか…『ビール』だね{n}これを　ちゃわんぶろにしたら{n}父さん　よろこんでくれるかな?",
-   "en": "",
+   "en": "Hm? If I'm not mistaken, this is... Beer.{p}If I make a Teacup Bath with it, will Father like it?",
    "cue": [
     "103:DF0 43/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "16:010",
    "jp": "あれ?　これは……{n}『赤ワイン』だよね!?{n}これを　ちゃわんぶろにしたら{n}父さん　よろこんでくれるかな?",
-   "en": "",
+   "en": "Huh? This is... Red Wine, isn't it!?{p}If I make a Teacup Bath with it, will Father like it?",
    "cue": [
     "20:D2C 43/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "16:011",
    "jp": "おや?　これは……{n}たしか…『白ワイン』だね{n}これを　ちゃわんぶろにしたら{n}父さん　よろこんでくれるかな?",
-   "en": "",
+   "en": "Hm? If I'm not mistaken, this is... White Wine.{p}If I make a Teacup Bath with it, will Father like it?",
    "cue": [
     "27:CCC 43/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "16:012",
    "jp": "あれ?　これって……{n}『高級ワイン』じゃないかな?{n}ちゃわんぶろに使ったら{n}父さんも　きっとよろこぶぞ!",
-   "en": "",
+   "en": "Huh? Could this be... Fine Wine?{p}If I use it in a Teacup Bath, Father's sure to be happy!",
    "cue": [
     "105:D5C 43/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "16:013",
    "jp": "ん!?　こんな所に{n}『おんせん水』があったぞ!{n}これを　ちゃわんぶろにしたら{n}父さん　よろこぶぞ!",
-   "en": "",
+   "en": "Hm!? Hot Spring Water, in a place like this!{p}If I make a Teacup Bath with it, Father will be so happy!",
    "cue": [
     "31:C9C 43/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "16:014",
    "jp": "あ!　こんな所に{n}『名水いわしみず』があったよ!{n}これを　ちゃわんぶろにしたら{n}父さん　よろこぶね!",
-   "en": "",
+   "en": "Oh! Pure Spring Water, in a place like this!{p}If I make a Teacup Bath with it, Father will be happy!",
    "cue": [
     "29:1368 43/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "16:015",
    "jp": "ん!?　これって……{n}『ウィスキー』じゃないかな?{n}これを　ちゃわんぶろにしたら{n}父さん　きっとよろこぶね!",
-   "en": "",
+   "en": "Hm!? Could this be... Whisky?{p}If I make a Teacup Bath with it, Father's sure to be happy!",
    "cue": [
     "47:F8C 43/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "16:016",
    "jp": "おや?　これは{n}たしか…『ゆず湯のもと』だね{n}これを　ちゃわんぶろにしたら{n}父さん　よろこんでくれるかな?",
-   "en": "",
+   "en": "Hm? If I'm not mistaken, this is... Yuzu Bath Salts.{p}If I make a Teacup Bath with it, will Father like it?",
    "cue": [
     "9:87C 43/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "16:017",
    "jp": "おや?　これは　たしか…{n}『しょうぶ湯のもと』だね{n}これを　ちゃわんぶろにしたら{n}父さん　よろこんでくれるかな?",
-   "en": "",
+   "en": "Hm? If I'm not mistaken, this is... Iris Bath Salts.{p}If I make a Teacup Bath with it, will Father like it?",
    "cue": [
     "94:D04 43/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "16:018",
    "jp": "おっと!　こ　これは…!!{n}『あおじる』じゃないか!{n}これを　ちゃわんぶろにしても{n}父さん　だいじょうぶかな?",
-   "en": "",
+   "en": "Whoa! Th-this is...!! It's Aojiru, that bitter green juice!{p}If I make a Teacup Bath with it, will Father be all right?",
    "cue": [
     "49:A24 43/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "16:019",
    "jp": "おや?　これは　たしか…{n}『オレンジジュース』だね{n}これを　ちゃわんぶろにしたら{n}父さん　よろこんでくれるかな?",
-   "en": "",
+   "en": "Hm? If I'm not mistaken, this is... Orange Juice.{p}If I make a Teacup Bath with it, will Father like it?",
    "cue": [
     "81:98C 43/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "16:020",
    "jp": "おや?　これって{n}『リンゴジュース』だよね?{n}これを　ちゃわんぶろにしたら{n}父さん　よろこんでくれるかな?",
-   "en": "",
+   "en": "Hm? This is... Apple Juice, isn't it?{p}If I make a Teacup Bath with it, will Father like it?",
    "cue": [
     "96:7D4 43/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "16:021",
    "jp": "おや?　これは父さんが{n}ちゃわんぶろに入ってる絵だ{n}これって　たぶん　ココンに{n}入るページだね…{n}家に帰って　ココンを{n}調べてみよう!!",
-   "en": "",
+   "en": "Hm? This is a picture of Father in his Teacup Bath.{p}It's probably a page for the Encyclopedia...{p}I'll go home and check the Encyclopedia!!",
    "cue": [
     "2:6F0 43/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "16:022",
    "jp": "ん?　これはココンの{n}父さんのページだね{n}家に帰って　ココンを{n}調べてみよう!!",
-   "en": "",
+   "en": "Hm? This is Father's page of the Encyclopedia.{p}I'll go home and look it up in the Encyclopedia!!",
    "cue": [
     "1:B00 43/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "16:023",
    "jp": "おや?　これはココンの{n}『ネコ娘』のページだね{n}家に帰って　ココンを{n}調べてみよう!!",
-   "en": "",
+   "en": "Hm? This is Neko Musume's page of the Encyclopedia.{p}I'll go home and look it up in the Encyclopedia!!",
    "cue": [
     "105:E10 43/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "16:024",
    "jp": "おや?　『ネコ娘』が{n}キャンギャルの服を着た絵だ{n}家に帰って　ココンを{n}調べてみよう!!",
-   "en": "",
+   "en": "Hm? It's a picture of Neko Musume in her promo girl outfit.{p}I'll go home and look it up in the Encyclopedia!!",
    "cue": [
     "16:1274 43/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "16:025",
    "jp": "おや?　『ネコ娘』が{n}エプロンを着た絵だ{n}家に帰って　ココンを{n}調べてみよう!!",
-   "en": "",
+   "en": "Hm? It's a picture of Neko Musume in her apron.{p}I'll go home and look it up in the Encyclopedia!!",
    "cue": [
     "37:F38 43/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "16:026",
    "jp": "おや?　『ネコ娘』が{n}けいび員の服を着た絵だ{n}家に帰って　ココンを{n}調べてみよう!!",
-   "en": "",
+   "en": "Hm? It's a picture of Neko Musume in her security guard uniform.{p}I'll go home and look it up in the Encyclopedia!!",
    "cue": [
     "56:CE8 43/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "16:027",
    "jp": "おや?　『ネコ娘』が{n}ウェイトレスの服を着た絵だ{n}家に帰って　ココンを{n}調べてみよう!!",
-   "en": "",
+   "en": "Hm? It's a picture of Neko Musume in her waitress uniform.{p}I'll go home and look it up in the Encyclopedia!!",
    "cue": [
     "79:12DC 43/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "16:028",
    "jp": "おや?　これはココンの{n}『ねずみ男』のページだね{n}家に帰って　ココンを{n}調べてみよう!!",
-   "en": "",
+   "en": "Hm? This is Nezumi Otoko's page of the Encyclopedia.{p}I'll go home and look it up in the Encyclopedia!!",
    "cue": [
     "24:B90 43/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "16:029",
    "jp": "おや?　『ねずみ男』が{n}スーツを着た絵だ{n}家に帰って　ココンを{n}調べてみよう!!",
-   "en": "",
+   "en": "Hm? It's a picture of Nezumi Otoko in a suit.{p}I'll go home and look it up in the Encyclopedia!!",
    "cue": [
     "12:DD4 43/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "16:030",
    "jp": "おや?　これはココンの{n}『砂かけ』のページだね{n}家に帰って　ココンを{n}調べてみよう!!",
-   "en": "",
+   "en": "Hm? This is Sunakake's page of the Encyclopedia.{p}I'll go home and look it up in the Encyclopedia!!",
    "cue": [
     "73:FA8 43/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "16:031",
    "jp": "おや?　これはココンの{n}『子泣き』のページだね{n}家に帰って　ココンを{n}調べてみよう!!",
-   "en": "",
+   "en": "Hm? This is Konaki's page of the Encyclopedia.{p}I'll go home and look it up in the Encyclopedia!!",
    "cue": [
     "89:C3C 43/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "16:032",
    "jp": "おや?　これはココンの{n}『一反もめん』のページだね{n}家に帰って　ココンを{n}調べてみよう!!",
-   "en": "",
+   "en": "Hm? This is Ittan Momen's page of the Encyclopedia.{p}I'll go home and look it up in the Encyclopedia!!",
    "cue": [
     "41:AEC 43/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "16:033",
    "jp": "おや?　これはココンの{n}『ぬりかべ』のページだね{n}家に帰って　ココンを{n}調べてみよう!!",
-   "en": "",
+   "en": "Hm? This is Nurikabe's page of the Encyclopedia.{p}I'll go home and look it up in the Encyclopedia!!",
    "cue": [
     "65:C94 43/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "16:034",
    "jp": "おっと!　これはココンの{n}『油すまし』のページだね{n}家に帰って　ココンを{n}調べてみよう!!",
-   "en": "",
+   "en": "Whoa! This is Aburasumashi's page of the Encyclopedia.{p}I'll go home and look it up in the Encyclopedia!!",
    "cue": [
     "51:CC4 43/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "16:035",
    "jp": "おっと!　これはココンの{n}『大化けガラス』のページだね{n}家に帰って　ココンを{n}調べてみよう!!",
-   "en": "",
+   "en": "Whoa! This is Obakegarasu's page of the Encyclopedia.{p}I'll go home and look it up in the Encyclopedia!!",
    "cue": [
     "38:C38 43/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "16:036",
    "jp": "おっと!　これはココンの{n}『かさばけ』のページだね{n}家に帰って　ココンを{n}調べてみよう!!",
-   "en": "",
+   "en": "Whoa! This is Kasabake's page of the Encyclopedia.{p}I'll go home and look it up in the Encyclopedia!!",
    "cue": [
     "88:EA4 43/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "16:037",
    "jp": "おっと!　これはココンの{n}『かわうそ』のページだね{n}家に帰って　ココンを{n}調べてみよう!!",
-   "en": "",
+   "en": "Whoa! This is Kawauso's page of the Encyclopedia.{p}I'll go home and look it up in the Encyclopedia!!",
    "cue": [
     "45:ACC 43/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "16:038",
    "jp": "おっと!　これはココンの{n}『ざしきわらし』のページだね{n}家に帰って　ココンを{n}調べてみよう!!",
-   "en": "",
+   "en": "Whoa! This is Zashiki-Warashi's page of the Encyclopedia.{p}I'll go home and look it up in the Encyclopedia!!",
    "cue": [
     "68:B50 43/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "16:039",
    "jp": "おっと!　これはココンの{n}『よぶ子』のページだね{n}家に帰って　ココンを{n}調べてみよう!!",
-   "en": "",
+   "en": "Whoa! This is Yobuko's page of the Encyclopedia.{p}I'll go home and look it up in the Encyclopedia!!",
    "cue": [
     "21:9D4 43/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "16:040",
    "jp": "おっと!　これはココンの{n}『ろくろ首』のページだね{n}家に帰って　ココンを{n}調べてみよう!!",
-   "en": "",
+   "en": "Whoa! This is Rokurokubi's page of the Encyclopedia.{p}I'll go home and look it up in the Encyclopedia!!",
    "cue": [
     "101:F00 43/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "16:041",
    "jp": "お　鬼太郎{n}帰ってきたの~",
-   "en": "",
+   "en": "Ah, Kitaro, my boy! Home at last!",
    "cue": [
     "137:32AC 44/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "16:042",
    "jp": "ただいま　父さん{n}{n}あれ?　ネコ娘?{n}バイトは　終わったのかい?",
-   "en": "",
+   "en": "I'm home, Father.{p}Huh? Neko Musume? Are you done with your job for today?",
    "cue": [
     "137:32B8 44/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "16:043",
    "jp": "鬼太郎を{n}待ってたのよ~{n}ね~　親父さん!",
-   "en": "",
+   "en": "I've been waiting for you, Kitaro!{p}Right, Oyaji-san?",
    "cue": [
     "137:32DC 53/0"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "16:044",
    "jp": "うむ　そうじゃぞ{n}鬼太郎{n}わしらは　待っとったんじゃよ",
-   "en": "",
+   "en": "Indeed we have, Kitaro, my boy! We've been waiting for you!",
    "cue": [
     "137:3300 44/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "16:045",
    "jp": "それじゃあ{n}親父さん{n}さっそく　始めましょう!",
-   "en": "",
+   "en": "Okay, then! Oyaji-san, let's get started!",
    "cue": [
     "137:3324 53/0"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "16:046",
    "jp": "うむ　始めるとするかのう~",
-   "en": "",
+   "en": "Yes, yes, let us begin!",
    "cue": [
     "137:3348 44/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "16:047",
    "jp": "えっ　始めるって{n}何を　始めるんですか?",
-   "en": "",
+   "en": "Huh? Begin? Begin what?",
    "cue": [
     "137:3354 44/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "16:048",
    "jp": "き~た~ろ~う~~!{n}{n}おめでとうッッ♪♪♪",
-   "en": "",
+   "en": "Kiii-taaa-rooo!!{p}CONGRATULATIONS!! ♪♪♪",
    "cue": [
     "137:3378 53/0"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "16:049",
    "jp": "さすが　鬼太郎ね~",
-   "en": "",
+   "en": "That's Kitaro for you!",
    "cue": [
     "137:340C 53/0"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "16:050",
    "jp": "うむ　うむ{n}わしも　はなが高いの~",
-   "en": "",
+   "en": "Yes, yes, indeed! I'm one proud father!",
    "cue": [
     "137:3430 44/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "16:051",
    "jp": "あの~……{n}父さん　ネコ娘…{n}ぼくには　よく{n}わからないんだけど…{n}何が　そんなに{n}めでたいんですか?",
-   "en": "",
+   "en": "Ummm...{p}Father, Neko Musume...{p}I don't really know what's going on...{p}What is there to congratulate me for?",
    "cue": [
     "137:343C 44/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "16:052",
    "jp": "なんじゃ　鬼太郎…{n}気づいて　おらんのか?{n}ま~　そういうもんかも{n}しれんの~{n}自分のえらさは　自分では{n}わからんもんじゃ",
-   "en": "",
+   "en": "What's this, Kitaro...? Haven't you noticed?{p}Well, maybe that's just how it goes...{p}One never sees one's own greatness, indeed.",
    "cue": [
     "137:3448 44/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "16:053",
    "jp": "も~　鬼太郎ってば{n}ほんとに　しょうがないわね~{n}鬼太郎は　ココンずかんを{n}かんせいさせたの{n}さらに　ちゃわんぶろの{n}ソザイも　ぜんぶ集めたのよ!{n}しかも　それだけじゃ{n}ないのよ!!!!{n}今　起きている全てのじけんも{n}かいけつしちゃったのよ!{n}ゲームでいうところの{n}フルコンプリートってヤツよ!{n}これを　いわわなくて{n}何を　いわうのよ!!!!",
-   "en": "",
+   "en": "Oh, Kitaro! You're really hopeless, you know that?{p}You completed the Encyclopedia, Kitaro!{p}On top of that, you collected every last ingredient for the Teacup Bath!{p}And that's not all!!!!{p}You even solved every single case that's going on!{p}In game terms, that's what they call 100% completion!{p}If we don't celebrate THIS, what DO we celebrate!?!?",
    "cue": [
     "137:346C 53/0"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "16:054",
    "jp": "あ~　なるほど{n}そういうことだったんですね{n}じゃあ　これで{n}ぼくも　安心して…{n}ひるねができますね{n}よかった~",
-   "en": "",
+   "en": "Ohh, I see. So that's what this is about.{p}So now I can finally relax and...{p}...take my naps in peace.{p}What a relief!",
    "cue": [
     "137:3478 53/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "16:055",
    "jp": "!!!!!!!!!!!!",
-   "en": "",
+   "en": "!!!!!!!!!!!!",
    "cue": [
     "137:3490 53/0"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "16:056",
    "jp": "ホォッホォッホォッホォッ{n}ホォッホォッホォッ{n}さすがは　わしの{n}息子じゃの~~~",
-   "en": "",
+   "en": "Ho ho ho ho ho!{n}Ho ho ho!{p}That's my son for you!",
    "cue": [
     "137:34B8 44/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   }
  ]
 }

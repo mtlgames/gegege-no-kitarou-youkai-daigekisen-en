@@ -3,7 +3,7 @@
 script/msgNN.json = MSG.PAK entry NN: {"end": terminator of its strings, "entries": [{"id": "NN:NNN", "jp", "en"}]}.
 script/banner.json = the title in the NDS menu (the same text in all 6 language slots).
 jp/en use the text form of msg.py without the terminator. An empty en builds the Japanese. Running it again refreshes
-everything but en.
+everything but en and speaker (who says a line: worked out by hand in phase 6, for the reviewers).
 
 cue (dialogue): every place a script says the line, as "script:offset actor/position", in the order of the script files.
 Actor = first argument of the last opcode 0x79 (the sprite that talks), position = second argument of 0x7A. Two
@@ -103,7 +103,7 @@ if __name__ == "__main__":
         for e in doc["entries"]:
             if e["id"] in old:
                 assert old[e["id"]]["jp"] == e["jp"], e["id"]
-                e["en"] = old[e["id"]]["en"]
+                e.update({k: old[e["id"]][k] for k in ("en", "speaker") if k in old[e["id"]]})
         total += len(doc["entries"])
         (SCRIPT / name).write_text(json.dumps(doc, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
     print(f"{total} strings in {SCRIPT.relative_to(pak.ROOT)}")

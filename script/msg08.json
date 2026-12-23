@@ -4,162 +4,182 @@
   {
    "id": "08:000",
    "jp": "あっ　鬼太郎!?",
-   "en": "",
+   "en": "Oh, Kitaro!?",
    "cue": [
     "13:394 47/2"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "08:001",
    "jp": "やあ　ネコ娘{n}ここで　バイトしてたんだ",
-   "en": "",
+   "en": "Oh, hi, Neko Musume. So this is where you work now.",
    "cue": [
     "13:3A0 47/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "08:002",
    "jp": "うん　そうなんだけど{n}お客さん　ぜんぜんなのよ~{n}で　鬼太郎は　何しに{n}ここに来たの?",
-   "en": "",
+   "en": "Yeah, it is, but there are hardly any customers...{p}So, Kitaro, what are you doing here?",
    "cue": [
     "13:3AC 47/2"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "08:003",
    "jp": "ここらへんに　ねずみ男が{n}いるらしいんだけど…{n}ネコ娘　しらない?",
-   "en": "",
+   "en": "I heard Nezumi Otoko's somewhere around here...{p}You wouldn't happen to know, would you, Neko Musume?",
    "cue": [
     "13:3B8 47/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "08:004",
    "jp": "ねずみ男!?{n}{n}アイツ　やっぱり{n}何か　たくらんでたんだ!",
-   "en": "",
+   "en": "Nezumi Otoko!?{p}I KNEW he was up to something!",
    "cue": [
     "13:3C4 47/2"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "08:005",
    "jp": "え?　ネコ娘{n}何かしってるのかい?",
-   "en": "",
+   "en": "Huh? Do you know something, Neko Musume?",
    "cue": [
     "13:3D0 47/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "08:006",
    "jp": "だって　アイツ{n}しゅみの悪い服を　着て…{n}この先のビルに{n}入って　行ったのよ!{n}怪しいと思って{n}後を　つけたんだけど…{n}とちゅうで　みうしなって{n}帰ってきちゃったのよ…",
-   "en": "",
+   "en": "Well, he had on these really tacky clothes...{p}...and he went into the building up ahead!{p}That looked fishy to me, so I followed him...{p}...but I lost him halfway through and came back...",
    "cue": [
     "13:3DC 47/2"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "08:007",
    "jp": "そうなんだ……{n}ねずみ男のヤツ…",
-   "en": "",
+   "en": "I see... That Nezumi Otoko...",
    "cue": [
     "13:3E8 47/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "08:008",
    "jp": "あっそうだ!　鬼太郎!!{n}{n}ねずみ男を　さがすんだったら{n}よいほうほうがあるわ!{n}わたし　めじるしを{n}つけておいたから…{n}その後を　たどったら{n}いいんじゃない?{n}鬼太郎なら　アイツを{n}見つけられると思うの!",
-   "en": "",
+   "en": "Oh, I know! Kitaro!!{p}If you're looking for Nezumi Otoko, I've got just the thing!{p}I left marks along the way...{p}Why don't you follow those?{p}I bet you can find him, Kitaro!",
    "cue": [
     "13:3F4 47/2"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "08:009",
    "jp": "う~~ん　わかった{n}ネコ娘{n}やってみるよ{n}ありがとう!",
-   "en": "",
+   "en": "Hmm... All right, Neko Musume.{p}I'll give it a try. Thanks!",
    "cue": [
     "13:400 47/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "08:010",
    "jp": "ビルの中は　かなり{n}やばそうな感じだから…{n}気を　つけてね…{n}{n}あっ　鬼太郎{n}出かける前に…{n}わたしが　元気になるように{n}おうえんして　あげるね!",
-   "en": "",
+   "en": "That building looks pretty dangerous inside...{p}...so be careful, okay...?{p}Oh, Kitaro, before you go...{p}...I'll give you a cheer to pep you up!",
    "cue": [
     "13:40C 47/2"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "08:011",
    "jp": "う　うん　いつも{n}ありがとう…ネコ娘",
-   "en": "",
+   "en": "S-sure... Thanks, as always, Neko Musume.",
    "cue": [
     "13:418 47/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "08:012",
    "jp": "まかせておいて!{n}じゃあ　行くわよ!!",
-   "en": "",
+   "en": "Leave it to me! Okay, here goes!!",
    "cue": [
     "13:424 47/2"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "08:013",
    "jp": "あれ?{n}鬼太郎どうしたの?{n}もしかして　この服に{n}みとれちゃった?",
-   "en": "",
+   "en": "Huh? What's wrong, Kitaro?{p}Could it be that you can't take your eyes off my outfit?",
    "cue": [
     "13:5AC 47/2"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "08:014",
    "jp": "え?　ああ　いや{n}そうじゃなくて…{n}ねんのため　もう一度{n}ねずみ男のいる所を…{n}かくにんしようと思ってね",
-   "en": "",
+   "en": "Huh? Oh, no, it's not that...{p}I just wanted to double-check...{p}...where Nezumi Otoko is.",
    "cue": [
     "13:5B8 47/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "08:015",
    "jp": "なーんだ!　この服{n}じしん　あったんだけどな~",
-   "en": "",
+   "en": "Awww! And here I was so sure about this outfit...",
    "cue": [
     "13:5C4 47/2"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "08:016",
    "jp": "えぇっと　ねずみ男が{n}出入りしている所は…{n}この先のビルだったよね?",
-   "en": "",
+   "en": "Umm, so the place Nezumi Otoko keeps going in and out of...{p}...is the building up ahead, right?",
    "cue": [
     "13:5D0 47/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "08:017",
    "jp": "そうそう!{n}でも　気をつけた方がいいわ{n}あそこ　なんだかヘンなの…{n}正面の入り口は　開かないし…{n}どうしても　ねずみ男を{n}見つけたいなら…{n}わたしがつけた　やじるしを{n}さがして　進むといいわ…",
-   "en": "",
+   "en": "Yep, that's the one!{p}But you'd better be careful. Something's odd about that place...{p}The front entrance won't open...{p}If you really want to find Nezumi Otoko...{p}...look for the arrows I left, and follow them...",
    "cue": [
     "13:5DC 47/2"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "08:018",
    "jp": "そうだったね{n}ありがとう　ネコ娘{n}うーん　でも{n}ねずみ男のヤツ{n}そんな所で　何を{n}しているんだ…",
-   "en": "",
+   "en": "Oh, that's right. Thanks, Neko Musume.{p}Hmm... But what could Nezumi Otoko be doing in there...?",
    "cue": [
     "13:5E8 47/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "08:019",
    "jp": "そんなの{n}いつものことじゃない!{n}あ　そうだ!{n}鬼太郎~!!{n}また　おうえんしてあげる!",
-   "en": "",
+   "en": "Oh, isn't he always up to something!?{p}Oh, I know!{p}Kitarooo!! I'll cheer you on again!",
    "cue": [
     "13:5F4 47/2"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "08:020",
@@ -179,346 +199,389 @@
   {
    "id": "08:023",
    "jp": "うむ?{n}お前は……鬼太郎か!?",
-   "en": "",
+   "en": "Hrm? You there... Are you Kitaro!?",
    "cue": [
     "125:174 3C/1"
-   ]
+   ],
+   "speaker": "Gashadokuro"
   },
   {
    "id": "08:024",
    "jp": "お　お前は……　{n}『がしゃどくろ』!!!{n}なぜ　こんな所にいるんだ!?",
-   "en": "",
+   "en": "Y-you're... Gashadokuro!!!{p}What are you doing in a place like this!?",
    "cue": [
     "125:198 141/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "08:025",
    "jp": "お前を　たおすために{n}よみがえったのよ!!{n}さあ　おとなしく{n}わしに　食われるんじゃ!{n}お前の妖力(ようりょく)を{n}手に入れれば…{n}わしは　自由になれるのだ!",
-   "en": "",
+   "en": "I have come back to life to defeat you!!{p}Now be a good boy and let me eat you!{p}Once your yokai power is mine...{p}...I shall be free!",
    "cue": [
     "125:1BC 3C/1"
-   ]
+   ],
+   "speaker": "Gashadokuro"
   },
   {
    "id": "08:026",
    "jp": "そうは　させないぞ!{n}『がしゃどくろ』!!",
-   "en": "",
+   "en": "I won't let you, Gashadokuro!!",
    "cue": [
     "125:1E0 141/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "08:027",
    "jp": "おい!　ねずみ男!!{n}しっかりしろ!!",
-   "en": "",
+   "en": "Hey! Nezumi Otoko!!{n}Pull yourself together!!",
    "cue": [
     "125:48C 141/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "08:028",
    "jp": "いててててて……{n}{n}…あれ?{n}鬼太郎じゃねーか……",
-   "en": "",
+   "en": "Owww-ow-ow-ow...{p}...Huh? Hey, if it ain't Kitaro...",
    "cue": [
     "125:50C 4B/2"
-   ]
+   ],
+   "speaker": "Nezumi Otoko"
   },
   {
    "id": "08:029",
    "jp": "気がついたかい?{n}ねずみ男?{n}お前　『がしゃどくろ』に{n}食べられていたんだよ",
-   "en": "",
+   "en": "Are you awake, Nezumi Otoko?{p}Gashadokuro had swallowed you whole!",
    "cue": [
     "125:518 4B/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "08:030",
    "jp": "!!!!!!!!!!{n}{n}……そ　そうだった!!!{n}{n}ここに　よびだされて{n}来てみたら…とつぜん…{n}『がしゃどくろ』のヤツが{n}おそいかかってきて……",
-   "en": "",
+   "en": "!!!!!!!!!!{p}...Th-that's right!!!{p}I got called out here, and I showed up, and then, outta nowhere...{p}...that Gashadokuro jumped me...",
    "cue": [
     "125:530 4B/2"
-   ]
+   ],
+   "speaker": "Nezumi Otoko"
   },
   {
    "id": "08:031",
    "jp": "ねずみ男　なんで{n}こんなことになったんだ?{n}正直に　本当のことを{n}話せよ!!!",
-   "en": "",
+   "en": "Nezumi Otoko, how did it come to this?{p}Be honest and tell me the truth!!!",
    "cue": [
     "125:540 4B/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "08:032",
    "jp": "じ　実はよ~　オレも{n}くわしい話は聞いてね~んだよ{n}ただ　またもうけ話があるから{n}来いって言われただけで…",
-   "en": "",
+   "en": "W-well, see... I dunno the details either.{p}Somebody just told me to come, 'cause there was another easy buck in it...",
    "cue": [
     "125:54C 4B/2"
-   ]
+   ],
+   "speaker": "Nezumi Otoko"
   },
   {
    "id": "08:033",
    "jp": "いったい　だれに言われて{n}ここに来たんだ?{n}正直に話せ!{n}ねずみ男!!{n}いったい　だれなんだ!?",
-   "en": "",
+   "en": "Who told you to come here?{p}Tell me the truth, Nezumi Otoko!!{p}Who on earth was it!?",
    "cue": [
     "125:558 4B/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "08:034",
    "jp": "『しゅのぼん』だよ……{n}{n}あいつが大金をくれるって{n}言うもんだから……",
-   "en": "",
+   "en": "It was Shunobon...{p}He said he'd gimme a pile of cash, so...",
    "cue": [
     "125:564 4B/2"
-   ]
+   ],
+   "speaker": "Nezumi Otoko"
   },
   {
    "id": "08:035",
    "jp": "『しゅのぼん』だって!?{n}{n}お前　あいつは{n}『ぬらりひょん』の手下だぞ!{n}そんなヤツの　たのみを{n}今まで　聞いていたのか!?",
-   "en": "",
+   "en": "Shunobon!?{p}Hey, he's one of Nurarihyon's men!{p}You've been doing favors for someone like that all this time!?",
    "cue": [
     "125:570 4B/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "08:036",
    "jp": "そ　そうなんだよ……{n}{n}オレもマズイな~って{n}思ったんだけどよ~…{n}スゲー大金を{n}つまれちまってさ~{n}それに目が{n}くらんじまったんだよ…{n}………　………{n}ちくしょう…{n}『しゅのぼん』のヤツ…{n}オレまで　だましやがって…{n}こうなったら　あいつら{n}ただじゃあ　すまさね~ぞ!{n}オレ　これから{n}『しゅのぼん』の所に行って…{n}『ぬらりひょん』の{n}たくらみを　さぐってくるぜ!{n}あいつらの　たくらみ{n}ぶっつぶして　やろーぜ{n}それで　今までのこと{n}チャラにしてくれよ~{n}な!　鬼太郎~…{n}たのむよ~…",
-   "en": "",
+   "en": "Y-yeah, I have...{p}I kinda figured it was a bad idea, too, but...{p}...he piled up this HUGE stack of cash...{p}...and I couldn't see past it...{p}... ...{p}Damn it all...{p}That Shunobon! He played me for a sucker, too...{p}I ain't lettin' those guys get away with it now!{p}I'm goin' straight to Shunobon...{p}...and I'm gonna sniff out what Nurarihyon's plottin'!{p}Let's smash up their little scheme!{p}And then we call it even for everything up to now, okay?{p}C'mon, Kitarooo... Pleeease...",
    "cue": [
     "125:57C 4B/2"
-   ]
+   ],
+   "speaker": "Nezumi Otoko"
   },
   {
    "id": "08:037",
    "jp": "………　………　………{n}………　………{n}………　………　………{n}………　………{n}わかったよ　ねずみ男{n}こんかいは　ゆるしてやるよ{n}でも　あんまり　むちゃは{n}するなよ",
-   "en": "",
+   "en": "... ... ...{p}... ...{p}... ... ...{p}... ...{p}All right, Nezumi Otoko. I'll forgive you this time.{p}But don't do anything too crazy.",
    "cue": [
     "125:5A0 43/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "08:038",
    "jp": "お前は　『がしゃどくろ』!{n}{n}…こいつは　目が弱点だったな{n}よし　いくぞーッ!!",
-   "en": "",
+   "en": "You're Gashadokuro!{p}...If I remember right, its eyes are its weak point.{p}All right, here I go!!",
    "cue": [
     "125:2B8 141/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "08:039",
    "jp": "お前が　鬼太郎か!{n}ひねりつぶしてくれる!",
-   "en": "",
+   "en": "So you are Kitaro! I shall crush you flat!",
    "cue": [
     "125:2DC 3C/1"
-   ]
+   ],
+   "speaker": "Gashadokuro"
   },
   {
    "id": "08:040",
    "jp": "ふう…なんとか{n}たおせたみたいだ!",
-   "en": "",
+   "en": "Phew... It looks like I managed to beat it!",
    "cue": [
     "125:6E4 43/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "08:041",
    "jp": "ん!?　何だろう?{n}何か　声が聞こえてくる……?{n}それに…{n}この妖気(ようき)は…?{n}いったい　何がいるんだ?",
-   "en": "",
+   "en": "Hm!? What's that? I can hear a voice...{p}And this yokai aura...? What could be here?",
    "cue": [
     "111:110 141/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "08:042",
    "jp": "今の妖怪は　たしか…{n}『いつまでん』!{n}すてられたゴミのおんねんが{n}妖怪になったんだっけ……{n}人間も　もう少しモノを大事に{n}使ってあげれば　いいのにな……",
-   "en": "",
+   "en": "That yokai just now... If I remember right, that was Itsumaden!{p}The grudges of thrown-out trash turned into a yokai, I think...{p}If only people took a little better care of their things...",
    "cue": [
     "111:214 43/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "08:043",
    "jp": "…ねずみ男を　あやつって{n}いたのは『しゅのぼん』でした{n}そして　『しゅのぼん』の{n}ウラには　たぶん…",
-   "en": "",
+   "en": "...The one pulling Nezumi Otoko's strings was Shunobon.{p}And behind Shunobon, there's probably...",
    "cue": [
     "137:E5C 44/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "08:044",
    "jp": "うむ　きっと{n}『ぬらりひょん』がいるの~",
-   "en": "",
+   "en": "Yes, it must be Nurarihyon...",
    "cue": [
     "137:E68 44/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "08:045",
    "jp": "『ぬらりひょん』と言えば{n}人間に悪さをしている…{n}妖怪たちの親玉じゃぞい!",
-   "en": "",
+   "en": "Nurarihyon, eh? Listen here...{p}He's the ringleader of all the yokai who make trouble for humans!",
    "cue": [
     "137:E8C 4D/0"
-   ]
+   ],
+   "speaker": "Sunakake Babaa"
   },
   {
    "id": "08:046",
    "jp": "『ぬらりひょん』が{n}ねずみ男を使って…{n}ぼくたちの　命をねらって{n}いたのは　なぜでしょう?",
-   "en": "",
+   "en": "Why would Nurarihyon use Nezumi Otoko...{p}...to try to take our lives?",
    "cue": [
     "137:E98 4D/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "08:047",
    "jp": "うーむ　わしらは{n}『ぬらりひょん』のたくらみを{n}何度も　つぶしてきた{n}からのう~……{n}また　ヤツのたくらみに{n}ワシらが　ジャマなんじゃろ…",
-   "en": "",
+   "en": "Hmm... We've foiled Nurarihyon's schemes time and time again...{p}No doubt we're in the way of another one of them...",
    "cue": [
     "137:EBC 44/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "08:048",
    "jp": "おーーーいっ!{n}た　たいへんだ　鬼太郎~!",
-   "en": "",
+   "en": "Heyyyyy! B-big trouble, Kitarooo!",
    "cue": [
     "137:F14 4B/2"
-   ]
+   ],
+   "speaker": "Nezumi Otoko"
   },
   {
    "id": "08:049",
    "jp": "どうしたんだ　ねずみ男!?",
-   "en": "",
+   "en": "What's wrong, Nezumi Otoko!?",
    "cue": [
     "137:1040 4B/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "08:050",
    "jp": "どうしたも　こうしたも!{n}一反もめんのヤツ…{n}『ぬらりひょん』に{n}つかまっちまってるんだよ!",
-   "en": "",
+   "en": "What ISN'T wrong!? Ittan Momen...{p}...got himself nabbed by Nurarihyon!",
    "cue": [
     "137:104C 4B/2"
-   ]
+   ],
+   "speaker": "Nezumi Otoko"
   },
   {
    "id": "08:051",
    "jp": "なんじゃと!?{n}一反もめんが……",
-   "en": "",
+   "en": "What!? Ittan Momen did...?",
    "cue": [
     "137:1070 44/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "08:052",
    "jp": "里(さと)帰りから{n}もどってくるとちゅうで…{n}つかまったらしいぜ!{n}{n}ヤツは　ぬらりひょんの{n}いる　ジュカイの…{n}遊園地(ゆうえんち)に{n}つかまっているらしいけど…{n}早く　助けないと{n}ヤバイぜ　鬼太郎!{n}横丁(よこちょう)で{n}ネコ娘に　会ったんで…{n}この話をしたら　もぐりこんで{n}みるって　言って…{n}先に　行っちまったよ!",
-   "en": "",
+   "en": "They grabbed him on his way back from visitin' home!{p}Word is, he's bein' held at Nurarihyon's place...{p}...the Amusement Park in the Sea of Trees...{p}If we don't bust him out quick, he's toast, Kitaro!{p}I ran into Neko Musume in the Alley...{p}...and when I told her, she said she'd sneak in there...{p}...and off she went, ahead of us!",
    "cue": [
     "137:107C 44/2"
-   ]
+   ],
+   "speaker": "Nezumi Otoko"
   },
   {
    "id": "08:053",
    "jp": "父さん　遊園地(ゆうえんち)へ{n}行ってきます!!",
-   "en": "",
+   "en": "Father, I'm off to the Amusement Park!!",
    "cue": [
     "137:10A0 141/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "08:054",
    "jp": "うむ~　じゃが{n}相手は　『ぬらりひょん』じゃ{n}鬼太郎!{n}気をつけるんじゃぞ!!",
-   "en": "",
+   "en": "Hmm... But you're up against Nurarihyon.{p}Kitaro! Take care, now!!",
    "cue": [
     "137:10AC 141/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "08:055",
    "jp": "ちょっと　待つんじゃ!{n}鬼太郎…{n}でかける前に　親父どのに{n}フロを　入れてやるんじゃ!{n}相手は『ぬらりひょん』{n}何が　あるかわからん!",
-   "en": "",
+   "en": "Hold on a minute, Kitaro...{p}Before you leave, make a bath for Oyaji-dono!{p}You're up against Nurarihyon. Who knows what might happen!",
    "cue": [
     "137:10D0 4D/0"
-   ]
+   ],
+   "speaker": "Sunakake Babaa"
   },
   {
    "id": "08:056",
    "jp": "そうじゃの~{n}相手は『ぬらりひょん』{n}ねんには　ねんを{n}入れた方が　いいの~{n}ここは　フロを入れて{n}もらうとするかの…",
-   "en": "",
+   "en": "That's true. With Nurarihyon, you can't be too careful.{p}Perhaps I'll have you make me a bath now...",
    "cue": [
     "137:110C 43/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "08:057",
    "jp": "わかりました　父さん{n}{n}じゃあ　どんな　おフロに{n}しましょうか?{n}ちょっと　まよいますね…",
-   "en": "",
+   "en": "All right, Father.{p}What kind of bath shall we make, then? It's hard to choose...",
    "cue": [
     "137:1118 43/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "08:058",
    "jp": "よ~　鬼太郎!{n}{n}オレ様の助けが{n}ひつようなんじゃないの?",
-   "en": "",
+   "en": "Heyyy, Kitaro!{p}Couldn't ya use a hand from yours truly?",
    "cue": [
     "16:F60 4B/1"
-   ]
+   ],
+   "speaker": "Nezumi Otoko"
   },
   {
    "id": "08:059",
    "jp": "鬼太郎~　ビックリしただろう?{n}じゃあ　オレは帰るぜ!{n}あばよ~~!!!",
-   "en": "",
+   "en": "Kitarooo! Gave ya a scare, didn't I?{p}Welp, I'm outta here! See yaaa!!!",
    "cue": [
     "16:1088 4B/1"
-   ]
+   ],
+   "speaker": "Nezumi Otoko"
   },
   {
    "id": "08:060",
    "jp": "鬼太郎{n}おれの上に　乗るといい…",
-   "en": "",
+   "en": "Kitaro... Climb on top of me...",
    "cue": [
     "18:CC0 50/1"
-   ]
+   ],
+   "speaker": "Nurikabe"
   },
   {
    "id": "08:061",
    "jp": "鬼太郎……がんばれよ………",
-   "en": "",
+   "en": "Kitaro... Good luck...",
    "cue": [
     "18:E40 50/1"
-   ]
+   ],
+   "speaker": "Nurikabe"
   },
   {
    "id": "08:062",
    "jp": "やったッ!!{n}『がしゃどくろ』をたおしたぞ!",
-   "en": "",
+   "en": "I did it!! I beat Gashadokuro!",
    "cue": [
     "125:9A4 44/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "08:063",
    "jp": "鬼太郎{n}なかなか　いい調子じゃぞ!",
-   "en": "",
+   "en": "You're doing quite well, Kitaro, my boy!",
    "cue": [
     "125:9B0 44/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "08:064",
    "jp": "『がしゃどくろ』!{n}おとなしくするんだ!",
-   "en": "",
+   "en": "Gashadokuro! That's enough!",
    "cue": [
     "125:7C0 141/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "08:065",
    "jp": "鬼太郎め!{n}ひねりつぶしてくれるわ!!",
-   "en": "",
+   "en": "Curse you, Kitaro! I shall crush you flat!!",
    "cue": [
     "125:7E4 3C/1"
-   ]
+   ],
+   "speaker": "Gashadokuro"
   }
  ]
 }

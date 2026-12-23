@@ -4,523 +4,588 @@
   {
    "id": "09:000",
    "jp": "あっ…　鬼太郎!{n}よかった……{n}ちゃんと　わたしのつけた{n}めじるしを　たどれた?",
-   "en": "",
+   "en": "Oh... Kitaro! Thank goodness...{p}So you found your way by the marks I left?",
    "cue": [
     "77:4AC 4A/2"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "09:001",
    "jp": "やっぱり　ネコ娘が{n}つけておいてくれたんだ{n}助かったよ{n}ありがとう　ネコ娘!",
-   "en": "",
+   "en": "I knew it was you who left them, Neko Musume.{p}You're a lifesaver. Thank you!",
    "cue": [
     "77:4B8 4A/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "09:002",
    "jp": "うふふ~　まかせて!{n}{n}『ぬらりひょん』のことも{n}バッチリよ!{n}この先の　見せもの小屋の{n}1番おくに　いるみたい{n}でも　一反もめんは{n}わからないの…{n}たぶん　この近くにつかまって{n}いると思うんだけど…",
-   "en": "",
+   "en": "Hee hee! Leave it to me!{p}I've got the scoop on Nurarihyon, too!{p}He seems to be at the very back of the sideshow tent up ahead.{p}But I don't know about Ittan Momen...{p}I think they're holding him somewhere near here, though...",
    "cue": [
     "77:4D4 4A/2"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "09:003",
    "jp": "うふふ~　まかせて!{n}{n}『ぬらりひょん』のことも{n}バッチリよ!{n}この先の　見せもの小屋の{n}1番おくに　いるみたい{n}でも　『ぬらりひょん』たちの{n}たくらみは　まだ…{n}はっきりしてないの……",
-   "en": "",
+   "en": "Hee hee! Leave it to me!{p}I've got the scoop on Nurarihyon, too!{p}He seems to be at the very back of the sideshow tent up ahead.{p}But as for what Nurarihyon and his gang are plotting...{p}...I'm still not sure...",
    "cue": [
     "77:4E8 4A/2"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "09:004",
    "jp": "そっか…{n}わかった…{n}じゃあ　ぼくは見せもの小屋に{n}行ってみるよ!",
-   "en": "",
+   "en": "I see... Got it...{p}Then I'll head for the sideshow tent!",
    "cue": [
     "77:4F4 4A/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "09:005",
    "jp": "あ　ちょっと　待って!{n}鬼太郎が勝てるように…{n}元気が出る　おまじないを{n}してあげるね!",
-   "en": "",
+   "en": "Oh, wait a second! So that you'll win, Kitaro...{p}...I'll cast a pep-you-up charm on you!",
    "cue": [
     "77:500 4A/2"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "09:006",
    "jp": "ありがとう　ネコ娘!!!",
-   "en": "",
+   "en": "Thank you, Neko Musume!!!",
    "cue": [
     "77:50C 4A/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "09:007",
    "jp": "がんばれ　がんばれ{n}鬼太郎!!!!!",
-   "en": "",
+   "en": "Go, go, Kitaro!!!!!",
    "cue": [
     "77:518 4A/2"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "09:008",
    "jp": "あれ…鬼太郎?{n}どうしたの?{n}もう少し　休んでいく?",
-   "en": "",
+   "en": "Huh... Kitaro? What's wrong?{p}Do you want to rest a little more?",
    "cue": [
     "77:6A0 4A/2"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "09:009",
    "jp": "そうだね　もう少しだけ{n}休んでから行くよ{n}ついでに　『ぬらりひょん』の{n}場所を　もう一度…{n}かくにんしようかな　",
-   "en": "",
+   "en": "Yeah, I'll rest just a bit more before I go.{p}And while I'm at it, maybe I should double-check where Nurarihyon is.",
    "cue": [
     "77:6AC 4A/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "09:010",
    "jp": "うふふ~　まかせて!{n}『ぬらりひょん』は…{n}この先の　見せもの小屋の{n}1番おくにいるみたいよ",
-   "en": "",
+   "en": "Hee hee! Leave it to me!{p}Nurarihyon seems to be...{p}...at the very back of the sideshow tent up ahead.",
    "cue": [
     "77:6B8 4A/2"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "09:011",
    "jp": "『ぬらりひょん』がいるのは{n}見せもの小屋だね?{n}よし　わかった!",
-   "en": "",
+   "en": "So Nurarihyon's in the sideshow tent. All right, got it!",
    "cue": [
     "77:6C4 4A/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "09:012",
    "jp": "それじゃあ{n}鬼太郎が勝てるように…{n}元気が出る　おまじないを{n}してあげるね!",
-   "en": "",
+   "en": "Okay! So that you'll win, Kitaro...{p}...I'll cast a pep-you-up charm on you!",
    "cue": [
     "77:6D0 4A/2"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "09:013",
    "jp": "ありがとう　ネコ娘!!!",
-   "en": "",
+   "en": "Thank you, Neko Musume!!!",
    "cue": [
     "77:6DC 4A/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "09:014",
    "jp": "……ん?　あそこに{n}だれか　いるぞ!{n}そこにいるのは{n}だれだ!?",
-   "en": "",
+   "en": "...Hm? There's somebody over there!{p}You there! Who are you!?",
    "cue": [
     "77:8DC 141/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "09:015",
    "jp": "げっ!　お　お前は{n}き　鬼太郎!?{n}『ぬらりひょん』様に{n}ほうこくしなきゃ!?",
-   "en": "",
+   "en": "Yikes! Y-you're... K-Kitaro!?{p}I've gotta report to Nurarihyon-sama!",
    "cue": [
     "77:930 56/1"
-   ]
+   ],
+   "speaker": "Shunobon"
   },
   {
    "id": "09:016",
    "jp": "お前は　『しゅのぼん』!{n}{n}待てーッ!!!!",
-   "en": "",
+   "en": "You're Shunobon!{n}Hold it!!!!",
    "cue": [
     "77:984 141/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "09:017",
    "jp": "よくここまで来たな　鬼太郎!{n}待っていたぞ!!",
-   "en": "",
+   "en": "You have done well to come this far, Kitaro! I was expecting you!!",
    "cue": [
     "128:178 3E/1"
-   ]
+   ],
+   "speaker": "Nurarihyon"
   },
   {
    "id": "09:018",
    "jp": "『ぬらりひょん』!{n}なぜ　ぼくたちをねらうんだ!{n}日本のしはいに　ぼくたちが{n}ジャマだからか!?",
-   "en": "",
+   "en": "Nurarihyon! Why are you after us!?{p}Are we in the way of your plans to rule Japan!?",
    "cue": [
     "128:19C 141/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "09:019",
    "jp": "そのとおりだ　鬼太郎!{n}{n}今　この国は　あるモノたちに{n}ねらわれているのだ!{n}それを　ふせぐには{n}この国の人間も妖怪も…{n}1つにまとめる　強い力が{n}ひつようなのだ!!{n}そう　わしの力が!!!{n}{n}わしの力による　しはいが{n}ひつようなのだ!!!",
-   "en": "",
+   "en": "Precisely, Kitaro!{p}At this very moment, certain forces have their sights set on this land!{p}To hold them off, a great power is needed...{p}...one that binds every human and yokai of this land together!!{p}Yes, MY power!!!{p}What this land needs is my rule, by my power!!!",
    "cue": [
     "128:1C0 3E/1"
-   ]
+   ],
+   "speaker": "Nurarihyon"
   },
   {
    "id": "09:020",
    "jp": "日本が　ねらわれている?{n}{n}………　………　………{n}………　………{n}もし　その話が　本当なら{n}みんなで力を　合わせて…{n}いっしょに　たたかえば{n}いいじゃないか!?{n}みんなで　力を合わせて{n}1つになれば!!{n}なぜ　力でしはいする{n}ひつようが　あるんだ!?",
-   "en": "",
+   "en": "Somebody has their sights on Japan?{p}... ... ...{p}... ...{p}If that story's true, then can't we all join forces...{p}...and fight them together!?{p}If we all join forces and become one!!{p}Why do you have to rule by force!?",
    "cue": [
     "128:1E4 141/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "09:021",
    "jp": "わたしと　お前のように…{n}{n}水とあぶらは　1つに{n}することはできん…{n}もし　できるとすれば{n}どちらかが　消えた時のみ!{n}力による　はいじょ!{n}力による　しはい!!{n}その力を持つ　わしが{n}ジャマとなる　お前を…{n}消そうとするのは　とうぜんの{n}ことじゃないかね?",
-   "en": "",
+   "en": "You and I are oil and water...{p}...and oil and water can never become one...{p}If ever they could, it would only be when one of them is gone!{p}Elimination by force! Rule by force!!{p}I hold that force, and you stand in my way...{p}Is it not natural that I should seek to erase you?",
    "cue": [
     "128:208 3E/1"
-   ]
+   ],
+   "speaker": "Nurarihyon"
   },
   {
    "id": "09:022",
    "jp": "本当に…{n}たたかうしかないのか!?{n}『ぬらりひょん』!!",
-   "en": "",
+   "en": "Do we really... have to fight!?{n}Nurarihyon!!",
    "cue": [
     "128:22C 141/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "09:023",
    "jp": "お　おのれ　鬼太郎……{n}{n}こ　このままでは{n}この国は……",
-   "en": "",
+   "en": "C-curse you, Kitaro...{p}A-at this rate, this land will be...",
    "cue": [
     "128:5D0 3E/1"
-   ]
+   ],
+   "speaker": "Nurarihyon"
   },
   {
    "id": "09:024",
    "jp": "『ぬらりひょん』……",
-   "en": "",
+   "en": "Nurarihyon...",
    "cue": [
     "128:5F4 43/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "09:025",
    "jp": "鬼太郎~!",
-   "en": "",
+   "en": "Kitarooo!",
    "cue": [
     "128:624 46/2"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "09:026",
    "jp": "鬼太郎ど~~ん!!",
-   "en": "",
+   "en": "Kitaro-dooon!!",
    "cue": [
     "128:648 4F/2"
-   ]
+   ],
+   "speaker": "Ittan Momen"
   },
   {
    "id": "09:027",
    "jp": "ネコ娘!?{n}{n}それに　一反もめんも!!{n}{n}ぶじだったんだね{n}よかった!!",
-   "en": "",
+   "en": "Neko Musume!?{p}And Ittan Momen, too!!{p}You're both safe! Thank goodness!!",
    "cue": [
     "128:6FC 4F/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "09:028",
    "jp": "つかまって　身動きが{n}取れんかったところを…{n}ネコ娘が{n}助けてくれたとです~",
-   "en": "",
+   "en": "They had me trussed up so tight, I couldn't move a stitch...{p}...but then Neko Musume went and saved me!",
    "cue": [
     "128:708 4F/2"
-   ]
+   ],
+   "speaker": "Ittan Momen"
   },
   {
    "id": "09:029",
    "jp": "『しゅのぼん』の後を{n}つけたら…{n}一反もめんを　見つけたの!!",
-   "en": "",
+   "en": "When I followed Shunobon...{p}...I found Ittan Momen!!",
    "cue": [
     "128:72C 46/2"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "09:030",
    "jp": "ネコ娘{n}お手がらだね!!{n}で　『しゅのぼん』は{n}どうしたんだい?",
-   "en": "",
+   "en": "Good work, Neko Musume!!{p}So what happened to Shunobon?",
    "cue": [
     "128:738 46/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "09:031",
    "jp": "あのでっかい顔を{n}バリバリ　ひっかいたら…{n}『おか~ちゃ~~ん』って{n}泣きながら　にげちゃった",
-   "en": "",
+   "en": "I clawed that huge face of his to ribbons...{p}...and he ran away crying, \"Mommyyyyy!\"",
    "cue": [
     "128:744 46/2"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "09:032",
    "jp": "………　………　………{n}………　………{n}まぁ~『ぬらりひょん』が{n}いなければ　だいじょうぶか?",
-   "en": "",
+   "en": "... ... ...{p}... ...{p}Well... Without Nurarihyon around, I guess he's harmless...?",
    "cue": [
     "128:750 46/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "09:033",
    "jp": "鬼太郎どん!{n}{n}早く　『てんぐポリス』を{n}よびんしゃい!!",
-   "en": "",
+   "en": "Kitaro-don! Hurry on up and call the Tengu Police!!",
    "cue": [
     "128:774 4F/2"
-   ]
+   ],
+   "speaker": "Ittan Momen"
   },
   {
    "id": "09:034",
    "jp": "うん　そうだね…{n}一反もめん…",
-   "en": "",
+   "en": "Yeah, you're right, Ittan Momen...",
    "cue": [
     "128:780 4F/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "09:035",
    "jp": "これで　すべてが　まるく{n}おさまったとです!!{n}これも　ぜんぶ{n}鬼太郎どんの　おかげですたい{n}これで　鬼太郎どん{n}また　のんびりと…{n}ひるねが　できるとね!!",
-   "en": "",
+   "en": "Well, that wraps it all up nice and neat!!{p}It's all thanks to you, Kitaro-don.{p}Now you can go back to takin' your nice, lazy naps, I reckon!!",
    "cue": [
     "128:78C 4F/2"
-   ]
+   ],
+   "speaker": "Ittan Momen"
   },
   {
    "id": "09:036",
    "jp": "…えっ　何よ　それ?{n}ちょっと　待ってよ!!{n}平和と　ひるねは{n}べつでしょ!{n}鬼太郎　わたしと　どっか{n}遊びに　行こうよ~{n}ねーーーってば~{n}鬼太郎~…",
-   "en": "",
+   "en": "...Hey, what's that supposed to mean? Wait just a minute!!{p}Peace and naps have nothing to do with each other!{p}Kitaro, let's go out somewhere together!{p}Come ooon! Kitarooo...",
    "cue": [
     "128:7B0 46/2"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "09:037",
    "jp": "今日という　今日こそは{n}鬼太郎　お前をたおす!",
-   "en": "",
+   "en": "Today is the day, Kitaro! Today I shall defeat you!",
    "cue": [
     "128:304 3E/1"
-   ]
+   ],
+   "speaker": "Nurarihyon"
   },
   {
    "id": "09:038",
    "jp": "お前の悪事(あくじ)は{n}ぼくが　止めてみせる!",
-   "en": "",
+   "en": "I'll put a stop to your evil deeds!",
    "cue": [
     "128:328 141/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "09:039",
    "jp": "ゆくぞ　鬼太郎!!",
-   "en": "",
+   "en": "Have at you, Kitaro!!",
    "cue": [
     "128:34C 3E/1"
-   ]
+   ],
+   "speaker": "Nurarihyon"
   },
   {
    "id": "09:040",
    "jp": "来い　『ぬらりひょん』!!",
-   "en": "",
+   "en": "Come on, Nurarihyon!!",
    "cue": [
     "128:370 141/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "09:041",
    "jp": "お　おのれ　鬼太郎……{n}こ　こんなはずでは……{n}むねんじゃ……………{n}…………………………",
-   "en": "",
+   "en": "C-curse you, Kitaro...{p}Th-this was not supposed to...{p}What a bitter end...{p}...........................",
    "cue": [
     "128:9EC 3E/1"
-   ]
+   ],
+   "speaker": "Nurarihyon"
   },
   {
    "id": "09:042",
    "jp": "ぬらりひょん……",
-   "en": "",
+   "en": "Nurarihyon...",
    "cue": [
     "128:A10 43/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "09:043",
    "jp": "鬼太郎~!",
-   "en": "",
+   "en": "Kitarooo!",
    "cue": [
     "128:A34 46/2"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "09:044",
    "jp": "ネコ娘!",
-   "en": "",
+   "en": "Neko Musume!",
    "cue": [
     "128:AF0 46/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "09:045",
    "jp": "鬼太郎!{n}{n}とうとう『ぬらりひょん』を{n}たおしたのね!!",
-   "en": "",
+   "en": "Kitaro!{p}You finally beat Nurarihyon!!",
    "cue": [
     "128:AFC 46/2"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "09:046",
    "jp": "うん{n}なんとか　たおせたよ",
-   "en": "",
+   "en": "Yeah. I managed to beat him somehow.",
    "cue": [
     "128:B08 46/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "09:047",
    "jp": "さすが　鬼太郎!{n}{n}じゃあ　『てんぐポリス』に{n}れんらくするね",
-   "en": "",
+   "en": "I knew you could do it, Kitaro!{p}Okay, I'll call the Tengu Police!",
    "cue": [
     "128:B14 46/2"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "09:048",
    "jp": "そうだね{n}たのむよ　ネコ娘{n}ぼくも　早く家に帰って{n}父さんに　おふろを入れなくちゃ",
-   "en": "",
+   "en": "Good idea. Would you do that, Neko Musume?{p}I have to hurry home, too, and make Father his bath.",
    "cue": [
     "128:B20 46/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "09:049",
    "jp": "わたしも　しばらく{n}バイト休んで…{n}のんびりしよーーっと!{n}{n}そうだ!　鬼太郎!!{n}わたしと　どっかに行こうよ~",
-   "en": "",
+   "en": "And I'm taking a break from my jobs for a while...{p}...to just sit back and relax!{p}Oh, I know! Kitaro!!{p}Let's go somewhere together!",
    "cue": [
     "128:B2C 46/2"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "09:050",
    "jp": "えええ?{n}{n}う~~ん………{n}{n}ぼくは　しばらく　家で{n}ゴロゴロしたいな…",
-   "en": "",
+   "en": "Whaaat?{p}Hmmm...{p}I think I'd like to laze around at home for a while...",
    "cue": [
     "128:B38 46/0"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "09:051",
    "jp": "もう!!{n}鬼太郎ったら!!!{n}平和になったら　すぐに{n}これなんだから!",
-   "en": "",
+   "en": "Jeez!! Kitaro!!!{p}The minute there's peace, you're right back to this!",
    "cue": [
     "128:B44 46/2"
-   ]
+   ],
+   "speaker": "Neko Musume"
   },
   {
    "id": "09:052",
    "jp": "な　なんだ　この寒さは!?{n}それに…{n}この妖気(ようき)!!{n}いったい　何がいるんだ!?",
-   "en": "",
+   "en": "Wh-why is it so cold!?{p}And this yokai aura!! What on earth is in here!?",
    "cue": [
     "114:110 141/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "09:053",
    "jp": "今の妖怪は　たしか…{n}『ゆきにゅうどう』!{n}とうみんしてたのを{n}起こしちゃったかな……{n}ごめんよ{n}ゆっくり　ねむっておくれ",
-   "en": "",
+   "en": "That yokai just now... If I remember right, that was Yuki-Nyudo!{p}I guess I woke it from its hibernation...{p}I'm sorry. Sleep well.",
    "cue": [
     "114:214 43/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "09:054",
    "jp": "鬼太郎どん　ここは{n}おいどんに　まかせんしゃい!",
-   "en": "",
+   "en": "Kitaro-don, you just leave this to me!",
    "cue": [
     "76:DF4 4F/1",
     "138:5A4 4F/1"
-   ]
+   ],
+   "speaker": "Ittan Momen"
   },
   {
    "id": "09:055",
    "jp": "とばして行くばい!{n}{n}落ちんよう　しっかり{n}つかまりんしゃい!!",
-   "en": "",
+   "en": "I'm fixin' to fly mighty fast!{p}Hold on tight now, so ya don't fall off!!",
    "cue": [
     "76:E64 4F/1",
     "138:624 4F/1"
-   ]
+   ],
+   "speaker": "Ittan Momen"
   },
   {
    "id": "09:056",
    "jp": "これで　よかですたい{n}{n}鬼太郎どん{n}がんばりんしゃいよ~!",
-   "en": "",
+   "en": "There, that oughta do it!{p}Give it your best, Kitaro-don!",
    "cue": [
     "76:F18 4F/1",
     "79:1180 4F/1",
     "138:6B8 4F/1"
-   ]
+   ],
+   "speaker": "Ittan Momen"
   },
   {
    "id": "09:057",
    "jp": "鬼太郎~　ここは{n}わしの上に　のるんじゃ~!",
-   "en": "",
+   "en": "Kitarooo! Leave this spot to me! Up you get, lad, climb aboard!",
    "cue": [
     "80:E60 4E/1"
-   ]
+   ],
+   "speaker": "Konaki Jiji"
   },
   {
    "id": "09:058",
    "jp": "鬼太郎どん　ここは{n}おいどんに　まかせんしゃい!",
-   "en": "",
+   "en": "Kitaro-don, you just leave this to me!",
    "cue": [
     "79:105C 4F/1"
-   ]
+   ],
+   "speaker": "Ittan Momen"
   },
   {
    "id": "09:059",
    "jp": "とばして行くばい!{n}{n}落ちんよう　しっかり{n}つかまりんしゃい!!",
-   "en": "",
+   "en": "I'm fixin' to fly mighty fast!{p}Hold on tight now, so ya don't fall off!!",
    "cue": [
     "79:10CC 4F/1"
-   ]
+   ],
+   "speaker": "Ittan Momen"
   },
   {
    "id": "09:060",
    "jp": "これで　よかですたい{n}{n}鬼太郎どん{n}がんばりんしゃいよ~!",
-   "en": ""
+   "en": "There, that oughta do it!{p}Give it your best, Kitaro-don!",
+   "speaker": "Ittan Momen"
   },
   {
    "id": "09:061",
    "jp": "ふぅ…なんとか{n}『ぬらりひょん』をたおしました",
-   "en": "",
+   "en": "Phew... I managed to beat Nurarihyon.",
    "cue": [
     "128:E08 44/2"
-   ]
+   ],
+   "speaker": "Kitaro"
   },
   {
    "id": "09:062",
    "jp": "うむ　のこりのボスは{n}あと　5体じゃ!!{n}鬼太郎{n}がんばるんじゃぞ!!",
-   "en": "",
+   "en": "Good. Only 5 more bosses to go!!{p}Give it your all, Kitaro, my boy!!",
    "cue": [
     "128:E14 44/0"
-   ]
+   ],
+   "speaker": "Medama Oyaji"
   },
   {
    "id": "09:063",
    "jp": "いつもジャマばかりしおって……{n}今日こそは　お前をたおす!!",
-   "en": "",
+   "en": "Forever meddling in my affairs...{p}Today I shall defeat you at last!!",
    "cue": [
     "128:C24 3E/1"
-   ]
+   ],
+   "speaker": "Nurarihyon"
   },
   {
    "id": "09:064",
    "jp": "お前の悪事(あくじ)を{n}止めるためなら…{n}ぼくは　何度だって{n}たたかうぞ　ぬらりひょん!",
-   "en": "",
+   "en": "If that's what it takes to stop your evil deeds...{p}...I'll fight you as many times as I have to, Nurarihyon!",
    "cue": [
     "128:C48 141/1"
-   ]
+   ],
+   "speaker": "Kitaro"
   }
  ]
 }

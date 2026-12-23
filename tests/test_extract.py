@@ -23,11 +23,12 @@ def rom():
 
 @pytest.fixture(scope="module")
 def japanese():
-    """script/ as extracted: no English"""
+    """script/ as extracted: no English, no speakers"""
     docs = extract.load()
     for d in docs.values():
         for e in d["entries"]:
             e["en"] = ""
+            e.pop("speaker", None)
     return docs
 
 
