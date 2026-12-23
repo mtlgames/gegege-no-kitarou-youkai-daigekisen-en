@@ -1,10 +1,10 @@
 # Gegege no Kitaro: Yokai Daigekisen English translation
 
 Unofficial English fan translation of **Gegege no Kitaro: Yokai Daigekisen** (ゲゲゲの鬼太郎 妖怪大激戦; Nintendo DS,
-Namco Bandai Games): the source text and tools that build the patch.
+Namco Bandai Games, 2008): the source text and tools that build the patch.
 
-**In progress: no patch has been released yet.** This repository holds no game data you can play; you need your own dump
-of the Japanese game.
+**Download:** the patch will be on the [Releases](../../releases) page once it is published. This repository holds no game
+data you can play; you need your own dump of the Japanese game.
 
 **Found a bug?** [Report it](../../issues/new/choose): untranslated text, typos, overflow, crashes. Attaching a savestate
 helps most.
@@ -13,11 +13,23 @@ helps most.
 
 | Part | Status |
 |---|---|
-| Dialogue / story | Translated, in testing |
-| Menus, items, system messages | Translated, in testing |
-| Title screen, logos, graphics with text | Translated (series logo stays Japanese), in testing |
+| Story, all dialogue, hint signs | Translated |
+| Menus, Yokai Encyclopedia, bath, file screens, system messages | Translated |
+| Graphics with text: name cards, banners, narration, area names, shop signs | Translated |
+| Staff roll | Translated |
+| Series logo on the title screen | Japanese: there is no official English version |
+| Shouts and voice clips | Japanese audio, no subtitles |
 
-Current progress: `docs/status.md`.
+Every scene was checked in the emulator (DeSmuME); nothing was tested on a real console. Current progress: `docs/status.md`.
+
+## Apply the patch
+
+Base ROM: `Gegege no Kitarou - Youkai Daigekisen (J)(Caravan).nds`, 33,554,432 bytes, CRC32 `B2CF403B`,
+MD5 `ddb585832a3d0cb3ffb09408ee09efd3`, SHA-1 `cea4fb91529763f669ca2d01f872cd7e1cdc3762`.
+
+Apply the `.xdelta` file with [Delta Patcher](https://www.romhacking.net/utilities/704/) or `xdelta3 -d -s original.nds
+patch.xdelta patched.nds`, then start the game from power-on (old savestates show wrong text). The zip's README has the
+numbers of the patched ROM.
 
 ## What's here
 

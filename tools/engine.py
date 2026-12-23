@@ -42,6 +42,8 @@ PATCHES = [  # address, original word, new word
     (0x0202E8C8, 0xEB001B25, _b(0x0202E8C8, 0x0202E8E8)),
     # encyclopedia list: numbers in digits (001:), not in kanji
     (0x0203100C, 0xE3A03007, 0xE3A0300F),
+    # and the dashes for a yokai not met yet end after 9: they have no end code, the box cut them after 10 fixed 16 px cells
+    (0x020829AC, 0x00180018, 0xFFFF0018),
     # and centred in their box: digits are narrower than kanji and began under the flames at the left edge
     (0x0203102C, 0xE3A00002, 0xE3A00006),
 ]
@@ -117,14 +119,26 @@ def glyphs(entry):
     return out
 
 
+# Tutorial boards (MSG 22): string = x, y, width in tiles, lines of 16 px. The room its pictures leave free, read off the
+# Japanese boards (scenes board00-25)
+BOARDS = {0: (2, 2, 28, 6), 1: (2, 2, 28, 5), 2: (2, 2, 28, 5), 3: (2, 2, 28, 3), 4: (2, 2, 28, 3), 5: (2, 2, 28, 5),
+          6: (2, 2, 28, 4), 7: (2, 2, 28, 4), 8: (2, 2, 15, 9), 9: (2, 2, 28, 4), 10: (2, 2, 11, 9), 11: (2, 2, 28, 6),
+          12: (2, 2, 28, 5), 13: (2, 2, 28, 6), 14: (2, 2, 28, 6), 15: (2, 2, 15, 9), 16: (2, 2, 28, 3), 17: (2, 2, 28, 5),
+          18: (1, 2, 17, 9), 19: (2, 2, 28, 4), 20: (2, 2, 28, 7), 21: (2, 2, 28, 6), 22: (15, 2, 15, 7), 23: (2, 2, 28, 4),
+          24: (2, 2, 15, 9), 25: (2, 1, 28, 4)}
+
+
 def centred(script):
-    """a script with every text it draws from MSG 20 (credits) and 22 (boards) centred: the Japanese pads some with spaces"""
+    """a script with every text it draws from MSG 20 (credits) and 22 (boards) centred, the Japanese pads some with spaces;
+    boards in their box of BOARDS"""
     out, entry = bytearray(script), None
     for off, op, a in script_dis.parse(script):
         if op == 0x74:
             entry = a[2]
         elif op == 0x76 and entry in (20, 22):
             struct.pack_into("<I", out, off + 4 + 4 * 5, 6)  # flags: 2 = fixed advance (off, see above), 4 = centre
+            if entry == 22:
+                struct.pack_into("<3I", out, off + 4, *BOARDS[a[4]][:3])
     return bytes(out)
 
 

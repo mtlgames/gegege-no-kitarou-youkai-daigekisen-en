@@ -9,12 +9,12 @@
   {
    "id": "22:001",
    "jp": "『リモコンげた　その1』{n}Xボタンを　おす。{n}一度　とばすと　もどるまで{n}つかえないから注意!{n}テキをつきぬけて　とぶぞ!{n}{n}{n}{n}{n}{n}{n}",
-   "en": "Remote-Control Geta, Part 1{n}{n}Press the X Button.{n}Once you fire them, you can't use them{n}again until they come back, so watch out!{n}They fly right through enemies!"
+   "en": "Remote-Control Geta, Part 1{n}{n}Press the X Button. Once you fire them, you can't use them again until they come back, so watch out!{n}They fly right through enemies!"
   },
   {
    "id": "22:002",
    "jp": "『リモコンげた　その2』{n}十字ボタンの上や　ななめ上を{n}Xボタンといっしょに　おすと{n}その方向に　げたがとぶぞ!{n}{n}{n}{n}{n}{n}{n}{n}",
-   "en": "Remote-Control Geta, Part 2{n}{n}Press the X Button together with{n}Up or diagonally Up on the +Control Pad,{n}and the geta fly in that direction!"
+   "en": "Remote-Control Geta, Part 2{n}{n}Press the X Button together with Up or diagonally Up on the +Control Pad, and the geta fly in that direction!"
   },
   {
    "id": "22:003",
@@ -44,7 +44,7 @@
   {
    "id": "22:008",
    "jp": "　　　　『注意!!』{n}十字ボタンの下を{n}おしながら{n}Bボタンを　おすと{n}おりられる所が{n}あるぞ!{n}{n}{n}{n}{n}{n}{n}",
-   "en": "Watch Out!!{n}{n}In some places, you can drop down:{n}hold Down on the +Control Pad{n}and press the B Button!"
+   "en": "Watch Out!!{n}{n}In some places, you can drop down: hold Down on the +Control Pad and press the B Button!"
   },
   {
    "id": "22:009",
@@ -54,7 +54,7 @@
   {
    "id": "22:010",
    "jp": "　　　『ふみつけ』{n}ジャンプ中　下に{n}テキがいた時は{n}十字ボタンの{n}下を　おせ!{n}{n}{n}{n}{n}{n}{n}",
-   "en": "Stomp{n}{n}If there's an enemy below you{n}while you're in midair,{n}press Down on the +Control Pad!"
+   "en": "Stomp{n}{n}If there's an enemy below you while you're in midair, press Down on the +Control Pad!"
   },
   {
    "id": "22:011",
@@ -79,12 +79,12 @@
   {
    "id": "22:015",
    "jp": "『チャンチャンコ　その1』{n}空中で{n}Aボタンを　おす。{n}チャンチャンコが{n}パラシュートの{n}ように　開いて{n}ゆっくり{n}おりられるぞ!{n}{n}{n}{n}",
-   "en": "Chanchanko, Part 1{n}{n}Press the A Button in midair.{n}The Chanchanko opens like a parachute,{n}and you float down slowly!"
+   "en": "Chanchanko, Part 1{n}{n}Press the A Button in midair. The Chanchanko opens like a parachute, and you float down slowly!"
   },
   {
    "id": "22:016",
    "jp": "『チャンチャンコ　その2』{n}2だんジャンプした後に{n}Aボタンを　おせば{n}さらに　遠くに{n}ジャンプできる!{n}{n}{n}{n}{n}{n}{n}",
-   "en": "Chanchanko, Part 2{n}{n}Press the A Button after a double jump,{n}and you can jump even farther!"
+   "en": "Chanchanko, Part 2{n}{n}Press the A Button after a double jump, and you can jump even farther!"
   },
   {
    "id": "22:017",
@@ -94,7 +94,7 @@
   {
    "id": "22:018",
    "jp": "『チャンチャンコ　その4』{n}パラシュート中{n}十字ボタンの{n}下を　おすと{n}ふみつけが{n}できる。{n}あっというまに{n}おりれるぞ!{n}{n}{n}{n}",
-   "en": "Chanchanko, Part 4{n}{n}While using the parachute,{n}press Down on the +Control Pad{n}to stomp.{n}You'll be down in a flash!"
+   "en": "Chanchanko, Part 4{n}{n}While using the parachute, press Down on the +Control Pad to stomp.{n}You'll be down in a flash!"
   },
   {
    "id": "22:019",
@@ -114,7 +114,7 @@
   {
    "id": "22:022",
    "jp": "『チャンチャンコ　その7』{n}チャンチャンコを{n}使って{n}たて風に乗れば{n}より高く{n}とべるぞ!{n}{n}{n}{n}{n}{n}",
-   "en": "Chanchanko, Part 7{n}{n}Use the Chanchanko to ride{n}a rising wind,{n}and you can fly higher!"
+   "en": "Chanchanko, Part 7{n}{n}Use the Chanchanko to ride a rising wind, and you can fly higher!"
   },
   {
    "id": "22:023",
@@ -124,7 +124,7 @@
   {
    "id": "22:024",
    "jp": "　　　　『注意!!』{n}十字ボタンの下を{n}おしながら{n}Bボタンを　おすと{n}おりられる所が{n}あるぞ!{n}{n}{n}{n}{n}{n}{n}",
-   "en": "Watch Out!!{n}{n}In some places, you can drop down:{n}hold Down on the +Control Pad{n}and press the B Button!"
+   "en": "Watch Out!!{n}{n}In some places, you can drop down: hold Down on the +Control Pad and press the B Button!"
   },
   {
    "id": "22:025",

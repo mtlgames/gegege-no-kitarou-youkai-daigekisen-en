@@ -27,7 +27,7 @@ def full(start, px):
 
 def text(sid, jp):
     g = layout.group(sid)
-    px, rows, _ = layout.BOX[g]
+    px, rows, _ = layout.box(sid)
     names = "".join(re.findall(r"\{v\d\}", jp))
     tag = f"[{sid}]{names}"
     if g != "talk":

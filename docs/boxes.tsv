@@ -14,4 +14,4 @@ file	px	192	work/qa/boxes/file.png	3 lines, centred. 3 y 26 h (020680A4) and 4 y
 notice	px	240	work/qa/boxes/notice.png	1 line, centred. 0 1 32 3 (0206977C)
 credits	px	256	work/qa/boxes/credits.png	12 lines, centred, the whole screen (020283B8)
 time	px	64	work/qa/boxes/time.png	digits only. 0 8 32 2 and 0 17 32 2 (0206B6E4, 0206B790), and w 8 (0206BC10)
-board	px	224	work/qa/boxes/board.png	10 lines, the whole lower screen of a tutorial
+board	px	224	work/qa/boxes/board.png	the widest; each board has its own box beside its pictures: BOARDS in tools/engine.py

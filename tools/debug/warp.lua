@@ -129,6 +129,17 @@ end
 for name, f in pairs({ alley1 = {}, alley2 = { 0x19A }, alley3 = { 0x1AD }, alley4 = { 0x1C3 } }) do
   SCENES[name] = { num = 139, flags = f }
 end
+-- story01-story10: the talk before each area, with every flag the story has set by then, so the game goes on from it as in a
+-- real playthrough (ch* and alley* set one flag: enough for the talk, but the next one is then chapter 1's again).
+-- Each row: script of the talk, then what the area before it and its talks leave set
+local done = {}
+for i, s in ipairs({ { 137 }, { 139, 0x190, 0x17C, 0x196, 0x15F }, { 137, 0x19A, 0x17D, 0x19D, 0x160 },
+                     { 137, 0x1A2, 0x17E, 0x1A7, 0x161, 0x1AD }, { 137, 0x1AC, 0x17F, 0x1B0, 0x162 },
+                     { 137, 0x1B6, 0x180, 0x1BB, 0x163 }, { 137, 0x1C4, 0x1C3, 0x181, 0x164 },
+                     { 139, 0x1CA, 0x182, 0x165 }, { 137, 0x1D2, 0x183, 0x166 }, { 137, 0x1DC, 0x184, 0x167 } }) do
+  for k = 2, #s do done[#done + 1] = s[k] end
+  SCENES[string.format("story%02d", i)] = { num = s[1], flags = { unpack(done) } }
+end
 -- Bosses beaten: jump to the target their script gives opcode 0x67, from the fight: the flag "intro seen" (0x14-0x1B
 -- for the mid-bosses, 0x46) skips the talk before it, and a jump out of that talk hangs
 local SEEN = { 0x46 }
@@ -142,12 +153,13 @@ for num, at in pairs({ [111] = 0x184, [112] = 0x184, [113] = 0x184, [114] = 0x18
   SCENES[string.format("fight%03d", num)] = { num = num, flags = SEEN, keys = fight }
   SCENES[string.format("win%03d", num)] = { num = num, flags = SEEN, keys = fight .. string.format(" !%X", at) }
 end
--- Tutorial boards, in the order of MSG 22: { scene, offset where its script opens the board }
+-- Tutorial boards, in the order of MSG 22: { scene, offset where its script draws the text }. The block of each sign starts
+-- 0x3C before: it loads the parchment with its pictures, which the text must leave free
 for i, b in ipairs({ { 0, 0x554 }, { 3, 0x7B8 }, { 3, 0x888 }, { 1, 0x7A8 }, { 1, 0x878 }, { 1, 0x6D8 }, { 1, 0x948 }, { 1, 0xA18 },
                      { 2, 0x544 }, { 51, 0xBDC }, { 52, 0x3E8 }, { 55, 0x888 }, { 56, 0xA60 }, { 56, 0xB30 }, { 56, 0xC00 },
                      { 29, 0xF40 }, { 29, 0x1010 }, { 29, 0x10E0 }, { 29, 0x11B0 }, { 29, 0x1280 }, { 32, 0x1010 }, { 32, 0x10E0 },
                      { 33, 0xE7C }, { 34, 0xCB0 }, { 53, 0x5C0 }, { 73, 0x1050 } }) do
-  SCENES[string.format("board%02d", i - 1)] = { num = b[1], keys = string.format("@scene 100 !%X", b[2]) }
+  SCENES[string.format("board%02d", i - 1)] = { num = b[1], keys = string.format("@scene 100 !%X", b[2] - 0x3C) }
 end
 SCENES.pause_fight = { num = 125, flags = SEEN, keys = FIGHT .. " 150 start 60" }
 SCENES.lost = { num = 125, flags = SEEN, keys = FIGHT .. " life=1" }  -- the first hit ends it: the talk after a defeat

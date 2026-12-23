@@ -44,6 +44,14 @@ def group(sid):
                                       20: "credits", 21: "time", 22: "board"}[m]
 
 
+def box(sid):
+    """BOX of a string; every board has its own, beside its pictures"""
+    px, rows, wraps = BOX[g := group(sid)]
+    if g == "board":
+        px, rows = engine.BOARDS[int(sid[3:])][2] * 8, engine.BOARDS[int(sid[3:])][3]
+    return px, rows, wraps
+
+
 VAR = "000"  # a variable is a number: hours of play and percent have at most 3 digits
 
 
@@ -90,13 +98,15 @@ def wrap(par, px):
 def drawn(sid, en):
     """[(line, goes on from the line before)] as the box shows en; an error when it cannot fit"""
     g = group(sid)
-    px, rows, wraps = BOX[g]
+    px, rows, wraps = box(sid)
     assert g == "talk" or "{p}" not in en, f"{sid}: {{p}} works in talks only"
     out = []
     for page in en.split("{p}"):
         out += [("", False)] * (-len(out) % rows)
         for par in page.split("{n}"):
             out += [(line, i > 0) for i, line in enumerate(wrap(par, px) if wraps else [par])]
+    if g == "board" and len(out) > rows:
+        out = [row for row in out if row[0]]  # no room for the empty line under the title
     for line, _ in out:
         assert width(line) <= px, f"{sid} ({g}): {width(line)} px in {px}: {line}"
     assert g == "talk" or len(out) <= rows, f"{sid} ({g}): {len(out)} lines in {rows}"
@@ -105,8 +115,7 @@ def drawn(sid, en):
 
 def fit(sid, en):
     """en with the line breaks of its box"""
-    top = "{n}" * (group(sid) == "board")  # the edge of the seal behind a board's text runs through the first row
-    return top + "{n}".join(line for line, _ in drawn(sid, en))
+    return "{n}".join(line for line, _ in drawn(sid, en))
 
 
 if __name__ == "__main__":
