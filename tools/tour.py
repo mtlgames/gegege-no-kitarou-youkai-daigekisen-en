@@ -139,7 +139,8 @@ def tiles(paths, cols, crop=None, zoom=1):
 PICK = {"book_pages": (400, 0), "book_list": (350, .02), "bath_all": (350, .002), "file_load": (2400, .05), "file_erase": (2400, .05),
         "map_right": (350, .02), "map_left": (350, .02), "credits_all": (600, .003), "opening_all": (100, .004),
         "closing_all": (100, .004), "boot": (0, .05), "file_record": (1500, .05), "file_empty": (2400, .05),
-        "file_damaged": (1100, .05), "file_damaged1": (1100, .05), "file_unread": (900, .05), "file_unsaved": (1700, .05)}
+        "file_damaged": (1100, .05), "file_damaged1": (1100, .05), "file_unread": (900, .05), "file_unsaved": (1700, .05),
+        **{f"board{i:02d}": (200, .08) for i in range(26)}}
 
 
 def pick(scene, frames):
@@ -237,7 +238,8 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("what", choices=["talk", "scenes", "sheets"])
     ap.add_argument("names", nargs="*")
-    ap.add_argument("--rom", type=lambda p: pak.ROM if p == "jp" else (ROOT / p).resolve(), default="build/marker.nds", help="jp: the dump")
+    default = "build/kitaro_daigekisen_en.nds" if "sheets" in sys.argv else "build/marker.nds"  # sheets are for the reviewers
+    ap.add_argument("--rom", type=lambda p: pak.ROM if p == "jp" else (ROOT / p).resolve(), default=default, help="jp: the dump")
     ap.add_argument("--jobs", type=int, default=4)
     ap.add_argument("--every", type=int, default=100, help="scenes: frames between shots")
     ap.add_argument("--debugger", action="store_true", help="scenes: log strings drawn only once too, 10 times slower")

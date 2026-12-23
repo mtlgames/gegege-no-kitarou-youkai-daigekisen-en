@@ -16,7 +16,6 @@ with the reason. Sessions with their shots: `work/pt/` (p = first build, q = aft
 ## Not a bug of the patch
 
 - [x] p01 0094 - scraps of colour above the save question: the Japanese ROM shows them too (`work/qa/al_jp`).
-
 - [x] p01 0033, p03 0058, q05 0012 - Kitaro dies again right after he is put back: the warped starts had no "most hearts" value, which a new
   game sets (`docs/re/scripts.md`). The real new game (p12) went on normally after a defeat. `warp.lua` and `cheat.lua` set it now.
 - [x] p02 0066, q07 0019-0022 - garbage or a black screen in the scene after a boss win: the old cheat jumped to the victory script with the boss

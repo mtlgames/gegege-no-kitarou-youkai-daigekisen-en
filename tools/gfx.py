@@ -772,8 +772,8 @@ def road(x, y, night=False):
 
 
 def shop(night):
-    """souvenir shop on Kumo Island (kumo = spider)"""
-    return sign((459, 538, 105, 19), "Kumo's Gift Shop", NARROW, 14, (49, 49, 49), dark(120 if night else 165), least=.8)
+    """みやげ くものや: souvenir shop on Kumo Island"""
+    return sign((459, 538, 105, 19), "Kumonoya Gifts", NARROW, 14, (49, 49, 49), dark(120 if night else 165), least=.8)
 
 
 def flags(night):
