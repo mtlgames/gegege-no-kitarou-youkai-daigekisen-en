@@ -795,7 +795,7 @@ PICTURES |= {
     "spr018": cells(18, {0: "Go Out", 1: "Go Out", 2: "Save", 3: "Save", 4: ["Yokai", "Encyclopedia"], 5: "View Encyclopedia",
                          6: "Power Up", 7: "Teacup Bath", 8: "Quit Game", 9: "Quit Game"}, house),
     "spr019": cells(19, {tuple(range(312 + 4 * i, 316 + 4 * i)): t for i, t in enumerate(PLACES)}, travel),
-    "spr020": cells(20, {(28, 29, 30, 31): "Quit", (32, 33, 34, 35): "Mix", (36, 37, 38, 39): "Don't Mix"}, button),
+    "spr020": cells(20, {(24, 25, 26, 27): "OK!", (28, 29, 30, 31): "Quit", (32, 33, 34, 35): "Mix", (36, 37, 38, 39): "Don't Mix"}, button),
     "spr023": load_erase(),
     "spr057": cutin(57, {19: "Kitaro", 33: "Medama Oyaji"}),
     "spr058": cutin(58, {19: "Neko Musume"}),

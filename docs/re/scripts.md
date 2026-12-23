@@ -41,7 +41,8 @@ Scripts hold no text, only message numbers, so translation never edits them.
   `+0x1A0` 127 x `s16` count per yokai (above 0 = its encyclopedia page is open), `+0x2F4` checksum (XOR of the slot's words; guess: 0x3E0 bytes).
 - Text window task `02043FD8`: state `+0x20` (201 types, 401 waits for a key, 9999 idle), `+0x30` frames per character.
 
-- Life left: game state `+0x3C` (5 at the start; the display copies it every frame).
+- Life left: game state `+0x3C` (5 at the start; the display copies it every frame). Most life: `+0x40`, set by a new game or a
+  loaded file; -1 after a warp from the title, and then every respawn ends in another death (verified: compared with a real new game).
 
 ## Story flags (verified by warping with them set: `SCENES` in `tools/debug/warp.lua`)
 

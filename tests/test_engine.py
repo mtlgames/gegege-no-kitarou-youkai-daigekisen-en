@@ -50,6 +50,12 @@ def test_patches_change_their_words_only(rom):
     assert len(old) == len(new) and words == {a for a, _, _ in engine.PATCHES}
 
 
+def test_the_dashes_of_an_unknown_yokai_end(rom):
+    """the one string in ARM9: nine dashes and an end code (it had none: garbage behind it in proportional text)"""
+    arm9, dash = engine.patch_arm9(rom[1].arm9), 0x18
+    assert struct.unpack_from("<10H", arm9, 0x0208299C - engine.BASE) == (*[dash] * 9, 0xFFFF)
+
+
 def test_line_breaks():
     assert layout.fit("05:000", "Hey!{p}Ho{n}ho") == "Hey!{n}{n}Ho{n}ho"
     assert layout.fit("05:000", "a{n}b{n}c{p}d") == "a{n}b{n}c{n}{n}d"

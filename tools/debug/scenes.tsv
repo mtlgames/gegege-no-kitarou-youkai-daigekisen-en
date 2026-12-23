@@ -264,6 +264,7 @@ board25	50=1050	500
 # Phase 8: every page, list row and file question; the narrations and the staff roll to their end
 book_pages	204F578=4B1	4700
 book_list	204F578=4B1	950
+book_new	204F578=4B1	500
 bath_all	204F578=579	1400
 map_right	204F578=321	750
 map_left	204F578=321	750

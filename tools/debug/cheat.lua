@@ -36,7 +36,7 @@ L.on_frame(function()
   local id = rd(boot + CHILD)
   local t = id ~= 0 and find_task(function(x) return rd(x + 0x14) == id end)
   if not t then return end
-  wr(game + 0x3C, 5)
+  wr(game + 0x3C, 5); wr(game + 0x40, 5)  -- hearts now and at most: warp.lua's starts skip the new game that sets the second
   local sel = held(2)
   if sel then
     local dx = (held(4) and SPEED or 0) - (held(5) and SPEED or 0)

@@ -134,7 +134,7 @@ end
 -- Each row: script of the talk, then what the area before it and its talks leave set
 local done = {}
 for i, s in ipairs({ { 137 }, { 139, 0x190, 0x17C, 0x196, 0x15F }, { 137, 0x19A, 0x17D, 0x19D, 0x160 },
-                     { 137, 0x1A2, 0x17E, 0x1A7, 0x161, 0x1AD }, { 137, 0x1AC, 0x17F, 0x1B0, 0x162 },
+                     { 137, 0x1A2, 0x17E, 0x1A7, 0x161 }, { 137, 0x1AC, 0x1AD, 0x17F, 0x1B0, 0x162 },
                      { 137, 0x1B6, 0x180, 0x1BB, 0x163 }, { 137, 0x1C4, 0x1C3, 0x181, 0x164 },
                      { 139, 0x1CA, 0x182, 0x165 }, { 137, 0x1D2, 0x183, 0x166 }, { 137, 0x1DC, 0x184, 0x167 } }) do
   for k = 2, #s do done[#done + 1] = s[k] end
@@ -168,6 +168,7 @@ SCENES.lost = { num = 125, flags = SEEN, keys = FIGHT .. " life=1" }  -- the fir
 local function rep(s, n) return string.rep(" " .. s, n) end
 local function menu(name, keys) SCENES[name] = { at = HOUSE, flags = ALL, init = all_yokai, keys = READY .. keys } end
 menu("book_pages", "down down a 150 a 100" .. rep("r 28", 85))  -- 86 pages, one every 50 frames
+SCENES.book_new = { at = HOUSE, keys = READY .. "down down a 150 r 60" }  -- a new game: every yokai but Kitaro is still dashes
 menu("book_list", "down down a 150" .. rep("right 28", 11))
 menu("bath_all", "down down down a 150" .. rep("right 28", 9) .. " down 28" .. rep("left 28", 9))
 local FILE = "down a 150 up a 250 a 150 down down down a 150 up a 900 start 200 start 200 "  -- the file screen, with one file
@@ -366,6 +367,8 @@ L.on_frame(function(n)
   end
   if BATCH and not batch(n) then return end
   if GOD and scene_task() then set_life(5) end
+  -- most hearts: only a new game sets it; left at -1, Kitaro dies again as soon as he is put back after a defeat
+  if scene_task() and rd(rd(ENGINE + 0x28) + 0x40) == NONE then wr(rd(ENGINE + 0x28) + 0x40, 5) end
   if steps then step() end
   if view then view_step() end
   if TASKS then log_tasks(BATCH and n - jobStart or n) end
