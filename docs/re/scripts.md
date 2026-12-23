@@ -25,7 +25,7 @@ Scripts hold no text, only message numbers, so translation never edits them.
 | `0x1D` | target, variable, value | jump unless variable = value |
 | `0x1F` / `0x1E` | child slot, script / target | start a script file / an offset of this script as a child task |
 | `0x39` | scene, _, _ | header of every scene script: the scene number, always the file's own |
-| `0x67` | boss, target | where the script goes when the boss is beaten (verified: jumping there plays the victory banner and talk) |
+| `0x67` | boss, target | where the script goes when the boss is beaten (verified: jumping there plays the victory banner and talk). Beaten = damage taken >= a limit; each boss's check is the 4th function of its row in the table at `0206D13C` (ids at `0208296C`), addresses in `tools/debug/cheat.lua` |
 | `0x6B` | area, _ | reset story flags 0-200 and set the area (-1 = leave the area) |
 | `0x77` | flags, MSG entry | start a dialogue scene: loads that entry of `MSG.PAK` (-1 = the current area's, from the area table; `02028560`) |
 | `0x8F` | flags, 2 variables | menu of Kitaro's house; returns area and scene |

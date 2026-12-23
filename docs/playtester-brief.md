@@ -63,9 +63,9 @@ calls as the command that makes it. Buttons per system: `play.py --help`.
   -> map -> an area of 5 to 14 rooms with a mid-boss room and a boss at its end -> victory talk -> clear time -> next talk.
 - The cheat (`--script tools/debug/cheat.lua`, new session only): hearts stay full. `"select+right*60"` floats
   Kitaro 4 pixels a frame through walls and enemies (all four directions; let go and he falls). In a boss fight that has
-  begun, `"select*10"` wins it with the game's own victory script. Use both freely to save calls, but walk past every
-  sign and person, and fight each boss for at least one call first. Floating out of a room's bounds, landing inside a
-  wall or a boss still drawn after `select*10` is the cheat's doing, not a bug: `--back` and go another way.
+  begun, `"select*10"` wins it: the boss has taken all the damage it can, and the game goes on as after a real win. Use
+  both freely to save calls, but walk past every sign and person, and fight each boss for at least one call first.
+  Floating out of a room's bounds or landing inside a wall is the cheat's doing, not a bug: `--back` and go another way.
 - Where text shows: talk boxes and the encyclopedia card (lower screen, when an enemy is hit), hint boards, speech bubbles
   above Kitaro, found-item notices, pause map, area names, clear-time screen, victory banner, file screens.
 - Original by design: the series logo ゲゲゲの鬼太郎 on the title screen stays Japanese; dialogue has at most 2 lines a page.
