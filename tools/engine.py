@@ -42,6 +42,8 @@ PATCHES = [  # address, original word, new word
     (0x0202E8C8, 0xEB001B25, _b(0x0202E8C8, 0x0202E8E8)),
     # encyclopedia list: numbers in digits (001:), not in kanji
     (0x0203100C, 0xE3A03007, 0xE3A0300F),
+    # and centred in their box: digits are narrower than kanji and began under the flames at the left edge
+    (0x0203102C, 0xE3A00002, 0xE3A00006),
 ]
 
 

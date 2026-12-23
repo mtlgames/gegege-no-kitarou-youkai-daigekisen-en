@@ -121,7 +121,7 @@
   {
    "id": "10:013",
    "jp": "そんな　くだらない{n}ことじゃねぇ~~よ!{n}いつ　このオレ様が{n}そんなくだらね~ことで…{n}あわてたんだよ!?{n}鬼太郎!!!!{n}とにかく　今回のは目玉が{n}とびでるくれぇ~~~ッ{n}スンゲぇえええ~~ッ{n}じけんなんだぜぇーー!!!",
-   "en": "It ain't nothin' dumb like that!{p}Since when does a guy like me get worked up over dumb stuff, huh!?{p}Kitaro!!!!{p}Listen, this one's so HUGE, it'll make your eyeballs pop out!!!",
+   "en": "It ain't nothin' dumb like that!{p}Since when does the great Nezumi Otoko get worked up over dumb stuff, huh!?{p}Kitaro!!!!{p}Listen, this one's so HUGE, it'll make your eyeballs pop out!!!",
    "cue": [
     "139:FCC 43/2"
    ],
@@ -175,7 +175,7 @@
   {
    "id": "10:019",
    "jp": "そうですばい!{n}{n}ねずみ男の言うことは{n}しんようできんばい!",
-   "en": "That's right!{p}Ain't no trustin' a word Nezumi Otoko says!",
+   "en": "You said it!{p}Ain't no trustin' a word Nezumi Otoko says!",
    "cue": [
     "139:1044 4F/0"
    ],
@@ -328,7 +328,7 @@
   {
    "id": "10:036",
    "jp": "わしらも　他の場所を{n}手分けして　さがすぞ!{n}あ　そういえば　ネコ娘が{n}倉庫街(そうこがい)で…{n}バイトしているはずじゃ!",
-   "en": "We'll split up and search the other places!{p}Oh, that reminds me... Neko Musume should be working in the Warehouse District!",
+   "en": "We'll split up and search the other places!{p}Oh, that reminds me...{p}Neko Musume should be working in the Warehouse District!",
    "cue": [
     "137:14B0 4D/2"
    ],
@@ -382,7 +382,7 @@
   {
    "id": "10:042",
    "jp": "そうみたいだね…{n}{n}でも　ネコ娘だけでも{n}ぶじでよかった…",
-   "en": "So it seems...{p}But I'm glad that at least you're safe, Neko Musume...",
+   "en": "Yeah, looks that way...{p}But I'm glad that at least you're safe, Neko Musume...",
    "cue": [
     "67:750 49/0"
    ],
@@ -400,7 +400,7 @@
   {
    "id": "10:044",
    "jp": "いや　それがまだ{n}わかってないんだ……{n}ネコ娘　まちの人たちが{n}たおれてから…{n}何か　気づいたことはあるかい?",
-   "en": "Well, we don't know that yet...{p}Neko Musume, have you noticed anything since the people in town collapsed?",
+   "en": "Well, we don't know that yet...{p}Neko Musume, have you noticed anything...{p}...since the people in town collapsed?",
    "cue": [
     "67:768 49/0"
    ],
@@ -436,7 +436,7 @@
   {
    "id": "10:048",
    "jp": "そういえば　ネコ娘の{n}おうえんも　ひさしぶりだね",
-   "en": "Come to think of it, it's been a while since you last cheered me on, Neko Musume.",
+   "en": "Come to think of it...{p}It's been a while since you cheered me on, Neko Musume.",
    "cue": [
     "67:798 49/0"
    ],

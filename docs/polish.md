@@ -108,3 +108,6 @@ another review round. Not taken: `05:050`, `05:075` "Settle down, Jami!!" (お�
 
 Phase 7 review (2026-12-23): `19:033`, `19:034` say "Hours played: N, minutes: N", which reads right for 1 too. Chapter 13 was reviewed again
 after that: `ok`. Its Minor suggestions were not taken: `19:033` ", I see", `19:003` and `22:013` are taste; `21:000-002` and `20:019`: see above.
+- [x] 10:013 - いつ このオレ様が…あわてたんだよ!? - "a guy like me" loses the オレ様 swagger, which 10:020 keeps ("the great Nezumi Otoko") - "Since when does the great Nezumi Otoko get worked up over dumb stuff, huh!?" (check box fit)
+- [x] 10:019 - そうですばい! - "That's right!" is neutral, the only page of his in the chapter with no drawl of its own; the next page has it - "Dang right!" or "You said it!"
+- [x] 10:042 - そうみたいだね… - "So it seems..." is stiff for Kitaro's plain だよ speech to a friend - "Yeah, looks that way..."

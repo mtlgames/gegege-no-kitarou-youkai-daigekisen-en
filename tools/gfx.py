@@ -472,8 +472,8 @@ def cutin(spr, cells):
             p = s.cell(cell)
             clear(p, (0, 0, p.img.shape[1], p.img.shape[0]), ())
             lines = two(name)
-            text(p, (2, 2, p.img.shape[1] - 4, p.img.shape[0] - 4), lines, BRUSH, 38, BLACK, WHITE, 2, least=.6,
-                 lead=28 if len(lines) > 1 else None, smallest=18)
+            text(p, (9, 2, p.img.shape[1] - 18, p.img.shape[0] - 4), lines, BRUSH, 38, BLACK, WHITE, 2, least=.6,
+                 lead=28 if len(lines) > 1 else None, smallest=18)  # as far in as the kanji: Sunakake's cell starts off screen
             out.append(p)
         return s, out
     return draw
@@ -501,7 +501,7 @@ def button(p, label):
     x0, x1, y0, y1 = xs.min() + 4, xs.max() - 3, ys.min() + 4, ys.max() - 3
     box = (x0, y0, x1 - x0, y1 - y0)
     clear(p, box)
-    text(p, box, label, "helvR12.bdf", 12, BLACK)
+    text(p, (x0, y0 + ("," in label), x1 - x0, y1 - y0), label, "helvR12.bdf", 12, BLACK)  # a comma's tail lifts the line
 
 
 def load_erase():
@@ -539,21 +539,23 @@ def house(p, label):
     h, w = p.img.shape[:2]
     if h > 32:
         clear(p, (50, 1, w - 51, h - 2), WHITE)
-        text(p, (54, 2, w - 60, h - 4), label, BRUSH, 34, BLACK, least=.7, lead=20 if len(label) == 2 else None, smallest=16)
+        low = 2 * any(c in "gpy" for t in label for c in t)  # a tail lifts the line
+        text(p, (54, 2 + low, w - 60, h - 4), label, BRUSH, 34, BLACK, least=.7, lead=20 if len(label) == 2 else None, smallest=16)
     else:
         clear(p, (1, 1, w - 2, h - 2))
         text(p, (6, 1, w - 12, h - 2), label, BRUSH, 18, (20, 20, 20), least=.8)
 
 
-def digit(colour):
+def digit(colour, rim=None):
     def paint(p, label):
         h, w = p.img.shape[:2]
-        ys, xs = np.nonzero(p.old[..., 3])
-        cx, cy = (0 + w) // 2, (ys.min() + ys.max() + 1) // 2
         clear(p, (0, 0, w, h), ())
         m = word(label, "helvB12.bdf", 12) if h > 8 else word(label, TINY, 8)
         a, b = ink_rows([m])
-        blend(p.img, m, cx - m.shape[1] // 2, max(0, cy - (b - a + 1) // 2) - a, colour, True)
+        x, y = (w - m.shape[1]) // 2, max(0, (h - b + a) // 2) - a
+        if rim:
+            blend(p.img, grow(np.pad(m, 1)), x - 1, y - 1, rim, True)
+        blend(p.img, m, x, y, colour, True)
     return paint
 
 
@@ -589,8 +591,11 @@ def seal(p, label):
 
 def press(p, label):
     h, w = p.img.shape[:2]
+    xs = np.flatnonzero(p.old[..., 3].any(0))
+    mid = (xs[0] + xs[-1] + 1) // 2  # the line is centred on the screen, not in its cell
+    half = min(mid, w - mid)
     clear(p, (0, 0, w, h), ())
-    text(p, (0, 0, w, h), label, BRUSH, 19, (246, 246, 246), BLACK, 2)
+    text(p, (mid - half, 0, 2 * half, h), label, BRUSH, 19, (246, 246, 246), BLACK, 2)
 
 
 def picture(cls, *args, paint, keep_banks=False):
@@ -618,14 +623,17 @@ def narration(*lines):
             r = p.layers[k][0][0] // 8
             if banks[r] and p.layers[k][3] != banks[r] * 16:
                 p.set_bank(k, banks[r])
-        size = 20
-        while max(word(t, SCRIPT, size).shape[1] for t in lines) > 236:
+        size = 21
+        ink = [0, 256]
+        while ink[1] - ink[0] > step or max(m.shape[1] for m in words) > 236:  # ink in the next line's rows shows before that line fades in
             size -= 1
-        x = (256 - max(word(t, SCRIPT, size).shape[1] for t in lines)) // 2
-        for t, end in zip(lines, ends):
-            m = word(t, SCRIPT, size)
-            y = end - step // 2 - round(m.shape[0] * .53)
-            blend(p.img, m, x, y, WHITE)
+            words = [word(t, SCRIPT, size) for t in lines]
+            rows = np.flatnonzero(sum(m.max(1) for m in words) > 0)
+            ink = rows[0], rows[-1] + 1
+        x = (256 - max(m.shape[1] for m in words)) // 2
+        for m, end in zip(words, ends):
+            m = m[ink[0]:ink[1]]
+            blend(p.img, m, x, end - (step + m.shape[0] + 1) // 2, WHITE)
     return paint
 
 
@@ -651,7 +659,8 @@ def controls_2(p):
 def contents(p):
     for r in ((20, 3, 216, 5),(14, 8, 230, 15), (30, 25, 60, 20)):  # between the corner ornaments
         clear(p, r, common(p, (100, 24, 100, 16)))
-    text(p, (20, 5, 216, 19), "Yokai Encyclopedia: Contents", BRUSH, 17, (255, 238, 0), shadow=(74, 41, 0), least=.8)
+    text(p, (20, 3, 216, 16), "Yokai Encyclopedia: Contents", BRUSH, 17, (255, 238, 0), shadow=(74, 41, 0),
+         least=.8)  # the L and R buttons lie over row 20 and below
     text(p, (30, 27, 54, 18), "Sort by", BRUSH, 15, BLACK, least=.8)
 
 
@@ -659,6 +668,9 @@ def cover(p):
     """the seal pressed into the cloud paper: a grey face with a dark upper and a light lower edge"""
     box = (61, 29, 136, 135)
     part = p.old[29:164, 61:197, 0].astype(float)
+    for y, x0, x1, grey in ((27, 69, 77, 172), (28, 66, 186, 208), (164, 62, 190, 165), (165, 62, 76, 170),
+                            (166, 62, 76, 170), (167, 62, 76, 172)):  # strokes ran into the frame
+        p.img[y, x0:x1, :3] = grey
     flat = np.asarray(Image.fromarray(np.uint8(part)).resize((8, 8), Image.BOX).resize((136, 135), Image.BICUBIC), float)
     face = np.clip(flat * .35 + 206 * .65, 190, 218)
     p.img[29:164, 61:197, :3] =(face + np.random.RandomState(1).randint(-2, 3, face.shape)).round()[..., None]
@@ -669,6 +681,9 @@ def cover(p):
 def gate(p):
     """the arch over Yokai Alley: letters follow its curve"""
     melt(p, (88, 35, 98, 18), dark(214), 1, 200)
+    for x in range(88, 186):  # only the white band is wiped, and it is curved too
+        drop = round(((x - 134) / 46) ** 2 * 4)
+        p.img[35:36 + drop, x], p.img[50 + drop:53, x] = p.old[35:36 + drop, x], p.old[50 + drop:53, x]
     t, x = "YOKAI ALLEY", 91
     for c in t:
         if c != " ":
@@ -735,6 +750,16 @@ def sign(rect, lines, name, size, colour, is_text, spread=1, box=None, **how):
     return rect, box or rect, paint
 
 
+def banner_wash():
+    """洗い張り (kimono washing) on the hanging banner by Momen's: dark strokes on nothing, the cloth is in stage 16"""
+    rect = (240, 127, 8, 37)
+
+    def paint(p):
+        clear(p, rect, ())
+        text(p, rect, list("WASH"), TINY, 8, (49, 74, 115), lead=9, sharp=True, least=1)
+    return rect, rect, paint
+
+
 def stage(n, *signs, name="STGDATA.PAK"):
     def paint(p):
         for _, _, f in signs:
@@ -743,7 +768,7 @@ def stage(n, *signs, name="STGDATA.PAK"):
 
 
 def road(x, y, night=False):
-    return sign((x, y, 88, 19), "Kumo Island Coast", NARROW, 13, (49, 49, 49), dark(140 if night else 150),box=(x, y - 1, 87, 20), least=.75)
+    return sign((x, y, 88, 19), "Kumo Island Coast", NARROW, 13, (49, 49, 49), dark(140 if night else 150),box=(x, y - 1, 83, 20), least=.7)
 
 
 def shop(night):
@@ -778,7 +803,7 @@ PICTURES |= {
     "spr060": cutin(60, {19: "Konaki Jiji", 33: "Ittan Momen"}),
     "spr061": cutin(61, {19: "Nurikabe"}),
     "spr062": cutin(62, {19: "Sunakake Babaa"}),
-    "spr004": cells(4, {13 + i: str(i) for i in range(10)}, digit((255, 255, 255))),
+    "spr004": cells(4, {13 + i: str(i) for i in range(10)}, digit((255, 255, 255), (49, 74, 164))),
     "spr010": cells(10, {(4, 5): "Number", (6, 7): "Name"} | {k + i: str((i + 1) % 10) for k in (29, 39) for i in range(10)},
                     lambda p, t: (digit((123, 98, 156)) if len(t) == 1 else sort_key)(p, t)),
     "spr028": cells(28, {0: "This Time"}, bar),
@@ -819,13 +844,14 @@ PICTURES |= {
     "stg016": stage(16, sign((89, 107, 94, 26), "Momen's", BRUSH, 22, (16, 8, 8), dark(50), least=.8)),
     "stg018": stage(
         18, sign((88, 107, 100, 25), "Momen's", BRUSH, 22, (16, 8, 8), dark(50), least=.8),
-        sign((161, 150, 46, 40), "Momen's", BRUSH, 13, (205, 205, 230), light(125), box=(160, 160, 48, 22), least=.7),
+        sign((161, 150, 46, 40), "Momen's", BRUSH, 13, (205, 205, 230), light(125), box=(163, 160, 41, 22), least=.7),
         sign((351, 88, 66, 32), "Sumashi's", BRUSH, 18, (41, 32, 32), dark(95), least=.7),
         sign((365, 151, 21, 14), "SAKE", TINY, 8, (213, 222, 238), light(120), sharp=True, least=1),
         sign((456, 152, 16, 13), "OIL", TINY, 8, (24, 8, 8), dark(50), sharp=True, least=1),
         sign((443, 172, 17, 16), "MISO", TINY, 8, (32, 24, 16), dark(75), sharp=True, least=1),
         sign((467, 172, 17, 16), "MISO", TINY, 8, (32, 24, 16), dark(75), sharp=True, least=1),
-        sign((654, 114, 22, 64), ["100", "BEST", "SANDS", "ON", "EARTH"], TINY, 8, (205, 213, 230), light(125), box=(652, 114, 25, 64), lead=9, sharp=True, least=1),
+        banner_wash(),
+        sign((654, 114, 22, 64), ["TOP", "100", "KINDS", "OF", "SAND"], TINY, 8, (205, 213, 230), light(125), box=(652, 114, 25, 64), lead=9, sharp=True, least=1),
         sign((688, 165, 16, 32), "SAND", TINY, 8, (205, 213, 238), light(125), box=(684, 174, 23, 12), sharp=True, least=1),
         sign((920, 165, 16, 32), "SAND", TINY, 8, (205, 213, 238), light(125), box=(916, 174, 23, 12), sharp=True, least=1)),
     "stg164": stage(164, road(186, 874)),

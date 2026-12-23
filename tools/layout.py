@@ -62,6 +62,7 @@ def names():
     """the names of two or more words in glossary.md, as one pattern"""
     import batches  # it imports this module
     found = {e for _, ens, _ in batches.glossary() for e in ens if " " in e and not e.islower()}
+    found.add("Control Pad")
     return re.compile(rf"\b(?:{'|'.join(map(re.escape, sorted(found, key=len, reverse=True)))})\b")
 
 
@@ -104,7 +105,8 @@ def drawn(sid, en):
 
 def fit(sid, en):
     """en with the line breaks of its box"""
-    return "{n}".join(line for line, _ in drawn(sid, en))
+    top = "{n}" * (group(sid) == "board")  # the edge of the seal behind a board's text runs through the first row
+    return top + "{n}".join(line for line, _ in drawn(sid, en))
 
 
 if __name__ == "__main__":

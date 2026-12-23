@@ -166,21 +166,21 @@ def sheets(a, key, docs):
         (out / lang).mkdir(parents=True)
     en, jp = scene_shots(tour / a.rom.stem), scene_shots(tour / "jp")
     rooms = [s for s in en if re.fullmatch(r"s(0\d\d|10\d)", s)]
-    jobs = {f"rooms_{i // 8:02d}": [(s, max(en[s])) for s in rooms[i:i + 8]] for i in range(0, len(rooms), 8)}
+    cols, n = 1, 2  # vqa.py pairs English with Japanese: zoomed x2 below 900 px, but halved (sheet.py's default) when wider
+    jobs = {f"rooms_{i // n:02d}": [(s, max(en[s])) for s in rooms[i:i + n]] for i in range(0, len(rooms), n)}
     for s in en.keys() - set(rooms):
         keep = pick(s, en[s])
-        n = 6
         for i in range(0, len(keep), n):
             jobs[f"{s}_{i // n + 1:02d}"] = [(s, f) for f in keep[i:i + n]]
     for name, shots in jobs.items():
-        cols = 4 if name.startswith("rooms") else 3
         tiles([en[s][f] for s, f in shots], cols).save(out / "en" / f"{name}.png")
         twin = [jp.get(s, {}).get(f) for s, f in shots]
         if any(twin):
             tiles(twin, cols).save(out / "jp" / f"{name}.png")
     talks = 0
     for d in sorted((ROOT / "work/qa/talk" / a.rom.stem).glob("[0-9][0-9]")):
-        shots = sorted(d.glob("view_*.png"), key=lambda p: [int(x) for x in p.stem.split("_")[1:]])
+        empty = {int(e["id"][3:]) for e in docs[f"msg{d.name}.json"]["entries"] if not e["en"].strip()}  # blank in the dump, or test lines
+        shots = sorted((p for p in d.glob("view_*.png") if int(p.stem.split("_")[2]) not in empty), key=lambda p: [int(x) for x in p.stem.split("_")[1:]])
         for i in range(0, len(shots), 20):
             tiles(shots[i:i + 20], 2, (0, 336, 256, 384), 2).save(out / "en" / f"talk_{d.name}_{i // 20 + 1:02d}.png")
             talks += 1

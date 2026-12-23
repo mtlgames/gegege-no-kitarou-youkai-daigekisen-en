@@ -105,7 +105,7 @@ The names in kana are in MSG 3: spell the plate as the text does. Look-alike kan
 | Id | Japanese | State |
 |---|---|---|
 | STG016 | もめんや (shop board, yokai village) | done |
-| STG018 | もめんや (board, cloth, small banner), すましや (gourd sign), 酒 (curtain), 油 (jar), みそ (crates), 世界百名砂 (banner), すな (jars) | done |
+| STG018 | もめんや (board, cloth, small banner), すましや (gourd sign), 酒 (curtain), 油 (jar), みそ (crates), 世界百名砂 (banner), すな (jars), 洗い張り… (light-blue banner by もめんや, found by the visual QA) | done |
 | STG164, 194, 224, 254 | ← くも島海岸 (road sign; 224 and 254 are the dark version) | done |
 | STG200, 260 | みやげ くものや (shop board, seen far) | done |
 | STG202, 262 | みやげ くものや, ひもの, さざえ (flags) | done |

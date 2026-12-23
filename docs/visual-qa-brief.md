@@ -49,6 +49,11 @@ Standing non-bugs, `ok` (the controller adds the game's own below):
 - encyclopedia pages while playing (`rooms_`, fights): the plate of the yokai just met, drawn or wiped away by a moving paw;
 - `talk_` sheets come from the string viewer: every line in the same scene, whoever speaks. Judge the text and the box, not the portraits;
 - `pic_` sheets put an unused picture in another one's place: judge the picture only;
+- the page arrow at the bottom middle of the dialogue box: the game's own fixed spot, one pixel row under the tails of g and y
+  (measured); an issue only if part of a letter is hidden;
+- the encyclopedia's opened entries are on the `book_pages_` sheets: a list-only sheet is not "detail view not toured";
+- the two small ornaments at the ends of the YOKAI ALLEY arch, unreadable scribble in the original too;
+- `pic_bg004`, `pic_bg005`: the darker shapes in the green are hills, in the original too;
 - "Hours played: 0, minutes: 0" (a new save) and clear times of 00:00:00.
 
 ## Verdicts

@@ -94,6 +94,7 @@ and an ink width per cell; characters the game lacks go into new cells after 715
 | stack room for 320 codes | `02031134`, `020312F4`, `02031300` (was 64) | encyclopedia list: the description is copied to the stack |
 | home drawn without a copy and without 出身 ("from") | `0203121C`-`0203125C`, `0202E8C4`-`0202E8C8` | the copy holds 16 codes; write "From ..." in the string if wanted |
 | list numbers in digits | `0203100C` | they were kanji digits |
+| list numbers centred in their box | `0203102C` (flags 2 to 6) | left-aligned digits began under the flames at the left edge |
 
 - The game breaks a full line in the middle of a word. `tools/layout.py` stores every break; its `BOX` table and `docs/boxes.tsv` hold the measured boxes.
   Its breaks: the fewest lines, then no name of `glossary.md` cut in two, then lines of even length. `batches.py lint` checks the lines as drawn.
