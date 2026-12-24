@@ -3,7 +3,7 @@
 Unofficial English fan translation of **Gegege no Kitaro: Yokai Daigekisen** (ゲゲゲの鬼太郎 妖怪大激戦; Nintendo DS,
 Namco Bandai Games, 2008): the source text and tools that build the patch.
 
-**Download:** the patch will be on the [Releases](../../releases) page once it is published. This repository holds no game
+**Download:** the patch is on the [Releases](../../releases) page. This repository holds no game
 data you can play; you need your own dump of the Japanese game.
 
 **Found a bug?** [Report it](../../issues/new/choose): untranslated text, typos, overflow, crashes. Attaching a savestate

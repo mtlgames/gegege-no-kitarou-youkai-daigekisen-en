@@ -13,6 +13,9 @@ local at, seen, last = {}, {}  -- string address -> id; lines already logged; id
 local function reg(n) return memory.getregister("arm9.r" .. n) end
 local function ram(p) return p >= 0x02000000 and p < 0x02400000 end
 local function once(s) if not seen[s] then seen[s] = true; L.log(s) end end
+local function shows(id)  -- L.text exists only under humanqa.py: a report names a string shown again, too
+  if L.text and seen["TEXT " .. id] then L.text(tonumber(id, 16)) else once("TEXT " .. id) end
+end
 
 local function lookup(t, n, off)  -- string n, or the one at offset off, of the message table at t
   if not ram(t) then return end
@@ -31,7 +34,7 @@ L.on_exec(0x020357A8, function() lookup(reg(1), nil, reg(0)) end)
 local function box(text, what)
   local id = at[text] or what:match("^020312E0") and last  -- there the text was copied to the stack
   if not id then return end
-  once(string.format("TEXT %02X%02X", id[1], id[2]))
+  shows(string.format("%02X%02X", id[1], id[2]))
   once(string.format("BOX %02d:%03d %s", id[1], id[2], what))
 end
 
@@ -52,7 +55,7 @@ L.on_exec(0x02034D40, function()
     if c >= 0xFFFE then break end
     h, p = (h * 65599 + c) % 0xFFFFFFFB, p + 2
   end
-  for id in (keys["h" .. string.format("%.0f", h)] or ""):gmatch("%x+") do once("TEXT " .. id) end
+  for id in (keys["h" .. string.format("%.0f", h)] or ""):gmatch("%x+") do shows(id) end
 end)
 -- dialogue without a hook: the window task (id at 02185ECC) keeps the text at +94, the talk's messages are at 02185EC4
 local shown

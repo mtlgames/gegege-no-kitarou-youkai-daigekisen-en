@@ -19,3 +19,4 @@ D1-D3 and D5-D7 come from the owner's harness prompt (pre-set answers for every 
 | D9 | 2026-12-23 | Title logo ゲゲゲの鬼太郎 (bg001, bg037) | keep Japanese, redraw | Agent's default under D5: kept, no official English logo found. The subtitle under it is redrawn as "Yokai Daigekisen". |
 | D10 | 2026-12-23 | バンダイナムコゲームス | Namco Bandai Games, Bandai Namco Games | Agent's default: "Namco Bandai Games", the company's English name in 2008 (the order changed in 2014). |
 | D11 | 2026-12-23 | わにゅうどう / 輪入道 | Wa-Nyudo (the glossary's hyphen rule), Wanyudo | Agent's default: "Wanyudo", the fused spelling English readers know; the one exception to the hyphen rule. The other Nyudo names keep the hyphen. |
+| D12 | 2026-12-24 | Publish v1.0 | publish, hold | Publish: the owner's word after the human QA session ("all good ... publish"). Repo public, GitHub release v1.0. |
