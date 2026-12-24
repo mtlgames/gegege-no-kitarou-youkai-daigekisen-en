@@ -60,7 +60,7 @@ def candidates(repo):
         picked += [p for p in (repo / "tools").iterdir() if p.is_dir() and is_emulator(p)]
     skip = set(picked) | {repo / ".git", repo / "rom"}
     for dirpath, dirs, _ in os.walk(repo):
-        if "__pycache__" in dirs:
+        if "__pycache__" in dirs and Path(dirpath, "__pycache__") not in skip:
             picked.append(Path(dirpath, "__pycache__"))
         dirs[:] = [d for d in dirs if d != "__pycache__" and Path(dirpath, d) not in skip]
     return [p for p in picked if p.exists()
